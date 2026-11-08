@@ -1,0 +1,37 @@
+{
+  "label": "UNVERIFIED / LOW CONFIDENCE",
+  "method": "Public web search only (no X DeepSearch). Mentions scraped from third-party leaderboard pages and search snippets as of 2026-09-23 CT.",
+  "findings": [
+    {
+      "wallet_or_name": "e46m3",
+      "notes": "Appears on Polycopy politics (#2, ~+$347K / 30d) and finance (#1, ~+$180K) category boards dated ~2026-09-16; PolyPeek smart-money list also cites the handle. UNVERIFIED third-party aggregates.",
+      "confidence": "LOW"
+    },
+    {
+      "wallet_or_name": "balthazar",
+      "notes": "Cited as top politics P&L on Polycopy (~+$535K / 30d window, snapshot ~2026-09-16). UNVERIFIED.",
+      "confidence": "LOW"
+    },
+    {
+      "wallet_or_name": "ferrariChampions2026",
+      "notes": "Appears on Polycopy overall-style boards with large volume/P&L figures. UNVERIFIED.",
+      "confidence": "LOW"
+    },
+    {
+      "wallet_or_name": "swisstony",
+      "notes": "Appears on public Polymarket/Polycopy leaderboard snapshots. UNVERIFIED.",
+      "confidence": "LOW"
+    },
+    {
+      "wallet_or_name": "Papeasy",
+      "notes": "Little independent public commentary found beyond raw leaderboard rank in our MONTH/PNL pull. No substantive accusation or corroboration located.",
+      "confidence": "LOW"
+    },
+    {
+      "wallet_or_name": "RN1",
+      "notes": "Appears on third-party overall boards with high volume. UNVERIFIED.",
+      "confidence": "LOW"
+    }
+  ],
+  "caveat": "No primary X/Twitter API access. Do not treat third-party copy-trading sites as verified identity or intent intel. Absence of mention is not evidence of absence."
+}

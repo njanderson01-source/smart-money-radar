@@ -1,0 +1,12 @@
+# dependencies, build output, env, logs
+node_modules
+dist
+build
+.next
+out
+.vercel
+.env*
+!.env.example
+*.log
+__pycache__
+.venv
