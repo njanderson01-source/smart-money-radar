@@ -1,0 +1,4925 @@
+{
+  "generated_at_CT": "2026-09-23T01:19:14.461264-05:00",
+  "methodology": {
+    "stake_usd": 100.0,
+    "follow_the_leader": "For every BUY trade, spend exactly $100 at the trade's price (shares=100/price). Mark to gamma-api outcomePrices[outcomeIndex] when available (RESOLVED if closed near 0/1). SELL trades skipped. Unpriced markets excluded from ROI (documented in skipped counts). This is an UPPER BOUND: assumes immediate fill at printed price, no fees/latency.",
+    "bootstrap": "cluster bootstrap by wallet, 10k reps, seed=2031945",
+    "mirror": "Opposite binary outcome approximated as entry=1-c, exit=1-mark; paired sign test on pnl_orig - pnl_opp",
+    "rng_seed": 2031945,
+    "price_coverage": {
+      "markets_priced": 825,
+      "note": "Unpriced BUY trades excluded; coverage gap reduces n and may bias ROI."
+    },
+    "trade_coverage": "No time filter on trades API; newest-first pagination up to 1000. Real coverage = last N trades only, not full history.",
+    "kelly_formula": "Textbook binary Kelly: f*=(p-c)/(1-c); stake=bankroll*f*. Fixture p=0.70,c=0.60,bankroll=1000 \u2192 $250.00. NO-EDGE when p<=c. Wilson-haircut conservative badges unchanged."
+  },
+  "leaderboard": {
+    "count": 100,
+    "timePeriod": "MONTH",
+    "orderBy": "PNL",
+    "wallets": [
+      {
+        "rank": 1,
+        "pnl": 5762721.939373064,
+        "userName": "Papeasy",
+        "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
+        "vol": 0
+      },
+      {
+        "rank": 2,
+        "pnl": 4266641.8335273005,
+        "userName": "e46m3",
+        "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+        "vol": 2760133.570461048
+      },
+      {
+        "rank": 3,
+        "pnl": 3654334.7887860066,
+        "userName": "00gringo00",
+        "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
+        "vol": 28166736.980958
+      },
+      {
+        "rank": 4,
+        "pnl": 3467053.770235002,
+        "userName": "vito3corleone",
+        "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
+        "vol": 14721607.244631004
+      },
+      {
+        "rank": 5,
+        "pnl": 2471963.3514052564,
+        "userName": "TheReturnOfDarthMaul",
+        "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+        "vol": 5683124.017828001
+      },
+      {
+        "rank": 6,
+        "pnl": 2459141.357131,
+        "userName": "totoro3miyazaki",
+        "proxyWallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+        "vol": 19198932.549559005
+      },
+      {
+        "rank": 7,
+        "pnl": 2052558.9212044952,
+        "userName": "RN1",
+        "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+        "vol": 179078778.87134385
+      },
+      {
+        "rank": 8,
+        "pnl": 1816245.354913002,
+        "userName": "SPCEXBUYER",
+        "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
+        "vol": 6009437.939017001
+      },
+      {
+        "rank": 9,
+        "pnl": 1764019.6234246152,
+        "userName": "ndb1",
+        "proxyWallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+        "vol": 6153163.186705997
+      },
+      {
+        "rank": 10,
+        "pnl": 1644891.9786490002,
+        "userName": "kilian7kilian",
+        "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
+        "vol": 15700050.083911996
+      },
+      {
+        "rank": 11,
+        "pnl": 1619961.7553722865,
+        "userName": "Flaznorp",
+        "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+        "vol": 158446671.23331568
+      },
+      {
+        "rank": 12,
+        "pnl": 1445122.0571050008,
+        "userName": "Kch-Temp",
+        "proxyWallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
+        "vol": 6538593.097978
+      },
+      {
+        "rank": 13,
+        "pnl": 1393894.5615602364,
+        "userName": "S-Works",
+        "proxyWallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+        "vol": 6846442.248401
+      },
+      {
+        "rank": 14,
+        "pnl": 1277438.2643570006,
+        "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
+        "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
+        "vol": 6524427.083752999
+      },
+      {
+        "rank": 15,
+        "pnl": 1270483.9023420836,
+        "userName": "UpTheBlues",
+        "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
+        "vol": 116297897.21927457
+      },
+      {
+        "rank": 16,
+        "pnl": 1163552.1080154325,
+        "userName": "beachboy4",
+        "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+        "vol": 4511610.683708001
+      },
+      {
+        "rank": 17,
+        "pnl": 1110286.6876022513,
+        "userName": "swisstony",
+        "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+        "vol": 9017138.58868202
+      },
+      {
+        "rank": 18,
+        "pnl": 1092513.8116370006,
+        "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
+        "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
+        "vol": 4536489.059966001
+      },
+      {
+        "rank": 19,
+        "pnl": 1040124.8800200776,
+        "userName": "ferrariChampions2026",
+        "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
+        "vol": 215975240.61012232
+      },
+      {
+        "rank": 20,
+        "pnl": 941167.3350990006,
+        "userName": "sainttroplay",
+        "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
+        "vol": 2923410.097154
+      },
+      {
+        "rank": 21,
+        "pnl": 841038.4922,
+        "userName": "mentionmarket",
+        "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
+        "vol": 1678226.5999999999
+      },
+      {
+        "rank": 22,
+        "pnl": 834325.3211191958,
+        "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+        "vol": 128799846.495782
+      },
+      {
+        "rank": 23,
+        "pnl": 795233.8050863199,
+        "userName": "GoalLineGhost",
+        "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+        "vol": 79170145.11641726
+      },
+      {
+        "rank": 24,
+        "pnl": 790609.0361590768,
+        "userName": "balthazar",
+        "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+        "vol": 5695126.842987998
+      },
+      {
+        "rank": 25,
+        "pnl": 754439.6954856303,
+        "userName": "0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033",
+        "proxyWallet": "0xb0e74df9430a089aa102e2207af5fde1967439d2",
+        "vol": 2220.6
+      },
+      {
+        "rank": 26,
+        "pnl": 739013.4800880002,
+        "userName": "Elaran1993",
+        "proxyWallet": "0xb7271c112cbd83eb4c1ef1b554ff963604ae2a9d",
+        "vol": 4544389.150017
+      },
+      {
+        "rank": 27,
+        "pnl": 691319.22168527,
+        "userName": "0x29b52d98ac9ef9414b04164246c95BC63d7",
+        "proxyWallet": "0x29b52d98ac9ef9414b04164246c95bc63d74cc6c",
+        "vol": 14653459.478986995
+      },
+      {
+        "rank": 28,
+        "pnl": 657884.1821570001,
+        "userName": "jjj1995",
+        "proxyWallet": "0x2ba6c2c20075a5c5f6996dd32f080e5d005e644c",
+        "vol": 1354545.610291
+      },
+      {
+        "rank": 29,
+        "pnl": 652438.3882710377,
+        "userName": "foodenjoyer",
+        "proxyWallet": "0x7b02b2bac2a30ed5e40b7094e734f4c3dc2a4991",
+        "vol": 4839873.122965
+      },
+      {
+        "rank": 30,
+        "pnl": 601792.9517989999,
+        "userName": "mmklop",
+        "proxyWallet": "0x73e3fec494611d73c170cb2f23850fd998b21be9",
+        "vol": 7205490.489001004
+      },
+      {
+        "rank": 31,
+        "pnl": 597416.4377549728,
+        "userName": "TAIWANNUMBERONE",
+        "proxyWallet": "0xe015b5a2a299167be835a2fd1e86f09c49e06ffd",
+        "vol": 8339100.285786001
+      },
+      {
+        "rank": 32,
+        "pnl": 594959.6617130002,
+        "userName": "Tiger200",
+        "proxyWallet": "0x6211f97a76ed5c4b1d658f637041ac5f293db89e",
+        "vol": 3382747.886104
+      },
+      {
+        "rank": 33,
+        "pnl": 572498.9572441038,
+        "userName": "WTSA",
+        "proxyWallet": "0x04d5524a0a5af2eca6e39e03defc261d42fe66d8",
+        "vol": 4960073.935474999
+      },
+      {
+        "rank": 34,
+        "pnl": 554282.911263,
+        "userName": "ratatatatatatatataaaa",
+        "proxyWallet": "0x7f8e1877a0907f2b2c7cabf8bdb2e2a8f3854487",
+        "vol": 2233104.9769039997
+      },
+      {
+        "rank": 35,
+        "pnl": 524762.3934572849,
+        "userName": "ArturitoFilito",
+        "proxyWallet": "0x336bf6f91a4619d54f0711a20fe468adf4d71233",
+        "vol": 4011440.8901949986
+      },
+      {
+        "rank": 36,
+        "pnl": 513970.04480399995,
+        "userName": "lolsterfun",
+        "proxyWallet": "0xbda25d40a34a17d819f3c87fedde35f2429d5689",
+        "vol": 2928990.401533
+      },
+      {
+        "rank": 37,
+        "pnl": 506721.98838150565,
+        "userName": "TheyAreTakingTheHobitsToIsengard",
+        "proxyWallet": "0x1058f156b207cafe61d102e97bf6796931d301c1",
+        "vol": 939365.7276590001
+      },
+      {
+        "rank": 38,
+        "pnl": 476503.31408299995,
+        "userName": "theowalcott",
+        "proxyWallet": "0x7ad71d79a3bb90d0a87a06500fa0fe11663842aa",
+        "vol": 5974346.350845999
+      },
+      {
+        "rank": 39,
+        "pnl": 440449.53964280087,
+        "userName": "InterestingUser",
+        "proxyWallet": "0xb1ca909e848cc24ec4e220ce1c453bc290c51705",
+        "vol": 2698256.3856250006
+      },
+      {
+        "rank": 40,
+        "pnl": 439239.8614093188,
+        "userName": "kneelbeforetheking",
+        "proxyWallet": "0xeb34b86ca3ca64eb3cee6c9a0cce668385df7268",
+        "vol": 7711152.419750009
+      },
+      {
+        "rank": 41,
+        "pnl": 433872.11388319754,
+        "userName": "ethBELIVER",
+        "proxyWallet": "0x05f6cb63d4ffdfaecd7ad8acd0765b6f6a5a25a1",
+        "vol": 2292938.7643369995
+      },
+      {
+        "rank": 42,
+        "pnl": 432353.17198832054,
+        "userName": "Nooserac",
+        "proxyWallet": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+        "vol": 6707538.746939001
+      },
+      {
+        "rank": 43,
+        "pnl": 425248.9014194637,
+        "userName": "ThePrinceThatWasPromised",
+        "proxyWallet": "0xc3ca1a42fd9217b2d02fb05980c1803af462688e",
+        "vol": 451022.30116100004
+      },
+      {
+        "rank": 44,
+        "pnl": 420682.554262699,
+        "userName": "AgricultureSecretary",
+        "proxyWallet": "0x6ffb4354cbe6e0f9989e3b55564ec5fb8646a834",
+        "vol": 1313519.2194790002
+      },
+      {
+        "rank": 45,
+        "pnl": 414985.54620400025,
+        "userName": "BillyGating",
+        "proxyWallet": "0x2dfa4e79eca44b7c774f40a45535adbc368a6f60",
+        "vol": 4229210.9935220005
+      },
+      {
+        "rank": 46,
+        "pnl": 408565.8748999992,
+        "userName": "googleplay",
+        "proxyWallet": "0xe9b710551dd82a44e79203c2394a2b10163ace7b",
+        "vol": 1992209.3200140002
+      },
+      {
+        "rank": 47,
+        "pnl": 408327.72943700023,
+        "userName": "11vsldfdsgfkjgos",
+        "proxyWallet": "0x397062018dfb77e855608fe23223592bc82c44ce",
+        "vol": 4894218.002534
+      },
+      {
+        "rank": 48,
+        "pnl": 405438.5820525945,
+        "userName": "ratehikes",
+        "proxyWallet": "0xa309f903dbbd559e87d8d368834b8e41355c4cf2",
+        "vol": 1765378.0274389999
+      },
+      {
+        "rank": 49,
+        "pnl": 402909.4553255548,
+        "userName": "surfandturf",
+        "proxyWallet": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+        "vol": 10350326.148698002
+      },
+      {
+        "rank": 50,
+        "pnl": 385417.835167858,
+        "userName": "kindar",
+        "proxyWallet": "0x369f46433349a57cd6d08abf2819da737c09873e",
+        "vol": 2544806.7372479998
+      },
+      {
+        "rank": 51,
+        "pnl": 384960.58335,
+        "userName": "xifutloong3",
+        "proxyWallet": "0x2dc13c6bda81b202281e796953a7323de675b33c",
+        "vol": 3450152.7568380004
+      },
+      {
+        "rank": 52,
+        "pnl": 384258.24362153985,
+        "userName": "THEHIGHLIFE",
+        "proxyWallet": "0x8c0b024c17831a0dde038547b7e791ae6a0d7aa5",
+        "vol": 6321632.852863001
+      },
+      {
+        "rank": 53,
+        "pnl": 365491.64994663984,
+        "userName": "Erasmus.",
+        "proxyWallet": "0xc6587b11a2209e46dfe3928b31c5514a8e33b784",
+        "vol": 2499462.2
+      },
+      {
+        "rank": 54,
+        "pnl": 356677.9415200001,
+        "userName": "00XyXyzzyxzzqyej233j2j32h4h35",
+        "proxyWallet": "0x1f7105a18d9f36aef7c83e5df210e57cf487b2e4",
+        "vol": 5331905.898237
+      },
+      {
+        "rank": 55,
+        "pnl": 347580.3354219547,
+        "userName": "bands1",
+        "proxyWallet": "0xa080dadd87036ad01dbf5e9c254b0c3dbdba234f",
+        "vol": 3239344.053715
+      },
+      {
+        "rank": 56,
+        "pnl": 344517.477951293,
+        "userName": "HomeRunHazard",
+        "proxyWallet": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+        "vol": 83190274.47395298
+      },
+      {
+        "rank": 57,
+        "pnl": 335739.292094362,
+        "userName": "one8tyfive",
+        "proxyWallet": "0xcf6c5492124794394dd9eac46498a8babbe47e66",
+        "vol": 5183245.984860001
+      },
+      {
+        "rank": 58,
+        "pnl": 325319.8879589989,
+        "userName": "HMLSF",
+        "proxyWallet": "0x1610db79f753a80207e1d66716be9e91e627ae49",
+        "vol": 34154987.43095999
+      },
+      {
+        "rank": 59,
+        "pnl": 315777.3733836651,
+        "userName": "Lucerys",
+        "proxyWallet": "0x1387d145aaf01f6e33b66525dda6e1f51f6955f8",
+        "vol": 2549097.056227995
+      },
+      {
+        "rank": 60,
+        "pnl": 310289.6770406866,
+        "userName": "JnStrtPrdctnMrkts",
+        "proxyWallet": "0x1465b79bff7992bc703e1aafb3683b1089647072",
+        "vol": 4434240.047866999
+      },
+      {
+        "rank": 61,
+        "pnl": 309731.23298650305,
+        "userName": "0x99a093771ad58bcfc3023cd75566415f",
+        "proxyWallet": "0x6e2c0e9474af7d720e5aba2a5b0bb6f723b7787c",
+        "vol": 19030202.990928
+      },
+      {
+        "rank": 62,
+        "pnl": 259421.66653131697,
+        "userName": "aghy",
+        "proxyWallet": "0xc3daa1bb9ce85866fb1a7c3a5d02816798e641fe",
+        "vol": 224910.47219799992
+      },
+      {
+        "rank": 63,
+        "pnl": 257913.7342600001,
+        "userName": "alohaa",
+        "proxyWallet": "0x02b4401ae7ead14477e944f79e9db07ce9ab7092",
+        "vol": 8344200.413335999
+      },
+      {
+        "rank": 64,
+        "pnl": 255881.56661678007,
+        "userName": "RRRRRRRRL",
+        "proxyWallet": "0x45060425ac73951a6f57474a9321abea427843fd",
+        "vol": 279137.016313
+      },
+      {
+        "rank": 65,
+        "pnl": 248833.03551298502,
+        "userName": "Dreamlawn",
+        "proxyWallet": "0xeee1b757ce93e076fdb4c1f4ff183dc302c53e28",
+        "vol": 630258.134698
+      },
+      {
+        "rank": 66,
+        "pnl": 247061.4342,
+        "userName": "weflyhigh",
+        "proxyWallet": "0x03e8a544e97eeff5753bc1e90d46e5ef22af1697",
+        "vol": 925660.78
+      },
+      {
+        "rank": 67,
+        "pnl": 246002.33036550003,
+        "userName": "aaaa298",
+        "proxyWallet": "0x4ebc2722adc772bde8680792d0a6fdf15499a33d",
+        "vol": 10050556.225817993
+      },
+      {
+        "rank": 68,
+        "pnl": 244298.92789099994,
+        "userName": "0xE30E74595517de48f1FB19f4553dd3d9F1E96B87-1772612985000",
+        "proxyWallet": "0xe30e74595517de48f1fb19f4553dd3d9f1e96b87",
+        "vol": 651585.297966
+      },
+      {
+        "rank": 69,
+        "pnl": 241765.53694225536,
+        "userName": "highstake.trade",
+        "proxyWallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
+        "vol": 6705199.086431997
+      },
+      {
+        "rank": 70,
+        "pnl": 235531.41472092195,
+        "userName": "Zzzz87",
+        "proxyWallet": "0x2117ae94a97d69b78cbc81b6680a62deb1955c26",
+        "vol": 8962663.553262
+      },
+      {
+        "rank": 71,
+        "pnl": 233184.68814573687,
+        "userName": "norrisfan",
+        "proxyWallet": "0xe72bb501df5306c75c89383d48a1e81073fbb0a0",
+        "vol": 2473431.014945
+      },
+      {
+        "rank": 72,
+        "pnl": 224957.0289694751,
+        "userName": "esportsbetter1",
+        "proxyWallet": "0x866056133a70de9282a080758858d1a0c8b393ed",
+        "vol": 1202194.554347
+      },
+      {
+        "rank": 73,
+        "pnl": 224868.1647172399,
+        "userName": "RevengeRange",
+        "proxyWallet": "0xafd492974cd531aae7786210438ae46b42047e61",
+        "vol": 4045783.8987689987
+      },
+      {
+        "rank": 74,
+        "pnl": 223947.7119912044,
+        "userName": "jsmythyson",
+        "proxyWallet": "0x2b2dbd6524cd314a9b1651ec46f7bb1dfa461031",
+        "vol": 993022.154475
+      },
+      {
+        "rank": 75,
+        "pnl": 221433.96361899993,
+        "userName": "tes21sa",
+        "proxyWallet": "0x20b80ebb96e2051540e1d475e4ce122fc282aa04",
+        "vol": 899347.9141800001
+      },
+      {
+        "rank": 76,
+        "pnl": 219687.86151499982,
+        "userName": "ethanaz",
+        "proxyWallet": "0xf28e42d20e4826f2b10a24bc952001697947cab2",
+        "vol": 6311516.482198001
+      },
+      {
+        "rank": 77,
+        "pnl": 219180.03440000003,
+        "userName": "Takon88",
+        "proxyWallet": "0xa96274cc1b321afc8cbdc1ba07f7e2d471e6f7c8",
+        "vol": 850392.955839
+      },
+      {
+        "rank": 78,
+        "pnl": 218205.72368200007,
+        "userName": "Devs777",
+        "proxyWallet": "0x19c4aa3200949f1dfc0f84cc2c9a47d78ed18c95",
+        "vol": 1728355.968412
+      },
+      {
+        "rank": 79,
+        "pnl": 218074.49093693314,
+        "userName": "curie",
+        "proxyWallet": "0xd1ed12197b7dc22dede923727e9b714024dbd7cb",
+        "vol": 10592944.797945034
+      },
+      {
+        "rank": 80,
+        "pnl": 217215.0729901599,
+        "userName": "Donkey14",
+        "proxyWallet": "0xcd84d7f9262516865553555751609fb6f52abec6",
+        "vol": 8335636.734654
+      },
+      {
+        "rank": 81,
+        "pnl": 204920.80939820476,
+        "userName": "Talvez10",
+        "proxyWallet": "0xa71093cafc0c099b4ccab24c3cb8018d817923c4",
+        "vol": 6502166.107832001
+      },
+      {
+        "rank": 82,
+        "pnl": 202589.5517053298,
+        "userName": "Wiretransferxyz",
+        "proxyWallet": "0x30c7ac0158499ddc6761047f7f69bcf7d036ac3b",
+        "vol": 5887213.024407001
+      },
+      {
+        "rank": 83,
+        "pnl": 201968.59614655003,
+        "userName": "MumiaTriste",
+        "proxyWallet": "0x1109da04152c38666464f5adb5d7c55618810b2c",
+        "vol": 4910129.282052007
+      },
+      {
+        "rank": 84,
+        "pnl": 200000.00062517897,
+        "userName": "JAHODA",
+        "proxyWallet": "0x0e5bd76779e74304d08e759072abf126d87da593",
+        "vol": 0
+      },
+      {
+        "rank": 85,
+        "pnl": 199574.38565799996,
+        "userName": "Datacent",
+        "proxyWallet": "0x1029e54f164fc5f06b0f7b4498de323c2d77c621",
+        "vol": 1233494.0370030003
+      },
+      {
+        "rank": 86,
+        "pnl": 199391.25897275208,
+        "userName": "takeormake",
+        "proxyWallet": "0xa38a455bbdd4b68486548b7e19da99903f4f821d",
+        "vol": 7467979.169540002
+      },
+      {
+        "rank": 87,
+        "pnl": 192150.59174418292,
+        "userName": "nigiri99",
+        "proxyWallet": "0xdc41c39b95453c943174f369926018f6963bdd7e",
+        "vol": 50351146.03593501
+      },
+      {
+        "rank": 88,
+        "pnl": 190704.330782435,
+        "userName": "SheltonDoubter",
+        "proxyWallet": "0x7cf93583951552553bc0d243a8582a3410ed2798",
+        "vol": 2561295.835442
+      },
+      {
+        "rank": 89,
+        "pnl": 190581.16472699976,
+        "userName": "0x5a0d11cc3f84a688DAa8D600A4bE0Dccd89c7108-1776120720028",
+        "proxyWallet": "0x9a2d1b879ca2cfd93f53c02eb7736c3ff16cd195",
+        "vol": 617499.6704129999
+      },
+      {
+        "rank": 90,
+        "pnl": 189843.41752245632,
+        "userName": "0x9f15613ebf1f36d4bc679e1211d1fc567cf9bdb3",
+        "proxyWallet": "0x9f15613ebf1f36d4bc679e1211d1fc567cf9bdb3",
+        "vol": 4918922.322949996
+      },
+      {
+        "rank": 91,
+        "pnl": 185103.515702078,
+        "userName": "laIaIalala",
+        "proxyWallet": "0x441909510a0b18a7df9f5ea588314a53d5bcfcf4",
+        "vol": 4888213.863666999
+      },
+      {
+        "rank": 92,
+        "pnl": 180010.71672199995,
+        "userName": "iii252",
+        "proxyWallet": "0xed446954680979932092e970b443e6ae61e34f76",
+        "vol": 10589775.883011
+      },
+      {
+        "rank": 93,
+        "pnl": 174617.1419151969,
+        "userName": "0xD9E0AACa471f48F91A26E8669A805f2",
+        "proxyWallet": "0xd9e0aaca471f489be338fd0f91a26e8669a805f2",
+        "vol": 28986568.332160003
+      },
+      {
+        "rank": 94,
+        "pnl": 172351.29369199893,
+        "userName": "maz26",
+        "proxyWallet": "0x67542c3219b37fd1610aad290676ff91cdbfe3bc",
+        "vol": 7526349.863988999
+      },
+      {
+        "rank": 95,
+        "pnl": 168519.95552417275,
+        "userName": "gopfan2",
+        "proxyWallet": "0xf2f6af4f27ec2dcf4072095ab804016e14cd5817",
+        "vol": 1036470.508291
+      },
+      {
+        "rank": 96,
+        "pnl": 168510.57149314514,
+        "userName": "bloodmaster",
+        "proxyWallet": "0x58f8f1138be2192696378629fc9aa23c7910dc70",
+        "vol": 4051430.584111
+      },
+      {
+        "rank": 97,
+        "pnl": 162156.853118154,
+        "userName": "CDAP1",
+        "proxyWallet": "0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5",
+        "vol": 1328732.891403
+      },
+      {
+        "rank": 98,
+        "pnl": 161412.54733899998,
+        "userName": "Yellow-Fever",
+        "proxyWallet": "0xda856317923415a534d8952e6f8abde17c2e1ca7",
+        "vol": 1141286.958016
+      },
+      {
+        "rank": 99,
+        "pnl": 160929.57965199876,
+        "userName": "raybanman",
+        "proxyWallet": "0xcbc666209b4c17ea84c03c0dda71b5dab9e4ec62",
+        "vol": 5160078.248276
+      },
+      {
+        "rank": 100,
+        "pnl": 160280.17736084957,
+        "userName": "tmsd-test",
+        "proxyWallet": "0x0cb038487586d1119b165466072e9baf666f3a90",
+        "vol": 27366292.152109988
+      }
+    ],
+    "concentration_top5_pnl_share": 0.27899234414294133
+  },
+  "profiles": [
+    {
+      "rank": "1",
+      "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
+      "userName": "Papeasy",
+      "leaderboard_pnl": 5762721.939373064,
+      "leaderboard_vol": 0,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 6574.891327005552,
+      "distinct_markets": 152,
+      "entry_histogram": {
+        "<0.10": 82,
+        "0.10-0.30": 157,
+        "0.30-0.50": 440,
+        "0.50-0.70": 214,
+        "0.70-0.90": 79,
+        ">0.90": 28
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=1000 across 152 markets (~6.6 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "2",
+      "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+      "userName": "e46m3",
+      "leaderboard_pnl": 4266641.8335273005,
+      "leaderboard_vol": 2760133.570461048,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 30766.773413957704,
+      "distinct_markets": 678,
+      "entry_histogram": {
+        "<0.10": 66,
+        "0.10-0.30": 44,
+        "0.30-0.50": 63,
+        "0.50-0.70": 90,
+        "0.70-0.90": 163,
+        ">0.90": 574
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u224830,767; LB vol=2,760,134",
+          "Often buys near-certainty: 737/1000 entries \u22650.70",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "3",
+      "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
+      "userName": "00gringo00",
+      "leaderboard_pnl": 3654334.7887860066,
+      "leaderboard_vol": 28166736.980958,
+      "trade_count": 971,
+      "buy_count": 914,
+      "sell_count": 57,
+      "buy_sell_ratio": 16.035087719298247,
+      "buy_sell_ratio_display": "914:57",
+      "volume": 21496644.85123924,
+      "distinct_markets": 8,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 0,
+        "0.30-0.50": 0,
+        "0.50-0.70": 914,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u224821,496,645; LB vol=28,166,737",
+          "Buy-heavy flow (94% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "4",
+      "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
+      "userName": "vito3corleone",
+      "leaderboard_pnl": 3467053.770235002,
+      "leaderboard_vol": 14721607.244631004,
+      "trade_count": 603,
+      "buy_count": 603,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "603:0",
+      "volume": 9733289.859512093,
+      "distinct_markets": 16,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 2,
+        "0.30-0.50": 205,
+        "0.50-0.70": 367,
+        "0.70-0.90": 29,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22489,733,290; LB vol=14,721,607",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "5",
+      "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+      "userName": "TheReturnOfDarthMaul",
+      "leaderboard_pnl": 2471963.3514052564,
+      "leaderboard_vol": 5683124.017828001,
+      "trade_count": 1000,
+      "buy_count": 974,
+      "sell_count": 26,
+      "buy_sell_ratio": 37.46153846153846,
+      "buy_sell_ratio_display": "974:26",
+      "volume": 2613920.8507822016,
+      "distinct_markets": 22,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 6,
+        "0.30-0.50": 60,
+        "0.50-0.70": 2,
+        "0.70-0.90": 890,
+        ">0.90": 16
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22482,613,921; LB vol=5,683,124",
+          "Often buys near-certainty: 906/974 entries \u22650.70",
+          "Buy-heavy flow (97% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "6",
+      "proxyWallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+      "userName": "totoro3miyazaki",
+      "leaderboard_pnl": 2459141.357131,
+      "leaderboard_vol": 19198932.549559005,
+      "trade_count": 587,
+      "buy_count": 587,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "587:0",
+      "volume": 10998727.46695476,
+      "distinct_markets": 20,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 11,
+        "0.30-0.50": 190,
+        "0.50-0.70": 295,
+        "0.70-0.90": 91,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u224810,998,727; LB vol=19,198,933",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "7",
+      "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+      "userName": "RN1",
+      "leaderboard_pnl": 2052558.9212044952,
+      "leaderboard_vol": 179078778.87134385,
+      "trade_count": 600,
+      "buy_count": 600,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "600:0",
+      "volume": 172872.43241726642,
+      "distinct_markets": 55,
+      "entry_histogram": {
+        "<0.10": 77,
+        "0.10-0.30": 134,
+        "0.30-0.50": 134,
+        "0.50-0.70": 118,
+        "0.70-0.90": 95,
+        ">0.90": 42
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u2248172,872; LB vol=179,078,779",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "8",
+      "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
+      "userName": "SPCEXBUYER",
+      "leaderboard_pnl": 1816245.354913002,
+      "leaderboard_vol": 6009437.939017001,
+      "trade_count": 800,
+      "buy_count": 799,
+      "sell_count": 1,
+      "buy_sell_ratio": 799.0,
+      "buy_sell_ratio_display": "799:1",
+      "volume": 1209680.2507748404,
+      "distinct_markets": 15,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 44,
+        "0.30-0.50": 459,
+        "0.50-0.70": 245,
+        "0.70-0.90": 51,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22481,209,680; LB vol=6,009,438",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "9",
+      "proxyWallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+      "userName": "ndb1",
+      "leaderboard_pnl": 1764019.6234246152,
+      "leaderboard_vol": 6153163.186705997,
+      "trade_count": 0,
+      "buy_count": 0,
+      "sell_count": 0,
+      "buy_sell_ratio": 0,
+      "buy_sell_ratio_display": "0:0",
+      "volume": 0,
+      "distinct_markets": 0,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 0,
+        "0.30-0.50": 0,
+        "0.50-0.70": 0,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "unknown",
+        "confidence": "LOW",
+        "evidence": [
+          "No trades in fetched window"
+        ]
+      }
+    },
+    {
+      "rank": "10",
+      "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
+      "userName": "kilian7kilian",
+      "leaderboard_pnl": 1644891.9786490002,
+      "leaderboard_vol": 15700050.083911996,
+      "trade_count": 297,
+      "buy_count": 278,
+      "sell_count": 19,
+      "buy_sell_ratio": 14.631578947368421,
+      "buy_sell_ratio_display": "278:19",
+      "volume": 11483889.48988529,
+      "distinct_markets": 25,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 3,
+        "0.30-0.50": 168,
+        "0.50-0.70": 81,
+        "0.70-0.90": 26,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u224811,483,889; LB vol=15,700,050",
+          "Buy-heavy flow (94% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "11",
+      "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+      "userName": "Flaznorp",
+      "leaderboard_pnl": 1619961.7553722865,
+      "leaderboard_vol": 158446671.23331568,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 116083.12867285912,
+      "distinct_markets": 214,
+      "entry_histogram": {
+        "<0.10": 61,
+        "0.10-0.30": 219,
+        "0.30-0.50": 256,
+        "0.50-0.70": 212,
+        "0.70-0.90": 149,
+        ">0.90": 103
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=1000 across 214 markets (~4.7 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "12",
+      "proxyWallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
+      "userName": "Kch-Temp",
+      "leaderboard_pnl": 1445122.0571050008,
+      "leaderboard_vol": 6538593.097978,
+      "trade_count": 100,
+      "buy_count": 100,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "100:0",
+      "volume": 1356167.6072358557,
+      "distinct_markets": 28,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 7,
+        "0.30-0.50": 15,
+        "0.50-0.70": 78,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22481,356,168; LB vol=6,538,593",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "13",
+      "proxyWallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+      "userName": "S-Works",
+      "leaderboard_pnl": 1393894.5615602364,
+      "leaderboard_vol": 6846442.248401,
+      "trade_count": 0,
+      "buy_count": 0,
+      "sell_count": 0,
+      "buy_sell_ratio": 0,
+      "buy_sell_ratio_display": "0:0",
+      "volume": 0,
+      "distinct_markets": 0,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 0,
+        "0.30-0.50": 0,
+        "0.50-0.70": 0,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "unknown",
+        "confidence": "LOW",
+        "evidence": [
+          "No trades in fetched window"
+        ]
+      }
+    },
+    {
+      "rank": "14",
+      "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
+      "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
+      "leaderboard_pnl": 1277438.2643570006,
+      "leaderboard_vol": 6524427.083752999,
+      "trade_count": 300,
+      "buy_count": 300,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "300:0",
+      "volume": 248087.3305016928,
+      "distinct_markets": 5,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 0,
+        "0.30-0.50": 290,
+        "0.50-0.70": 10,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u2248248,087; LB vol=6,524,427",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "15",
+      "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
+      "userName": "UpTheBlues",
+      "leaderboard_pnl": 1270483.9023420836,
+      "leaderboard_vol": 116297897.21927457,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 84188.12921088909,
+      "distinct_markets": 104,
+      "entry_histogram": {
+        "<0.10": 70,
+        "0.10-0.30": 277,
+        "0.30-0.50": 223,
+        "0.50-0.70": 162,
+        "0.70-0.90": 187,
+        ">0.90": 81
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=1000 across 104 markets (~9.6 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "16",
+      "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+      "userName": "beachboy4",
+      "leaderboard_pnl": 1163552.1080154325,
+      "leaderboard_vol": 4511610.683708001,
+      "trade_count": 1000,
+      "buy_count": 997,
+      "sell_count": 3,
+      "buy_sell_ratio": 332.3333333333333,
+      "buy_sell_ratio_display": "997:3",
+      "volume": 13491471.68236315,
+      "distinct_markets": 53,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 17,
+        "0.30-0.50": 125,
+        "0.50-0.70": 474,
+        "0.70-0.90": 374,
+        ">0.90": 7
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=1000 across 53 markets (~18.9 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "17",
+      "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+      "userName": "swisstony",
+      "leaderboard_pnl": 1110286.6876022513,
+      "leaderboard_vol": 9017138.58868202,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 115751.3365946066,
+      "distinct_markets": 246,
+      "entry_histogram": {
+        "<0.10": 58,
+        "0.10-0.30": 152,
+        "0.30-0.50": 289,
+        "0.50-0.70": 253,
+        "0.70-0.90": 160,
+        ">0.90": 88
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=1000 across 246 markets (~4.1 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "18",
+      "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
+      "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
+      "leaderboard_pnl": 1092513.8116370006,
+      "leaderboard_vol": 4536489.059966001,
+      "trade_count": 1000,
+      "buy_count": 993,
+      "sell_count": 7,
+      "buy_sell_ratio": 141.85714285714286,
+      "buy_sell_ratio_display": "993:7",
+      "volume": 1441319.2748219566,
+      "distinct_markets": 18,
+      "entry_histogram": {
+        "<0.10": 2,
+        "0.10-0.30": 36,
+        "0.30-0.50": 498,
+        "0.50-0.70": 397,
+        "0.70-0.90": 60,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22481,441,319; LB vol=4,536,489",
+          "Buy-heavy flow (99% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "19",
+      "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
+      "userName": "ferrariChampions2026",
+      "leaderboard_pnl": 1040124.8800200776,
+      "leaderboard_vol": 215975240.61012232,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 405884.5763103864,
+      "distinct_markets": 87,
+      "entry_histogram": {
+        "<0.10": 94,
+        "0.10-0.30": 276,
+        "0.30-0.50": 239,
+        "0.50-0.70": 233,
+        "0.70-0.90": 121,
+        ">0.90": 37
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=1000 across 87 markets (~11.5 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "20",
+      "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
+      "userName": "sainttroplay",
+      "leaderboard_pnl": 941167.3350990006,
+      "leaderboard_vol": 2923410.097154,
+      "trade_count": 548,
+      "buy_count": 548,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "548:0",
+      "volume": 5550697.39202054,
+      "distinct_markets": 14,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 5,
+        "0.30-0.50": 426,
+        "0.50-0.70": 117,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22485,550,697; LB vol=2,923,410",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "21",
+      "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
+      "userName": "mentionmarket",
+      "leaderboard_pnl": 841038.4922,
+      "leaderboard_vol": 1678226.5999999999,
+      "trade_count": 1000,
+      "buy_count": 1000,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "1000:0",
+      "volume": 2804023.317347102,
+      "distinct_markets": 39,
+      "entry_histogram": {
+        "<0.10": 1,
+        "0.10-0.30": 5,
+        "0.30-0.50": 971,
+        "0.50-0.70": 19,
+        "0.70-0.90": 4,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u22482,804,023; LB vol=1,678,227",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "22",
+      "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+      "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+      "leaderboard_pnl": 834325.3211191958,
+      "leaderboard_vol": 128799846.495782,
+      "trade_count": 900,
+      "buy_count": 900,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "900:0",
+      "volume": 2665535.777672162,
+      "distinct_markets": 81,
+      "entry_histogram": {
+        "<0.10": 181,
+        "0.10-0.30": 56,
+        "0.30-0.50": 174,
+        "0.50-0.70": 219,
+        "0.70-0.90": 179,
+        ">0.90": 91
+      },
+      "archetype": {
+        "archetype": "high-frequency bot",
+        "confidence": "MODERATE",
+        "evidence": [
+          "High trade count n=900 across 81 markets (~11.1 trades/market)",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "23",
+      "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+      "userName": "GoalLineGhost",
+      "leaderboard_pnl": 795233.8050863199,
+      "leaderboard_vol": 79170145.11641726,
+      "trade_count": 300,
+      "buy_count": 300,
+      "sell_count": 0,
+      "buy_sell_ratio": 999.0,
+      "buy_sell_ratio_display": "300:0",
+      "volume": 27272.171125057666,
+      "distinct_markets": 59,
+      "entry_histogram": {
+        "<0.10": 30,
+        "0.10-0.30": 64,
+        "0.30-0.50": 58,
+        "0.50-0.70": 70,
+        "0.70-0.90": 42,
+        ">0.90": 36
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u224827,272; LB vol=79,170,145",
+          "Buy-heavy flow (100% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "24",
+      "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+      "userName": "balthazar",
+      "leaderboard_pnl": 790609.0361590768,
+      "leaderboard_vol": 5695126.842987998,
+      "trade_count": 1000,
+      "buy_count": 901,
+      "sell_count": 99,
+      "buy_sell_ratio": 9.1010101010101,
+      "buy_sell_ratio_display": "901:99",
+      "volume": 61806.5649118045,
+      "distinct_markets": 420,
+      "entry_histogram": {
+        "<0.10": 160,
+        "0.10-0.30": 103,
+        "0.30-0.50": 77,
+        "0.50-0.70": 99,
+        "0.70-0.90": 153,
+        ">0.90": 309
+      },
+      "archetype": {
+        "archetype": "whale",
+        "confidence": "MODERATE",
+        "evidence": [
+          "Large notional: trade-window volume\u224861,807; LB vol=5,695,127",
+          "Often buys near-certainty: 462/901 entries \u22650.70",
+          "Buy-heavy flow (90% buys) \u2014 may accumulate rather than scalp"
+        ]
+      }
+    },
+    {
+      "rank": "25",
+      "proxyWallet": "0xb0e74df9430a089aa102e2207af5fde1967439d2",
+      "userName": "0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033",
+      "leaderboard_pnl": 754439.6954856303,
+      "leaderboard_vol": 2220.6,
+      "trade_count": 21,
+      "buy_count": 0,
+      "sell_count": 21,
+      "buy_sell_ratio": 0.0,
+      "buy_sell_ratio_display": "0:21",
+      "volume": 124.51709000021201,
+      "distinct_markets": 21,
+      "entry_histogram": {
+        "<0.10": 0,
+        "0.10-0.30": 0,
+        "0.30-0.50": 0,
+        "0.50-0.70": 0,
+        "0.70-0.90": 0,
+        ">0.90": 0
+      },
+      "archetype": {
+        "archetype": "macro bettor",
+        "confidence": "LOW",
+        "evidence": [
+          "Default from mix: n=21, markets=21, buy_ratio=0.00",
+          "INSUFFICIENT N for strong archetype call"
+        ]
+      }
+    }
+  ],
+  "simulation": {
+    "aggregate": {
+      "n_trades": 15488,
+      "total_pnl": 385425.66232419194,
+      "total_staked": 1548800.0,
+      "roi": 0.2488543790832851,
+      "wallets_simulated": 22
+    },
+    "per_wallet": [
+      {
+        "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
+        "userName": "Papeasy",
+        "rank": "1",
+        "n_simulated": 948,
+        "skipped": {
+          "OUTCOME_INDEX_OOB": 24,
+          "UNPRICED": 28
+        },
+        "total_pnl": -3719.2996987228144,
+        "total_staked": 94800.0,
+        "roi": -0.039233119184839814,
+        "hit_rate": 0.39767932489451474,
+        "wins": 377,
+        "losses": 562,
+        "profit_factor": 0.9307977000707126,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -3.9233119184839813,
+        "max_single_loss": -99.86666666666666,
+        "longest_losing_streak": 31,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Bitcoin Up or Down - August 13, 4:00PM-4:05PM ET",
+            "pnl": 10277.54888493859
+          },
+          {
+            "title": "Bitcoin Up or Down - August 14, 2:00PM-2:05PM ET",
+            "pnl": 3578.935255853051
+          },
+          {
+            "title": "Bitcoin Up or Down - August 14, 11:45AM-11:50AM ET",
+            "pnl": 2818.054320522167
+          },
+          {
+            "title": "Bitcoin Up or Down - August 6, 6:25AM-6:30AM ET",
+            "pnl": 1902.5441365725464
+          },
+          {
+            "title": "Bitcoin Up or Down - August 14, 2:10PM-2:15PM ET",
+            "pnl": 1664.0380448704177
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.6222624086457975,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.39767932489451474,
+          "wilson_lower_95": 0.3669971541638511,
+          "avg_entry": 0.42362870526487345,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.27985325259674576,
+        "split_half_roi_h2": 0.20138701422706606
+      },
+      {
+        "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+        "userName": "e46m3",
+        "rank": "2",
+        "n_simulated": 513,
+        "skipped": {
+          "UNPRICED": 485,
+          "OUTCOME_INDEX_OOB": 2
+        },
+        "total_pnl": -227.77383826780675,
+        "total_staked": 51300.0,
+        "roi": -0.004440035833680443,
+        "hit_rate": 0.6354775828460039,
+        "wins": 326,
+        "losses": 112,
+        "profit_factor": 0.9223873085269586,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -0.44400358336804435,
+        "max_single_loss": -99.59514165287088,
+        "longest_losing_streak": 5,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will OpenAI have the best Code Arena | WebDev AI at the end of September 2026?",
+            "pnl": 224.87130293536475
+          },
+          {
+            "title": "Will the price of Bitcoin be greater than $86,000 on September 22?",
+            "pnl": 182.5492007743873
+          },
+          {
+            "title": "Will the highest temperature in Austin be between 98-99\u00b0F on September 23?",
+            "pnl": 178.23487215501783
+          },
+          {
+            "title": "Will the highest temperature in Seoul (Incheon) be 26\u00b0C on September 23?",
+            "pnl": 177.82471054259705
+          },
+          {
+            "title": "Will the highest temperature in Istanbul be 17\u00b0C on September 23?",
+            "pnl": 145.64368197433623
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.3689322022069547,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.6354775828460039,
+          "wilson_lower_95": 0.5929639744706311,
+          "avg_entry": 0.7363714753360624,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.027897146523826043,
+        "split_half_roi_h2": 0.01892580205222335
+      },
+      {
+        "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
+        "userName": "00gringo00",
+        "rank": "3",
+        "n_simulated": 914,
+        "skipped": {
+          "SELL_OR_OTHER": 57
+        },
+        "total_pnl": 48364.89361387928,
+        "total_staked": 91400.0,
+        "roi": 0.5291563852722022,
+        "hit_rate": 0.8676148796498906,
+        "wins": 793,
+        "losses": 121,
+        "profit_factor": 5.003766182891299,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 52.91563852722022,
+        "max_single_loss": -99.84615384615384,
+        "longest_losing_streak": 119,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will BV Borussia 09 Dortmund win on 2026-09-08?",
+            "pnl": 16569.847741640526
+          },
+          {
+            "title": "Will Brighton & Hove Albion FC win on 2026-09-13?",
+            "pnl": 15590.814019806212
+          },
+          {
+            "title": "Will Arsenal FC win on 2026-09-09?",
+            "pnl": 11708.663379035892
+          },
+          {
+            "title": "Will Sevilla FC win on 2026-09-11?",
+            "pnl": 9456.016526540123
+          },
+          {
+            "title": "Broncos vs. Chiefs",
+            "pnl": 4166.8240355034295
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9511524505938649,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8676148796498906,
+          "wilson_lower_95": 0.8440965254447718,
+          "avg_entry": 0.5735701887196937,
+          "full_kelly_fraction": 0.6895500341483201,
+          "conservative_kelly_fraction": 0.6343982750944498,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.7332456095506621,
+        "split_half_roi_h2": 0.3250671609937423
+      },
+      {
+        "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
+        "userName": "vito3corleone",
+        "rank": "4",
+        "n_simulated": 603,
+        "skipped": {},
+        "total_pnl": -13527.737843798383,
+        "total_staked": 60300.0,
+        "roi": -0.22434059442451712,
+        "hit_rate": 0.39303482587064675,
+        "wins": 237,
+        "losses": 366,
+        "profit_factor": 0.6252846261085351,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -22.434059442451712,
+        "max_single_loss": -99.84126984126983,
+        "longest_losing_streak": 189,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Brentford FC win on 2026-08-22?",
+            "pnl": 6561.522167112071
+          },
+          {
+            "title": "Will LASK Linz win on 2026-08-25?",
+            "pnl": 4938.619065584014
+          },
+          {
+            "title": "Fulham FC vs. Chelsea FC: O/U 4.5",
+            "pnl": 4740.509858117248
+          },
+          {
+            "title": "Will Real Racing Club win on 2026-08-28?",
+            "pnl": 1842.7924565676371
+          },
+          {
+            "title": "Will Arsenal FC win on 2026-08-31?",
+            "pnl": 1762.7807183456873
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8791773221861482,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.39303482587064675,
+          "wilson_lower_95": 0.3548449041943528,
+          "avg_entry": 0.5741594890787728,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.20361929104296697,
+        "split_half_roi_h2": -0.24499328421871117
+      },
+      {
+        "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+        "userName": "TheReturnOfDarthMaul",
+        "rank": "5",
+        "n_simulated": 967,
+        "skipped": {
+          "SELL_OR_OTHER": 26,
+          "UNPRICED": 7
+        },
+        "total_pnl": 11303.421835264673,
+        "total_staked": 96700.0,
+        "roi": 0.11689164255702868,
+        "hit_rate": 0.8345398138572906,
+        "wins": 807,
+        "losses": 156,
+        "profit_factor": 4.139521835895079,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 11.689164255702869,
+        "max_single_loss": -66.66666760683758,
+        "longest_losing_streak": 57,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will the Fed increase interest rates by 25 bps after the September 2026 meeting?",
+            "pnl": 14628.809479527275
+          },
+          {
+            "title": "Will the Fed increase interest rates by 25 bps after the October 2026 meeting?",
+            "pnl": 158.59926591338947
+          },
+          {
+            "title": "Another Fed rate hike in 2026?",
+            "pnl": 73.1707298053242
+          },
+          {
+            "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+            "pnl": 18.048618048618067
+          },
+          {
+            "title": "Will Anthropic or OpenAI IPO first?",
+            "pnl": 12.759693006668556
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.999168118143768,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8345398138572906,
+          "wilson_lower_95": 0.8098035637286413,
+          "avg_entry": 0.8094029354539813,
+          "full_kelly_fraction": 0.1318849189161572,
+          "conservative_kelly_fraction": 0.0021019645586576718,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.12769143213436432,
+        "split_half_roi_h2": 0.10611416659452229
+      },
+      {
+        "proxyWallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+        "userName": "totoro3miyazaki",
+        "rank": "6",
+        "n_simulated": 587,
+        "skipped": {},
+        "total_pnl": 10800.946337985824,
+        "total_staked": 58700.0,
+        "roi": 0.18400249298101914,
+        "hit_rate": 0.666098807495741,
+        "wins": 391,
+        "losses": 196,
+        "profit_factor": 1.5528658486798028,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 18.400249298101915,
+        "max_single_loss": -99.86301370268343,
+        "longest_losing_streak": 164,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Brentford FC win on 2026-09-18?",
+            "pnl": 7989.999185840765
+          },
+          {
+            "title": "Will SS Lazio win on 2026-09-07?",
+            "pnl": 3152.2857132255526
+          },
+          {
+            "title": "Will Rayo Vallecano de Madrid win on 2026-09-19?",
+            "pnl": 2972.9521168380156
+          },
+          {
+            "title": "Will Fulham FC win on 2026-09-05?",
+            "pnl": 2906.945304113056
+          },
+          {
+            "title": "Will Stade Rennais FC 1901 win on 2026-09-06?",
+            "pnl": 2887.7403921583864
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.6562866811654018,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.666098807495741,
+          "wilson_lower_95": 0.6269759214133613,
+          "avg_entry": 0.5613607413643953,
+          "full_kelly_fraction": 0.23877950746391322,
+          "conservative_kelly_fraction": 0.14958802422989506,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.18635356955910992,
+        "split_half_roi_h2": 0.18165941326203763
+      },
+      {
+        "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+        "userName": "RN1",
+        "rank": "7",
+        "n_simulated": 587,
+        "skipped": {
+          "UNPRICED": 12,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 115826.62207305993,
+        "total_staked": 58700.0,
+        "roi": 1.9731962874456548,
+        "hit_rate": 0.49233390119250425,
+        "wins": 289,
+        "losses": 296,
+        "profit_factor": 5.252978392189736,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 197.31962874456548,
+        "max_single_loss": -99.81481481481481,
+        "longest_losing_streak": 13,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Independiente Santa Fe vs. AD Cali: O/U 6.5",
+            "pnl": 99800.0
+          },
+          {
+            "title": "Golden State Valkyries vs. Portland Fire",
+            "pnl": 19326.784650906186
+          },
+          {
+            "title": "Hangzhou Open, Qualification: Taro Daniel vs Hayato Matsuoka",
+            "pnl": 6481.649268357105
+          },
+          {
+            "title": "Independiente Santa Fe vs. AD Cali: O/U 1.5",
+            "pnl": 2244.998025450694
+          },
+          {
+            "title": "San Diego 2: Mitchell Krueger vs Sebastian Gorzny",
+            "pnl": 730.7209830123819
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9768630980388189,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.49233390119250425,
+          "wilson_lower_95": 0.4520712370673835,
+          "avg_entry": 0.4408811575798978,
+          "full_kelly_fraction": 0.09202469977562777,
+          "conservative_kelly_fraction": 0.020013776389739075,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.21823149201415767,
+        "split_half_roi_h2": 4.15717023092091
+      },
+      {
+        "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
+        "userName": "SPCEXBUYER",
+        "rank": "8",
+        "n_simulated": 797,
+        "skipped": {
+          "UNPRICED": 1,
+          "SELL_OR_OTHER": 1,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 69277.89449633902,
+        "total_staked": 79700.0,
+        "roi": 0.8692333061021208,
+        "hit_rate": 0.918444165621079,
+        "wins": 732,
+        "losses": 65,
+        "profit_factor": 13.556290715158324,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 86.92333061021208,
+        "max_single_loss": -99.79591843744271,
+        "longest_losing_streak": 21,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Counter-Strike: MOUZ vs Team Falcons (BO3) - BLAST Open Porto Group B",
+            "pnl": 40285.18406941873
+          },
+          {
+            "title": "LoL: HANJIN BRION vs BNK FEARX - Game 1 Winner",
+            "pnl": 10079.558060256726
+          },
+          {
+            "title": "Counter-Strike: MOUZ vs Team Falcons - Map 2 Winner",
+            "pnl": 7561.894266744903
+          },
+          {
+            "title": "Map Handicap: FAL (-1.5) vs Lynn Vision (+1.5)",
+            "pnl": 5989.3249497937895
+          },
+          {
+            "title": "Valorant: LOUD vs FURIA Esports (BO3) - VCT Americas Stage 2 Playoffs",
+            "pnl": 3716.6036372315566
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9042357367803091,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.918444165621079,
+          "wilson_lower_95": 0.8973753659833112,
+          "avg_entry": 0.48719500050991216,
+          "full_kelly_fraction": 0.8409613118826518,
+          "conservative_kelly_fraction": 0.7998759097147367,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.6988002189795467,
+        "split_half_roi_h2": 1.039239242630403
+      },
+      {
+        "proxyWallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+        "userName": "ndb1",
+        "rank": "9",
+        "n_simulated": 0,
+        "skipped": {},
+        "total_pnl": 0.0,
+        "total_staked": 0.0,
+        "roi": 0.0,
+        "hit_rate": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "profit_factor": 0.0,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.0,
+        "max_single_loss": 0.0,
+        "longest_losing_streak": 0,
+        "insufficient_n": true,
+        "top5_markets": [],
+        "concentration_top5_share_of_positive": 0.0,
+        "insufficient_n_flag": "INSUFFICIENT N",
+        "kelly": {
+          "empirical_hit_rate": 0.0,
+          "wilson_lower_95": 0.0,
+          "avg_entry": null,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": null,
+        "split_half_roi_h2": null
+      },
+      {
+        "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
+        "userName": "kilian7kilian",
+        "rank": "10",
+        "n_simulated": 269,
+        "skipped": {
+          "SELL_OR_OTHER": 19,
+          "UNPRICED": 9
+        },
+        "total_pnl": 95.61088173112239,
+        "total_staked": 26900.0,
+        "roi": 0.003554307871045442,
+        "hit_rate": 0.5427509293680297,
+        "wins": 146,
+        "losses": 123,
+        "profit_factor": 1.0078039984069391,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.3554307871045442,
+        "max_single_loss": -99.77777783990122,
+        "longest_losing_streak": 109,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Counter-Strike: Natus Vincere vs M80 - Map 2 Winner",
+            "pnl": 5480.032046763567
+          },
+          {
+            "title": "Counter-Strike: G2 vs Spirit - Map 2 Winner",
+            "pnl": 3106.3791148211917
+          },
+          {
+            "title": "Will Chelsea FC win on 2026-08-30?",
+            "pnl": 1927.17329534875
+          },
+          {
+            "title": "Counter-Strike: Legacy vs FUT Esports (BO3) - BLAST Open Porto Group B",
+            "pnl": 491.40032966200033
+          },
+          {
+            "title": "Winston-Salem Open: Ignacio Buse vs Benjamin Bonzi",
+            "pnl": 447.58582260780395
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9275487612064995,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5427509293680297,
+          "wilson_lower_95": 0.48303368444088607,
+          "avg_entry": 0.5136247211394053,
+          "full_kelly_fraction": 0.05988422827915277,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.13005990754101987,
+        "split_half_roi_h2": 0.1361787883541326
+      },
+      {
+        "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+        "userName": "Flaznorp",
+        "rank": "11",
+        "n_simulated": 908,
+        "skipped": {
+          "UNPRICED": 88,
+          "OUTCOME_INDEX_OOB": 4
+        },
+        "total_pnl": 24497.559654838682,
+        "total_staked": 90800.0,
+        "roi": 0.26979691249822335,
+        "hit_rate": 0.5825991189427313,
+        "wins": 529,
+        "losses": 336,
+        "profit_factor": 2.00864767615009,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 26.979691249822338,
+        "max_single_loss": -99.87341786452475,
+        "longest_losing_streak": 15,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Golden State Valkyries vs. Portland Fire",
+            "pnl": 13582.21749866299
+          },
+          {
+            "title": "M25 Yinchuan: Reiya Komagata vs Aziz Dougaz",
+            "pnl": 7289.6228173698055
+          },
+          {
+            "title": "W50 Nanao: Michika Ozeki vs Yidi Yang",
+            "pnl": 4529.660348685758
+          },
+          {
+            "title": "M25 Yinchuan: Colin Sinclair vs Zijiang Yang",
+            "pnl": 4251.270522149294
+          },
+          {
+            "title": "Los Angeles Angels vs. Athletics",
+            "pnl": 1588.0490764185333
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.7679300957385713,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5825991189427313,
+          "wilson_lower_95": 0.5502412786061909,
+          "avg_entry": 0.48120825080121143,
+          "full_kelly_fraction": 0.19543654712725456,
+          "conservative_kelly_fraction": 0.1330650071277977,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.20615171908845809,
+        "split_half_roi_h2": 0.3334421059079887
+      },
+      {
+        "proxyWallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
+        "userName": "Kch-Temp",
+        "rank": "12",
+        "n_simulated": 87,
+        "skipped": {
+          "UNPRICED": 13
+        },
+        "total_pnl": 2211.693926795719,
+        "total_staked": 8700.0,
+        "roi": 0.2542176927351401,
+        "hit_rate": 0.5977011494252874,
+        "wins": 52,
+        "losses": 35,
+        "profit_factor": 1.731401244174084,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 25.421769273514013,
+        "max_single_loss": -99.82456143791936,
+        "longest_losing_streak": 18,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Coastal Carolina vs. Delaware: O/U 57.5",
+            "pnl": 1512.962962962962
+          },
+          {
+            "title": "Packers vs. Jets: O/U 44.5",
+            "pnl": 1152.9831112719216
+          },
+          {
+            "title": "Browns vs. Buccaneers",
+            "pnl": 1062.2727272727275
+          },
+          {
+            "title": "Vikings vs. Bears: O/U 47.5",
+            "pnl": 800.600000479573
+          },
+          {
+            "title": "Spread: South Carolina (-3.5)",
+            "pnl": 201.28605216876355
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9034491469260285,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5977011494252874,
+          "wilson_lower_95": 0.4926454875362509,
+          "avg_entry": 0.5032104700804597,
+          "full_kelly_fraction": 0.19020263844958918,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.741010434518301,
+        "split_half_roi_h2": -0.22151157764385795
+      },
+      {
+        "proxyWallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+        "userName": "S-Works",
+        "rank": "13",
+        "n_simulated": 0,
+        "skipped": {},
+        "total_pnl": 0.0,
+        "total_staked": 0.0,
+        "roi": 0.0,
+        "hit_rate": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "profit_factor": 0.0,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.0,
+        "max_single_loss": 0.0,
+        "longest_losing_streak": 0,
+        "insufficient_n": true,
+        "top5_markets": [],
+        "concentration_top5_share_of_positive": 0.0,
+        "insufficient_n_flag": "INSUFFICIENT N",
+        "kelly": {
+          "empirical_hit_rate": 0.0,
+          "wilson_lower_95": 0.0,
+          "avg_entry": null,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": null,
+        "split_half_roi_h2": null
+      },
+      {
+        "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
+        "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
+        "rank": "14",
+        "n_simulated": 300,
+        "skipped": {},
+        "total_pnl": 245.11446418597598,
+        "total_staked": 30000.0,
+        "roi": 0.008170482139532533,
+        "hit_rate": 0.26,
+        "wins": 78,
+        "losses": 222,
+        "profit_factor": 1.0344698791392137,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.8170482139532532,
+        "max_single_loss": -99.72972973024105,
+        "longest_losing_streak": 75,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Counter-Strike: BIG vs Nemiga (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": 6171.657284780856
+          },
+          {
+            "title": "Counter-Strike: magic vs Nuclear TigeRES (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": 706.9597248842246
+          },
+          {
+            "title": "Counter-Strike: Eternal Fire vs Heroic (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": 325.7894725772853
+          },
+          {
+            "title": "Counter-Strike: Color vs B8 (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": -1794.8160419795072
+          },
+          {
+            "title": "LoL: Hanwha Life Esports vs T1 (BO5) - LCK Playoffs",
+            "pnl": -5164.475976076874
+          }
+        ],
+        "concentration_top5_share_of_positive": 1.0,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.26,
+          "wilson_lower_95": 0.2136198134598488,
+          "avg_entry": 0.4360626708673333,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.0060199188435679655,
+        "split_half_roi_h2": 0.010321045435497136
+      },
+      {
+        "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
+        "userName": "UpTheBlues",
+        "rank": "15",
+        "n_simulated": 934,
+        "skipped": {
+          "UNPRICED": 65,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": -23752.379710362038,
+        "total_staked": 93400.0,
+        "roi": -0.25430813394391905,
+        "hit_rate": 0.37366167023554603,
+        "wins": 349,
+        "losses": 580,
+        "profit_factor": 0.5365923526659251,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -25.430813394391905,
+        "max_single_loss": -99.88764044943821,
+        "longest_losing_streak": 26,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Porto: Susan Bandecchi vs Oceane Dodin",
+            "pnl": 7028.672682911787
+          },
+          {
+            "title": "Plovdiv 4: Benjamin Hassan vs Pol Martin Tiffon",
+            "pnl": 2908.166318943263
+          },
+          {
+            "title": "Ankara: Aysegul Mert vs Isabella Shinikova",
+            "pnl": 2700.598878264205
+          },
+          {
+            "title": "Plovdiv 4: Daniel Galan vs Calvin Hemery",
+            "pnl": 987.597715510738
+          },
+          {
+            "title": "ASC O\u021belul Gala\u021bi vs. FC Corvinul 1921 Hunedoara: O/U 3.5",
+            "pnl": 515.6916205325124
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8829911702879993,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.37366167023554603,
+          "wilson_lower_95": 0.3432124204468661,
+          "avg_entry": 0.46983536114828695,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.43811317999188854,
+        "split_half_roi_h2": -0.07050308789594964
+      },
+      {
+        "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+        "userName": "beachboy4",
+        "rank": "16",
+        "n_simulated": 990,
+        "skipped": {
+          "UNPRICED": 7,
+          "SELL_OR_OTHER": 3
+        },
+        "total_pnl": 32652.037819689176,
+        "total_staked": 99000.0,
+        "roi": 0.3298185638352442,
+        "hit_rate": 0.8484848484848485,
+        "wins": 840,
+        "losses": 150,
+        "profit_factor": 3.249640030470589,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 32.98185638352442,
+        "max_single_loss": -99.85840624890922,
+        "longest_losing_streak": 34,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Philadelphia Union win on 2026-08-01?",
+            "pnl": 18807.27725427983
+          },
+          {
+            "title": "Will Vancouver Whitecaps FC win on 2026-08-22?",
+            "pnl": 4643.661370295702
+          },
+          {
+            "title": "Will Colorado Rapids SC win on 2026-08-29?",
+            "pnl": 2894.200000000001
+          },
+          {
+            "title": "US Open ATP: Ben Shelton vs Carlos Alcaraz",
+            "pnl": 2530.0
+          },
+          {
+            "title": "Will FC Barcelona win on 2026-05-17?",
+            "pnl": 1717.35417535094
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.6564626904727517,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8484848484848485,
+          "wilson_lower_95": 0.8248052274211313,
+          "avg_entry": 0.636474450908788,
+          "full_kelly_fraction": 0.5832063196275239,
+          "conservative_kelly_fraction": 0.5180675113019066,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.442412145771,
+        "split_half_roi_h2": 0.21722498189948847
+      },
+      {
+        "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+        "userName": "swisstony",
+        "rank": "17",
+        "n_simulated": 843,
+        "skipped": {
+          "UNPRICED": 149,
+          "OUTCOME_INDEX_OOB": 8
+        },
+        "total_pnl": 7948.869614019301,
+        "total_staked": 84300.0,
+        "roi": 0.09429264073569751,
+        "hit_rate": 0.5397390272835113,
+        "wins": 455,
+        "losses": 374,
+        "profit_factor": 1.2915865161008024,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 9.429264073569751,
+        "max_single_loss": -99.86301370144493,
+        "longest_losing_streak": 21,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Cleveland Guardians vs. Los Angeles Angels",
+            "pnl": 3172.90618301242
+          },
+          {
+            "title": "Club Le\u00f3n FC vs. Real Salt Lake: Both Teams to Score",
+            "pnl": 2154.507638839838
+          },
+          {
+            "title": "Independiente del Valle vs. CD Tolima: O/U 2.5",
+            "pnl": 1722.9820745552383
+          },
+          {
+            "title": "Spread: Cleveland Guardians (-1.5)",
+            "pnl": 1701.9170664315327
+          },
+          {
+            "title": "Independiente del Valle vs. CD Tolima: O/U 3.5",
+            "pnl": 1672.614285856458
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.4446321929367789,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5397390272835113,
+          "wilson_lower_95": 0.5059884553172032,
+          "avg_entry": 0.49547247978967973,
+          "full_kelly_fraction": 0.0877386182529317,
+          "conservative_kelly_fraction": 0.02084321490161661,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.15757782439582763,
+        "split_half_roi_h2": 0.0311574219657573
+      },
+      {
+        "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
+        "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
+        "rank": "18",
+        "n_simulated": 992,
+        "skipped": {
+          "SELL_OR_OTHER": 7,
+          "UNPRICED": 1
+        },
+        "total_pnl": 69217.65479077495,
+        "total_staked": 99200.0,
+        "roi": 0.6977586168424894,
+        "hit_rate": 0.7731854838709677,
+        "wins": 767,
+        "losses": 225,
+        "profit_factor": 4.0842075865198675,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 69.77586168424894,
+        "max_single_loss": -99.83870971100416,
+        "longest_losing_streak": 110,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "LoL: T1 vs BNK FEARX - Game 2 Winner",
+            "pnl": 38773.97723971623
+          },
+          {
+            "title": "LoL: Top Esports vs LGD Gaming (BO5) - LPL Playoffs",
+            "pnl": 19764.44710431354
+          },
+          {
+            "title": "LoL: Natus Vincere vs GIANTX - Game 1 Winner",
+            "pnl": 9252.11820256548
+          },
+          {
+            "title": "LoL: Natus Vincere vs GIANTX (BO3) - LEC Regular Season",
+            "pnl": 3612.63135734713
+          },
+          {
+            "title": "Counter-Strike: Legacy vs Team Falcons (BO3) - BLAST Open Porto Group B",
+            "pnl": 2903.58202698496
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.89803541678756,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.7731854838709677,
+          "wilson_lower_95": 0.7461004196972345,
+          "avg_entry": 0.4875248887860887,
+          "full_kelly_fraction": 0.5574135969417683,
+          "conservative_kelly_fraction": 0.5045621245852353,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 1.2119358024742428,
+        "split_half_roi_h2": 0.18358143121073614
+      },
+      {
+        "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
+        "userName": "ferrariChampions2026",
+        "rank": "19",
+        "n_simulated": 984,
+        "skipped": {
+          "UNPRICED": 15,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 31813.73496393662,
+        "total_staked": 98400.0,
+        "roi": 0.3233103146741526,
+        "hit_rate": 0.45528455284552843,
+        "wins": 448,
+        "losses": 535,
+        "profit_factor": 1.7385386282729192,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 32.331031467415265,
+        "max_single_loss": -99.85714285836735,
+        "longest_losing_streak": 50,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Golden State Valkyries vs. Portland Fire",
+            "pnl": 24378.39651251687
+          },
+          {
+            "title": "Los Angeles Angels vs. Athletics",
+            "pnl": 10067.437138809444
+          },
+          {
+            "title": "Miami Marlins vs. Chicago Cubs",
+            "pnl": 5824.209370396249
+          },
+          {
+            "title": "W15 Maanshan: Yanan Hou vs Jiayu Xu",
+            "pnl": 3100.0
+          },
+          {
+            "title": "San Diego 2: Keaton Hance vs Andres Martin",
+            "pnl": 2070.4230412781267
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8014561751266236,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.45528455284552843,
+          "wilson_lower_95": 0.4244024453006029,
+          "avg_entry": 0.421826810313313,
+          "full_kelly_fraction": 0.057868028350374134,
+          "conservative_kelly_fraction": 0.0044547810815746235,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.2292692492298824,
+        "split_half_roi_h2": 0.41735138011842293
+      },
+      {
+        "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
+        "userName": "sainttroplay",
+        "rank": "20",
+        "n_simulated": 546,
+        "skipped": {
+          "UNPRICED": 2
+        },
+        "total_pnl": 62653.65853634225,
+        "total_staked": 54600.0,
+        "roi": 1.1475029035960118,
+        "hit_rate": 0.8791208791208791,
+        "wins": 480,
+        "losses": 66,
+        "profit_factor": 10.51432075961228,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 114.7502903596012,
+        "max_single_loss": -99.80392156862744,
+        "longest_losing_streak": 62,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Sevilla FC win on 2026-08-15?",
+            "pnl": 23820.48103763498
+          },
+          {
+            "title": "FC Bayern M\u00fcnchen leading at halftime?",
+            "pnl": 19414.42957124973
+          },
+          {
+            "title": "Spread: FC Bayern M\u00fcnchen (-1.5)",
+            "pnl": 11729.999742843294
+          },
+          {
+            "title": "Spread: Manchester City FC (-1.5)",
+            "pnl": 7105.440080276515
+          },
+          {
+            "title": "Will Manchester City win on 2026-08-16?",
+            "pnl": 3477.914290334889
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9466977176951368,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8791208791208791,
+          "wilson_lower_95": 0.8490954536806372,
+          "avg_entry": 0.4297326402007326,
+          "full_kelly_fraction": 0.7880307915191395,
+          "conservative_kelly_fraction": 0.7353793028370399,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.8957039808959713,
+        "split_half_roi_h2": 1.3993018262960526
+      },
+      {
+        "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
+        "userName": "mentionmarket",
+        "rank": "21",
+        "n_simulated": 964,
+        "skipped": {
+          "OUTCOME_INDEX_OOB": 1,
+          "UNPRICED": 35
+        },
+        "total_pnl": -95104.65524811206,
+        "total_staked": 96400.0,
+        "roi": -0.9865628137770961,
+        "hit_rate": 0.006224066390041493,
+        "wins": 6,
+        "losses": 958,
+        "profit_factor": 0.0048326944166571465,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -98.6562813777096,
+        "max_single_loss": -99.75961538461539,
+        "longest_losing_streak": 958,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Arizona Diamondbacks vs. San Francisco Giants",
+            "pnl": 222.051393728223
+          },
+          {
+            "title": "New York Yankees vs. Chicago White Sox",
+            "pnl": 191.76470588235293
+          },
+          {
+            "title": "Colorado Rockies vs. Washington Nationals",
+            "pnl": 48.02758620689656
+          },
+          {
+            "title": "Will Spain win the 2026 FIFA World Cup?",
+            "pnl": -95566.49893392948
+          }
+        ],
+        "concentration_top5_share_of_positive": 1.0,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.006224066390041493,
+          "wilson_lower_95": 0.002855536265230151,
+          "avg_entry": 0.41149379050850626,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.9975490197008391,
+        "split_half_roi_h2": -0.9755766078533529
+      },
+      {
+        "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+        "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "rank": "22",
+        "n_simulated": 849,
+        "skipped": {
+          "UNPRICED": 51
+        },
+        "total_pnl": -8938.757985593893,
+        "total_staked": 84900.0,
+        "roi": -0.1052857242119422,
+        "hit_rate": 0.5441696113074205,
+        "wins": 462,
+        "losses": 386,
+        "profit_factor": 0.7636497525283665,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -10.52857242119422,
+        "max_single_loss": -99.87804878114218,
+        "longest_losing_streak": 181,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Toronto Blue Jays vs. Baltimore Orioles",
+            "pnl": 6966.176699598378
+          },
+          {
+            "title": "Spread: Atlanta Braves (-1.5)",
+            "pnl": 4713.599999999996
+          },
+          {
+            "title": "Giants vs. Rams",
+            "pnl": 4614.484684254765
+          },
+          {
+            "title": "Giants vs. Rams: O/U 50.5",
+            "pnl": 1862.0000000000002
+          },
+          {
+            "title": "Dallas Wings vs. Phoenix Mercury",
+            "pnl": 1788.3058412176058
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8211552455535642,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5441696113074205,
+          "wilson_lower_95": 0.51054357708388,
+          "avg_entry": 0.5058833025078916,
+          "full_kelly_fraction": 0.07748434528493212,
+          "conservative_kelly_fraction": 0.009431526195414227,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.18674376414671828,
+        "split_half_roi_h2": -0.39662808436269986
+      },
+      {
+        "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+        "userName": "GoalLineGhost",
+        "rank": "23",
+        "n_simulated": 275,
+        "skipped": {
+          "UNPRICED": 24,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 10263.080726567021,
+        "total_staked": 27500.0,
+        "roi": 0.37320293551152806,
+        "hit_rate": 0.5236363636363637,
+        "wins": 144,
+        "losses": 111,
+        "profit_factor": 2.348228647205279,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 37.3202935511528,
+        "max_single_loss": -99.72972973338203,
+        "longest_losing_streak": 10,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Spread: Oper\u00e1rio Ferrovi\u00e1rio EC (-1.5)",
+            "pnl": 6951.431818181818
+          },
+          {
+            "title": "Will AD Cali win on 2026-09-22?",
+            "pnl": 2092.8417483515636
+          },
+          {
+            "title": "Azerbaijan vs. Tajikistan: O/U 0.5",
+            "pnl": 1228.571222449039
+          },
+          {
+            "title": "Spread: AD Cali (-1.5)",
+            "pnl": 1032.215159689693
+          },
+          {
+            "title": "Will Oper\u00e1rio Ferrovi\u00e1rio EC win on 2026-09-21?",
+            "pnl": 947.0843994110683
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8857027159347587,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5236363636363637,
+          "wilson_lower_95": 0.46468770537223614,
+          "avg_entry": 0.45932026067563636,
+          "full_kelly_fraction": 0.11895415767030049,
+          "conservative_kelly_fraction": 0.00992721625431529,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.7502701979558357,
+        "split_half_roi_h2": -0.0011319554657919276
+      },
+      {
+        "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+        "userName": "balthazar",
+        "rank": "24",
+        "n_simulated": 631,
+        "skipped": {
+          "UNPRICED": 268,
+          "SELL_OR_OTHER": 99,
+          "OUTCOME_INDEX_OOB": 2
+        },
+        "total_pnl": 33523.47291363938,
+        "total_staked": 63100.0,
+        "roi": 0.53127532351251,
+        "hit_rate": 0.5309033280507132,
+        "wins": 335,
+        "losses": 261,
+        "profit_factor": 3.0249736997047902,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 53.127532351251,
+        "max_single_loss": -99.89690721649484,
+        "longest_losing_streak": 11,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will the highest temperature in Houston be between 94-95\u00b0F on September 22?",
+            "pnl": 12692.061403508775
+          },
+          {
+            "title": "Will the highest temperature in Chicago be between 60-61\u00b0F on September 22?",
+            "pnl": 12480.215609334075
+          },
+          {
+            "title": "Will the highest temperature in Panama City be 31\u00b0C on September 22?",
+            "pnl": 5294.221667582082
+          },
+          {
+            "title": "Will the lowest temperature in Miami be between 76-77\u00b0F on September 22?",
+            "pnl": 3325.0
+          },
+          {
+            "title": "Will the lowest temperature in Buenos Aires be 3\u00b0C or below on September 23?",
+            "pnl": 2950.0
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.7707948466029977,
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5309033280507132,
+          "wilson_lower_95": 0.4918952696741883,
+          "avg_entry": 0.5459557725500793,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.05133744227640436,
+        "split_half_roi_h2": 1.1120443780172824
+      },
+      {
+        "proxyWallet": "0xb0e74df9430a089aa102e2207af5fde1967439d2",
+        "userName": "0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033",
+        "rank": "25",
+        "n_simulated": 0,
+        "skipped": {
+          "SELL_OR_OTHER": 21
+        },
+        "total_pnl": 0.0,
+        "total_staked": 0.0,
+        "roi": 0.0,
+        "hit_rate": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "profit_factor": 0.0,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.0,
+        "max_single_loss": 0.0,
+        "longest_losing_streak": 0,
+        "insufficient_n": true,
+        "top5_markets": [],
+        "concentration_top5_share_of_positive": 0.0,
+        "insufficient_n_flag": "INSUFFICIENT N",
+        "kelly": {
+          "empirical_hit_rate": 0.0,
+          "wilson_lower_95": 0.0,
+          "avg_entry": null,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": null,
+        "split_half_roi_h2": null
+      }
+    ],
+    "winners_top10": [
+      {
+        "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+        "userName": "RN1",
+        "rank": "7",
+        "n_simulated": 587,
+        "skipped": {
+          "UNPRICED": 12,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 115826.62207305993,
+        "total_staked": 58700.0,
+        "roi": 1.9731962874456548,
+        "hit_rate": 0.49233390119250425,
+        "wins": 289,
+        "losses": 296,
+        "profit_factor": 5.252978392189736,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 197.31962874456548,
+        "max_single_loss": -99.81481481481481,
+        "longest_losing_streak": 13,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Independiente Santa Fe vs. AD Cali: O/U 6.5",
+            "pnl": 99800.0
+          },
+          {
+            "title": "Golden State Valkyries vs. Portland Fire",
+            "pnl": 19326.784650906186
+          },
+          {
+            "title": "Hangzhou Open, Qualification: Taro Daniel vs Hayato Matsuoka",
+            "pnl": 6481.649268357105
+          },
+          {
+            "title": "Independiente Santa Fe vs. AD Cali: O/U 1.5",
+            "pnl": 2244.998025450694
+          },
+          {
+            "title": "San Diego 2: Mitchell Krueger vs Sebastian Gorzny",
+            "pnl": 730.7209830123819
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9768630980388189,
+        "market_pnl": {
+          "Independiente Santa Fe vs. AD Cali: O/U 6.5": 99800.0,
+          "Golden State Valkyries vs. Portland Fire": 19326.784650906186,
+          "Hangzhou Open, Qualification: Taro Daniel vs Hayato Matsuoka": 6481.649268357105,
+          "Independiente Santa Fe vs. AD Cali: O/U 1.5": 2244.998025450694,
+          "San Diego 2: Mitchell Krueger vs Sebastian Gorzny": 730.7209830123819,
+          "Independiente Santa Fe vs. AD Cali: Both Teams to Score": 661.4441352657889,
+          "San Diego 2: Darwin Blanch vs J.J. Wolf": 647.1352065941886,
+          "Connecticut Sun vs. Washington Mystics: O/U 157.5": 569.789420620991,
+          "Independiente Medell\u00edn vs. Jaguares de C\u00f3rdoba FC: O/U 3.5": 509.21481060337965,
+          "Toronto Tempo vs. Chicago Sky: O/U 178.5": 301.4046799097505,
+          "Chengdu Open: Sebastian Baez vs Jenson Brooksby": 135.20090282261086,
+          "Buenos Aires 2: Juan Bautista Torres vs Juan Pablo Ficovich": 110.17418858550528,
+          "Hangzhou Open, Qualification: Alex Bolt vs Akira Santillan": 39.90025411116966,
+          "Independiente Santa Fe vs. AD Cali: Draw at halftime?": 31.578944148199525,
+          "Independiente Medell\u00edn vs. Jaguares de C\u00f3rdoba FC: O/U 5.5": 23.781992157076715,
+          "Los Angeles Sparks vs. Las Vegas Aces": 15.877896405426824,
+          "Spread: Independiente Medell\u00edn (-1.5)": -26.470633910006228,
+          "Korea Open: Kamilla Rakhimova vs Katie Volynets": -41.49795478664933,
+          "Chengdu Open, Qualification: Alexandre Muller vs Petr Bar Biryukov": -44.375,
+          "Chengdu Open, Qualification: Lloyd Harris vs Alexis Galarneau": -69.23077046153841
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.49233390119250425,
+          "wilson_lower_95": 0.4520712370673835,
+          "avg_entry": 0.4408811575798978,
+          "full_kelly_fraction": 0.09202469977562777,
+          "conservative_kelly_fraction": 0.020013776389739075,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.21823149201415767,
+        "strip_half_roi_h2": 4.15717023092091,
+        "split_half_roi_h2": 4.15717023092091
+      },
+      {
+        "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
+        "userName": "sainttroplay",
+        "rank": "20",
+        "n_simulated": 546,
+        "skipped": {
+          "UNPRICED": 2
+        },
+        "total_pnl": 62653.65853634225,
+        "total_staked": 54600.0,
+        "roi": 1.1475029035960118,
+        "hit_rate": 0.8791208791208791,
+        "wins": 480,
+        "losses": 66,
+        "profit_factor": 10.51432075961228,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 114.7502903596012,
+        "max_single_loss": -99.80392156862744,
+        "longest_losing_streak": 62,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Sevilla FC win on 2026-08-15?",
+            "pnl": 23820.48103763498
+          },
+          {
+            "title": "FC Bayern M\u00fcnchen leading at halftime?",
+            "pnl": 19414.42957124973
+          },
+          {
+            "title": "Spread: FC Bayern M\u00fcnchen (-1.5)",
+            "pnl": 11729.999742843294
+          },
+          {
+            "title": "Spread: Manchester City FC (-1.5)",
+            "pnl": 7105.440080276515
+          },
+          {
+            "title": "Will Manchester City win on 2026-08-16?",
+            "pnl": 3477.914290334889
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9466977176951368,
+        "market_pnl": {
+          "Will Sevilla FC win on 2026-08-15?": 23820.48103763498,
+          "FC Bayern M\u00fcnchen leading at halftime?": 19414.42957124973,
+          "Spread: FC Bayern M\u00fcnchen (-1.5)": 11729.999742843294,
+          "Spread: Manchester City FC (-1.5)": 7105.440080276515,
+          "Will Manchester City win on 2026-08-16?": 3477.914290334889,
+          "Will Arsenal FC win on 2026-08-16?": 1469.7029578301763,
+          "FC Internazionale Milano vs. SSC Napoli: O/U 2.5": 1018.2126593076828,
+          "Arsenal FC vs. Manchester City: O/U 2.5": 874.0343167020302,
+          "Spread: Manchester City FC (-2.5)": 189.99492185889423,
+          "RC Deportivo A Coru\u00f1a vs. Elche CF: O/U 2.5": 138.64406779661022,
+          "Will Ipswich Town FC win on 2026-09-04?": -397.7772638818692,
+          "Will Villarreal CF win on 2026-08-16?": -6187.417845610682
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8791208791208791,
+          "wilson_lower_95": 0.8490954536806372,
+          "avg_entry": 0.4297326402007326,
+          "full_kelly_fraction": 0.7880307915191395,
+          "conservative_kelly_fraction": 0.7353793028370399,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.8957039808959713,
+        "strip_half_roi_h2": 1.3993018262960526,
+        "split_half_roi_h2": 1.3993018262960526
+      },
+      {
+        "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
+        "userName": "SPCEXBUYER",
+        "rank": "8",
+        "n_simulated": 797,
+        "skipped": {
+          "UNPRICED": 1,
+          "SELL_OR_OTHER": 1,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 69277.89449633902,
+        "total_staked": 79700.0,
+        "roi": 0.8692333061021208,
+        "hit_rate": 0.918444165621079,
+        "wins": 732,
+        "losses": 65,
+        "profit_factor": 13.556290715158324,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 86.92333061021208,
+        "max_single_loss": -99.79591843744271,
+        "longest_losing_streak": 21,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Counter-Strike: MOUZ vs Team Falcons (BO3) - BLAST Open Porto Group B",
+            "pnl": 40285.18406941873
+          },
+          {
+            "title": "LoL: HANJIN BRION vs BNK FEARX - Game 1 Winner",
+            "pnl": 10079.558060256726
+          },
+          {
+            "title": "Counter-Strike: MOUZ vs Team Falcons - Map 2 Winner",
+            "pnl": 7561.894266744903
+          },
+          {
+            "title": "Map Handicap: FAL (-1.5) vs Lynn Vision (+1.5)",
+            "pnl": 5989.3249497937895
+          },
+          {
+            "title": "Valorant: LOUD vs FURIA Esports (BO3) - VCT Americas Stage 2 Playoffs",
+            "pnl": 3716.6036372315566
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9042357367803091,
+        "market_pnl": {
+          "Counter-Strike: MOUZ vs Team Falcons (BO3) - BLAST Open Porto Group B": 40285.18406941873,
+          "LoL: HANJIN BRION vs BNK FEARX - Game 1 Winner": 10079.558060256726,
+          "Counter-Strike: MOUZ vs Team Falcons - Map 2 Winner": 7561.894266744903,
+          "Map Handicap: FAL (-1.5) vs Lynn Vision (+1.5)": 5989.3249497937895,
+          "Valorant: LOUD vs FURIA Esports (BO3) - VCT Americas Stage 2 Playoffs": 3716.6036372315566,
+          "LoL: EDward Gaming vs Ninjas in Pyjamas - Game 3 Winner": 2485.1837957051343,
+          "LoL: EDward Gaming vs Ninjas in Pyjamas - Game 2 Winner": 2391.7142709628865,
+          "Map Handicap: FAL (-1.5) vs MOUZ (+1.5)": 966.8492702638129,
+          "Map Handicap: MOUZ (-1.5) vs 9z (+1.5)": 477.12141891327985,
+          "LoL: Top Esports vs LGD Gaming (BO5) - LPL Playoffs": 465.99999988900004,
+          "Counter-Strike: MOUZ vs 9z (BO3) - BLAST Open Porto Group B": 375.8461114743714,
+          "Counter-Strike: MOUZ vs Team Falcons - Map 1 Winner": -1796.3265307807576,
+          "Counter-Strike: Team Falcons vs Lynn Vision (BO3) - BLAST Open Porto Group B": -3721.0588235344867
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.918444165621079,
+          "wilson_lower_95": 0.8973753659833112,
+          "avg_entry": 0.48719500050991216,
+          "full_kelly_fraction": 0.8409613118826518,
+          "conservative_kelly_fraction": 0.7998759097147367,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.6988002189795467,
+        "strip_half_roi_h2": 1.039239242630403,
+        "split_half_roi_h2": 1.039239242630403
+      },
+      {
+        "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
+        "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
+        "rank": "18",
+        "n_simulated": 992,
+        "skipped": {
+          "SELL_OR_OTHER": 7,
+          "UNPRICED": 1
+        },
+        "total_pnl": 69217.65479077495,
+        "total_staked": 99200.0,
+        "roi": 0.6977586168424894,
+        "hit_rate": 0.7731854838709677,
+        "wins": 767,
+        "losses": 225,
+        "profit_factor": 4.0842075865198675,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 69.77586168424894,
+        "max_single_loss": -99.83870971100416,
+        "longest_losing_streak": 110,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "LoL: T1 vs BNK FEARX - Game 2 Winner",
+            "pnl": 38773.97723971623
+          },
+          {
+            "title": "LoL: Top Esports vs LGD Gaming (BO5) - LPL Playoffs",
+            "pnl": 19764.44710431354
+          },
+          {
+            "title": "LoL: Natus Vincere vs GIANTX - Game 1 Winner",
+            "pnl": 9252.11820256548
+          },
+          {
+            "title": "LoL: Natus Vincere vs GIANTX (BO3) - LEC Regular Season",
+            "pnl": 3612.63135734713
+          },
+          {
+            "title": "Counter-Strike: Legacy vs Team Falcons (BO3) - BLAST Open Porto Group B",
+            "pnl": 2903.58202698496
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.89803541678756,
+        "market_pnl": {
+          "LoL: T1 vs BNK FEARX - Game 2 Winner": 38773.97723971623,
+          "LoL: Top Esports vs LGD Gaming (BO5) - LPL Playoffs": 19764.44710431354,
+          "LoL: Natus Vincere vs GIANTX - Game 1 Winner": 9252.11820256548,
+          "LoL: Natus Vincere vs GIANTX (BO3) - LEC Regular Season": 3612.63135734713,
+          "Counter-Strike: Legacy vs Team Falcons (BO3) - BLAST Open Porto Group B": 2903.58202698496,
+          "Game Handicap: TES (-1.5) vs LGD Gaming (+1.5)": 2566.226217428229,
+          "Map Handicap: VIT (-1.5) vs 9z (+1.5)": 1792.0698337618,
+          "Counter-Strike: Vitality vs 9z (BO3) - BLAST Open Porto Group B": 1128.466501082018,
+          "LoL: Team Vitality vs Fnatic (BO3) - LEC Regular Season": 935.1917153260066,
+          "Counter-Strike: Vitality vs 9z - Map 1 Winner": 729.9889593653797,
+          "LoL: Top Esports vs LGD Gaming - Game 1 Winner": 624.6153750260356,
+          "LoL: T1 vs BNK FEARX - Game 1 Winner": 484.65205237141834,
+          "Game Handicap: T1 (-2.5) vs BNK FEARX (+2.5)": 175.7142783646261,
+          "LoL: T1 vs BNK FEARX (BO5) - LCK Playoffs": -300.9597178981295,
+          "LoL: T1 vs BNK FEARX - Game 4 Winner": -1196.6666666666665,
+          "Counter-Strike: Legacy vs Team Falcons - Map 1 Winner": -1350.51349351339,
+          "LoL: Top Esports vs LGD Gaming - Game 3 Winner": -10677.886194799747
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.7731854838709677,
+          "wilson_lower_95": 0.7461004196972345,
+          "avg_entry": 0.4875248887860887,
+          "full_kelly_fraction": 0.5574135969417683,
+          "conservative_kelly_fraction": 0.5045621245852353,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 1.2119358024742428,
+        "strip_half_roi_h2": 0.18358143121073614,
+        "split_half_roi_h2": 0.18358143121073614
+      },
+      {
+        "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+        "userName": "balthazar",
+        "rank": "24",
+        "n_simulated": 631,
+        "skipped": {
+          "UNPRICED": 268,
+          "SELL_OR_OTHER": 99,
+          "OUTCOME_INDEX_OOB": 2
+        },
+        "total_pnl": 33523.47291363938,
+        "total_staked": 63100.0,
+        "roi": 0.53127532351251,
+        "hit_rate": 0.5309033280507132,
+        "wins": 335,
+        "losses": 261,
+        "profit_factor": 3.0249736997047902,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 53.127532351251,
+        "max_single_loss": -99.89690721649484,
+        "longest_losing_streak": 11,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will the highest temperature in Houston be between 94-95\u00b0F on September 22?",
+            "pnl": 12692.061403508775
+          },
+          {
+            "title": "Will the highest temperature in Chicago be between 60-61\u00b0F on September 22?",
+            "pnl": 12480.215609334075
+          },
+          {
+            "title": "Will the highest temperature in Panama City be 31\u00b0C on September 22?",
+            "pnl": 5294.221667582082
+          },
+          {
+            "title": "Will the lowest temperature in Miami be between 76-77\u00b0F on September 22?",
+            "pnl": 3325.0
+          },
+          {
+            "title": "Will the lowest temperature in Buenos Aires be 3\u00b0C or below on September 23?",
+            "pnl": 2950.0
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.7707948466029977,
+        "market_pnl": {
+          "Will the highest temperature in Houston be between 94-95\u00b0F on September 22?": 12692.061403508775,
+          "Will the highest temperature in Chicago be between 60-61\u00b0F on September 22?": 12480.215609334075,
+          "Will the highest temperature in Panama City be 31\u00b0C on September 22?": 5294.221667582082,
+          "Will the lowest temperature in Miami be between 76-77\u00b0F on September 22?": 3325.0,
+          "Will the lowest temperature in Buenos Aires be 3\u00b0C or below on September 23?": 2950.0,
+          "Will the lowest temperature in New York City be between 60-61\u00b0F on September 22?": 1900.0,
+          "Will the highest temperature in Hong Kong be 31\u00b0C on September 23?": 1145.970695970696,
+          "Will the highest temperature in Shanghai be 28\u00b0C on September 23?": 1128.89528765201,
+          "Will the highest temperature in Austin be between 98-99\u00b0F on September 22?": 1092.307691597633,
+          "Will Russia enter Dobropillia by September 30?": 990.0,
+          "Will \"Bass Persuades\" - Miley Cyrus first week album sales be between 40k and 50k?": 973.3333333333334,
+          "Will the highest temperature in Chicago be between 62-63\u00b0F on September 22?": 700.9516254163252,
+          "Will the next US-Iran senior diplomatic meeting take place in the United States by December 31, 2026?": 480.9522729524035,
+          "Will the highest temperature in Seattle be between 66-67\u00b0F on September 22?": 317.4139770938323,
+          "Eagles vs. Bears: O/U 49.5": 157.1428571428571,
+          "Will the highest temperature in Seoul (Incheon) be 26\u00b0C on September 23?": 138.55,
+          "Will the highest temperature in Madrid be 35\u00b0C on September 24?": 135.14335503683216,
+          "Will Abiy Ahmed be the next Prime Minister of Ethiopia?": 130.76923076923077,
+          "Will the highest temperature in San Francisco be between 68-69\u00b0F on September 22?": 118.5845886517746,
+          "Will the highest temperature in Hong Kong be 30\u00b0C on September 23?": 94.07792328079961
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5309033280507132,
+          "wilson_lower_95": 0.4918952696741883,
+          "avg_entry": 0.5459557725500793,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.05133744227640436,
+        "strip_half_roi_h2": 1.1120443780172824,
+        "split_half_roi_h2": 1.1120443780172824
+      },
+      {
+        "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
+        "userName": "00gringo00",
+        "rank": "3",
+        "n_simulated": 914,
+        "skipped": {
+          "SELL_OR_OTHER": 57
+        },
+        "total_pnl": 48364.89361387928,
+        "total_staked": 91400.0,
+        "roi": 0.5291563852722022,
+        "hit_rate": 0.8676148796498906,
+        "wins": 793,
+        "losses": 121,
+        "profit_factor": 5.003766182891299,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 52.91563852722022,
+        "max_single_loss": -99.84615384615384,
+        "longest_losing_streak": 119,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will BV Borussia 09 Dortmund win on 2026-09-08?",
+            "pnl": 16569.847741640526
+          },
+          {
+            "title": "Will Brighton & Hove Albion FC win on 2026-09-13?",
+            "pnl": 15590.814019806212
+          },
+          {
+            "title": "Will Arsenal FC win on 2026-09-09?",
+            "pnl": 11708.663379035892
+          },
+          {
+            "title": "Will Sevilla FC win on 2026-09-11?",
+            "pnl": 9456.016526540123
+          },
+          {
+            "title": "Broncos vs. Chiefs",
+            "pnl": 4166.8240355034295
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9511524505938649,
+        "market_pnl": {
+          "Will BV Borussia 09 Dortmund win on 2026-09-08?": 16569.847741640526,
+          "Will Brighton & Hove Albion FC win on 2026-09-13?": 15590.814019806212,
+          "Will Arsenal FC win on 2026-09-09?": 11708.663379035892,
+          "Will Sevilla FC win on 2026-09-11?": 9456.016526540123,
+          "Broncos vs. Chiefs": 4166.8240355034295,
+          "Will AS Roma win on 2026-09-14?": 2952.5775840312735,
+          "Will Liverpool FC win on 2026-09-12?": -199.69230769228403,
+          "Will Deportivo Alav\u00e9s win on 2026-09-15?": -11880.157364985873
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8676148796498906,
+          "wilson_lower_95": 0.8440965254447718,
+          "avg_entry": 0.5735701887196937,
+          "full_kelly_fraction": 0.6895500341483201,
+          "conservative_kelly_fraction": 0.6343982750944498,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.7332456095506621,
+        "strip_half_roi_h2": 0.3250671609937423,
+        "split_half_roi_h2": 0.3250671609937423
+      },
+      {
+        "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+        "userName": "GoalLineGhost",
+        "rank": "23",
+        "n_simulated": 275,
+        "skipped": {
+          "UNPRICED": 24,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 10263.080726567021,
+        "total_staked": 27500.0,
+        "roi": 0.37320293551152806,
+        "hit_rate": 0.5236363636363637,
+        "wins": 144,
+        "losses": 111,
+        "profit_factor": 2.348228647205279,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 37.3202935511528,
+        "max_single_loss": -99.72972973338203,
+        "longest_losing_streak": 10,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Spread: Oper\u00e1rio Ferrovi\u00e1rio EC (-1.5)",
+            "pnl": 6951.431818181818
+          },
+          {
+            "title": "Will AD Cali win on 2026-09-22?",
+            "pnl": 2092.8417483515636
+          },
+          {
+            "title": "Azerbaijan vs. Tajikistan: O/U 0.5",
+            "pnl": 1228.571222449039
+          },
+          {
+            "title": "Spread: AD Cali (-1.5)",
+            "pnl": 1032.215159689693
+          },
+          {
+            "title": "Will Oper\u00e1rio Ferrovi\u00e1rio EC win on 2026-09-21?",
+            "pnl": 947.0843994110683
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8857027159347587,
+        "market_pnl": {
+          "Spread: Oper\u00e1rio Ferrovi\u00e1rio EC (-1.5)": 6951.431818181818,
+          "Will AD Cali win on 2026-09-22?": 2092.8417483515636,
+          "Azerbaijan vs. Tajikistan: O/U 0.5": 1228.571222449039,
+          "Spread: AD Cali (-1.5)": 1032.215159689693,
+          "Will Oper\u00e1rio Ferrovi\u00e1rio EC win on 2026-09-21?": 947.0843994110683,
+          "Will Crici\u00fama EC vs. Oper\u00e1rio Ferrovi\u00e1rio EC end in a draw?": 390.96953743400144,
+          "Independiente Santa Fe vs. AD Cali: O/U 1.5": 320.50992872320523,
+          "Will Independiente Santa Fe vs. AD Cali end in a draw?": 220.22416701488402,
+          "DPR Korea leading at halftime?": 199.99998488889028,
+          "Crici\u00fama EC vs. Oper\u00e1rio Ferrovi\u00e1rio EC: O/U 1.5": 196.77049180327876,
+          "Independiente Santa Fe vs. AD Cali: O/U 4.5": 174.99999855555555,
+          "Spread: Independiente Santa Fe (-2.5)": 26.666665608888934,
+          "Spread: Independiente Santa Fe (-1.5)": 9.523809523809533,
+          "Will AS Roma win on 2026-09-23?": 9.523809523809518,
+          "Will Seattle Sounders FC win on 2026-04-12?": 7.843134116878204,
+          "Will Spain win on 2026-09-23?": 6.666666666666686,
+          "Will Seattle Sounders FC vs. Real Salt Lake end in a draw?": 5.333333333333371,
+          "Will Chelsea FC win on 2026-09-23?": 4.830519237470057,
+          "Will Brooklyn FC win on 2026-09-23?": 3.947368421052616,
+          "Will Italy win on 2026-09-23?": 2.2727272727272805
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5236363636363637,
+          "wilson_lower_95": 0.46468770537223614,
+          "avg_entry": 0.45932026067563636,
+          "full_kelly_fraction": 0.11895415767030049,
+          "conservative_kelly_fraction": 0.00992721625431529,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.7502701979558357,
+        "strip_half_roi_h2": -0.0011319554657919276,
+        "split_half_roi_h2": -0.0011319554657919276
+      },
+      {
+        "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+        "userName": "beachboy4",
+        "rank": "16",
+        "n_simulated": 990,
+        "skipped": {
+          "UNPRICED": 7,
+          "SELL_OR_OTHER": 3
+        },
+        "total_pnl": 32652.037819689176,
+        "total_staked": 99000.0,
+        "roi": 0.3298185638352442,
+        "hit_rate": 0.8484848484848485,
+        "wins": 840,
+        "losses": 150,
+        "profit_factor": 3.249640030470589,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 32.98185638352442,
+        "max_single_loss": -99.85840624890922,
+        "longest_losing_streak": 34,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Philadelphia Union win on 2026-08-01?",
+            "pnl": 18807.27725427983
+          },
+          {
+            "title": "Will Vancouver Whitecaps FC win on 2026-08-22?",
+            "pnl": 4643.661370295702
+          },
+          {
+            "title": "Will Colorado Rapids SC win on 2026-08-29?",
+            "pnl": 2894.200000000001
+          },
+          {
+            "title": "US Open ATP: Ben Shelton vs Carlos Alcaraz",
+            "pnl": 2530.0
+          },
+          {
+            "title": "Will FC Barcelona win on 2026-05-17?",
+            "pnl": 1717.35417535094
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.6564626904727517,
+        "market_pnl": {
+          "Will Philadelphia Union win on 2026-08-01?": 18807.27725427983,
+          "Will Vancouver Whitecaps FC win on 2026-08-22?": 4643.661370295702,
+          "Will Colorado Rapids SC win on 2026-08-29?": 2894.200000000001,
+          "US Open ATP: Ben Shelton vs Carlos Alcaraz": 2530.0,
+          "Will FC Barcelona win on 2026-05-17?": 1717.35417535094,
+          "Will England win on 2026-07-11?": 1652.0084129276886,
+          "US Open ATP: Arthur Fery vs Lorenzo Musetti": 1302.15958864619,
+          "Will New York City FC win on 2026-07-25?": 1265.957465810918,
+          "Will Olympique de Marseille win on 2026-05-10?": 1233.0967073987697,
+          "Will Los Angeles Galaxy win on 2026-08-19?": 1132.6619346051093,
+          "US Open WTA: Lucrezia Stefanini vs Dayana Yastremska": 1060.5018400093195,
+          "US Open ATP: Kamil Majchrzak vs Hamad Medjedovic": 1006.7413295532704,
+          "Will Columbus Crew win on 2026-07-25?": 830.3333506770589,
+          "Will Columbus Crew win on 2026-08-19?": 745.3252677816383,
+          "Will Charlotte FC win on 2026-08-15?": 671.4383501682435,
+          "Will Inter Miami CF win on 2026-05-13?": 662.2533454289478,
+          "Will Philadelphia Union win on 2026-07-25?": 604.1602883459434,
+          "Wimbledon ATP: Jannik Sinner vs Novak Djokovic": 596.7949848173181,
+          "Will Colorado Rapids SC win on 2026-08-19?": 573.8322123106523,
+          "US Open ATP: Valentin Vacherot vs Aleksandar Kovacevic": 490.0067074148047
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8484848484848485,
+          "wilson_lower_95": 0.8248052274211313,
+          "avg_entry": 0.636474450908788,
+          "full_kelly_fraction": 0.5832063196275239,
+          "conservative_kelly_fraction": 0.5180675113019066,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.442412145771,
+        "strip_half_roi_h2": 0.21722498189948847,
+        "split_half_roi_h2": 0.21722498189948847
+      },
+      {
+        "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
+        "userName": "ferrariChampions2026",
+        "rank": "19",
+        "n_simulated": 984,
+        "skipped": {
+          "UNPRICED": 15,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": 31813.73496393662,
+        "total_staked": 98400.0,
+        "roi": 0.3233103146741526,
+        "hit_rate": 0.45528455284552843,
+        "wins": 448,
+        "losses": 535,
+        "profit_factor": 1.7385386282729192,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 32.331031467415265,
+        "max_single_loss": -99.85714285836735,
+        "longest_losing_streak": 50,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Golden State Valkyries vs. Portland Fire",
+            "pnl": 24378.39651251687
+          },
+          {
+            "title": "Los Angeles Angels vs. Athletics",
+            "pnl": 10067.437138809444
+          },
+          {
+            "title": "Miami Marlins vs. Chicago Cubs",
+            "pnl": 5824.209370396249
+          },
+          {
+            "title": "W15 Maanshan: Yanan Hou vs Jiayu Xu",
+            "pnl": 3100.0
+          },
+          {
+            "title": "San Diego 2: Keaton Hance vs Andres Martin",
+            "pnl": 2070.4230412781267
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8014561751266236,
+        "market_pnl": {
+          "Golden State Valkyries vs. Portland Fire": 24378.39651251687,
+          "Los Angeles Angels vs. Athletics": 10067.437138809444,
+          "Miami Marlins vs. Chicago Cubs": 5824.209370396249,
+          "W15 Maanshan: Yanan Hou vs Jiayu Xu": 3100.0,
+          "San Diego 2: Keaton Hance vs Andres Martin": 2070.4230412781267,
+          "Golden State Valkyries vs. Portland Fire: O/U 157.5": 1187.7410629424842,
+          "Hangzhou Open, Qualification: Taro Daniel vs Hayato Matsuoka": 1091.8903722982132,
+          "W50 Nanao: Jiangxue HAN vs Kurumi Tamura": 883.9498452086448,
+          "Minnesota Twins vs. San Francisco Giants: O/U 5.5": 864.378615694769,
+          "W50 Nanao: Jia-Jing Lu vs Cheuk Ying Shek": 674.2879736055377,
+          "Spread: Las Vegas Aces (-16.5)": 660.9986414754694,
+          "Los Angeles Angels vs. Athletics: O/U 14.5": 632.4999986125,
+          "Spread: Minnesota Twins (-1.5)": 508.24030551485134,
+          "Spread: Los Angeles Dodgers (-2.5)": 508.0,
+          "Los Angeles Angels vs. Athletics: O/U 12.5": 435.54509952501155,
+          "Chengdu Open: Sebastian Baez vs Jenson Brooksby": 397.85259190348813,
+          "Spread: Los Angeles Dodgers (-6.5)": 391.5613481444155,
+          "Spread: Seattle Mariners (-1.5)": 349.99999428986484,
+          "Spread: Golden State Valkyries (-14.5)": 322.7150044632101,
+          "Spread: Los Angeles Dodgers (-4.5)": 275.7142857142857
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.45528455284552843,
+          "wilson_lower_95": 0.4244024453006029,
+          "avg_entry": 0.421826810313313,
+          "full_kelly_fraction": 0.057868028350374134,
+          "conservative_kelly_fraction": 0.0044547810815746235,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.2292692492298824,
+        "strip_half_roi_h2": 0.41735138011842293,
+        "split_half_roi_h2": 0.41735138011842293
+      },
+      {
+        "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+        "userName": "Flaznorp",
+        "rank": "11",
+        "n_simulated": 908,
+        "skipped": {
+          "UNPRICED": 88,
+          "OUTCOME_INDEX_OOB": 4
+        },
+        "total_pnl": 24497.559654838682,
+        "total_staked": 90800.0,
+        "roi": 0.26979691249822335,
+        "hit_rate": 0.5825991189427313,
+        "wins": 529,
+        "losses": 336,
+        "profit_factor": 2.00864767615009,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 26.979691249822338,
+        "max_single_loss": -99.87341786452475,
+        "longest_losing_streak": 15,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Golden State Valkyries vs. Portland Fire",
+            "pnl": 13582.21749866299
+          },
+          {
+            "title": "M25 Yinchuan: Reiya Komagata vs Aziz Dougaz",
+            "pnl": 7289.6228173698055
+          },
+          {
+            "title": "W50 Nanao: Michika Ozeki vs Yidi Yang",
+            "pnl": 4529.660348685758
+          },
+          {
+            "title": "M25 Yinchuan: Colin Sinclair vs Zijiang Yang",
+            "pnl": 4251.270522149294
+          },
+          {
+            "title": "Los Angeles Angels vs. Athletics",
+            "pnl": 1588.0490764185333
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.7679300957385713,
+        "market_pnl": {
+          "Golden State Valkyries vs. Portland Fire": 13582.21749866299,
+          "M25 Yinchuan: Reiya Komagata vs Aziz Dougaz": 7289.6228173698055,
+          "W50 Nanao: Michika Ozeki vs Yidi Yang": 4529.660348685758,
+          "M25 Yinchuan: Colin Sinclair vs Zijiang Yang": 4251.270522149294,
+          "Los Angeles Angels vs. Athletics": 1588.0490764185333,
+          "Canucks vs. Flames: O/U 4.5": 1183.896135425047,
+          "Golden State Valkyries vs. Portland Fire: O/U 157.5": 980.9136002087625,
+          "Miami Marlins vs. Chicago Cubs: O/U 5.5": 924.6063483440643,
+          "Hangzhou Open, Qualification: Taro Daniel vs Hayato Matsuoka": 890.7897275717871,
+          "Los Angeles Angels vs. Athletics: O/U 12.5": 716.6216240553838,
+          "San Diego 2: Keaton Hance vs Andres Martin": 535.9858971241576,
+          "San Diego Padres vs. Los Angeles Dodgers: O/U 7.5": 379.2521017520003,
+          "Miami Marlins vs. Chicago Cubs: O/U 6.5": 355.5520882686826,
+          "M25 Yinchuan: Chase Ferguson vs Nino Ehrenschneider": 324.361638385805,
+          "Golden State Valkyries vs. Portland Fire: O/U 158.5": 322.2301081970646,
+          "Spread: Minnesota Twins (-1.5)": 284.2307693785503,
+          "Italy vs. Spain: O/U 1.5": 276.19047369614515,
+          "Chengdu Open: Sebastian Baez vs Jenson Brooksby": 246.88895190355814,
+          "Los Angeles Angels vs. Athletics: O/U 10.5": 245.60794502504604,
+          "Houston Astros vs. Seattle Mariners: O/U 7.5": 237.46015419310524
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5825991189427313,
+          "wilson_lower_95": 0.5502412786061909,
+          "avg_entry": 0.48120825080121143,
+          "full_kelly_fraction": 0.19543654712725456,
+          "conservative_kelly_fraction": 0.1330650071277977,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.20615171908845809,
+        "strip_half_roi_h2": 0.3334421059079887,
+        "split_half_roi_h2": 0.3334421059079887
+      }
+    ],
+    "losers_bottom10": [
+      {
+        "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
+        "userName": "mentionmarket",
+        "rank": "21",
+        "n_simulated": 964,
+        "skipped": {
+          "OUTCOME_INDEX_OOB": 1,
+          "UNPRICED": 35
+        },
+        "total_pnl": -95104.65524811206,
+        "total_staked": 96400.0,
+        "roi": -0.9865628137770961,
+        "hit_rate": 0.006224066390041493,
+        "wins": 6,
+        "losses": 958,
+        "profit_factor": 0.0048326944166571465,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -98.6562813777096,
+        "max_single_loss": -99.75961538461539,
+        "longest_losing_streak": 958,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Arizona Diamondbacks vs. San Francisco Giants",
+            "pnl": 222.051393728223
+          },
+          {
+            "title": "New York Yankees vs. Chicago White Sox",
+            "pnl": 191.76470588235293
+          },
+          {
+            "title": "Colorado Rockies vs. Washington Nationals",
+            "pnl": 48.02758620689656
+          },
+          {
+            "title": "Will Spain win the 2026 FIFA World Cup?",
+            "pnl": -95566.49893392948
+          }
+        ],
+        "concentration_top5_share_of_positive": 1.0,
+        "market_pnl": {
+          "Arizona Diamondbacks vs. San Francisco Giants": 222.051393728223,
+          "New York Yankees vs. Chicago White Sox": 191.76470588235293,
+          "Colorado Rockies vs. Washington Nationals": 48.02758620689656,
+          "Will Spain win the 2026 FIFA World Cup?": -95566.49893392948
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.006224066390041493,
+          "wilson_lower_95": 0.002855536265230151,
+          "avg_entry": 0.41149379050850626,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.9975490197008391,
+        "strip_half_roi_h2": -0.9755766078533529,
+        "split_half_roi_h2": -0.9755766078533529
+      },
+      {
+        "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
+        "userName": "UpTheBlues",
+        "rank": "15",
+        "n_simulated": 934,
+        "skipped": {
+          "UNPRICED": 65,
+          "OUTCOME_INDEX_OOB": 1
+        },
+        "total_pnl": -23752.379710362038,
+        "total_staked": 93400.0,
+        "roi": -0.25430813394391905,
+        "hit_rate": 0.37366167023554603,
+        "wins": 349,
+        "losses": 580,
+        "profit_factor": 0.5365923526659251,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -25.430813394391905,
+        "max_single_loss": -99.88764044943821,
+        "longest_losing_streak": 26,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Porto: Susan Bandecchi vs Oceane Dodin",
+            "pnl": 7028.672682911787
+          },
+          {
+            "title": "Plovdiv 4: Benjamin Hassan vs Pol Martin Tiffon",
+            "pnl": 2908.166318943263
+          },
+          {
+            "title": "Ankara: Aysegul Mert vs Isabella Shinikova",
+            "pnl": 2700.598878264205
+          },
+          {
+            "title": "Plovdiv 4: Daniel Galan vs Calvin Hemery",
+            "pnl": 987.597715510738
+          },
+          {
+            "title": "ASC O\u021belul Gala\u021bi vs. FC Corvinul 1921 Hunedoara: O/U 3.5",
+            "pnl": 515.6916205325124
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8829911702879993,
+        "market_pnl": {
+          "Porto: Susan Bandecchi vs Oceane Dodin": 7028.672682911787,
+          "Plovdiv 4: Benjamin Hassan vs Pol Martin Tiffon": 2908.166318943263,
+          "Ankara: Aysegul Mert vs Isabella Shinikova": 2700.598878264205,
+          "Plovdiv 4: Daniel Galan vs Calvin Hemery": 987.597715510738,
+          "ASC O\u021belul Gala\u021bi vs. FC Corvinul 1921 Hunedoara: O/U 3.5": 515.6916205325124,
+          "St. Tropez: David Goffin vs Mark Lajal": 503.0718759960412,
+          "ASC O\u021belul Gala\u021bi vs. FC Corvinul 1921 Hunedoara: O/U 2.5": 412.7563931738336,
+          "Will FC Corvinul 1921 Hunedoara win on 2026-09-21?": 345.18389367113934,
+          "Will Xorazm Fk Urganch win on 2026-09-21?": 299.4587360382238,
+          "Cuiab\u00e1 EC vs. Clube N\u00e1utico Capibaribe: Both Teams to Score": 241.5094339622641,
+          "Spread: Crici\u00fama EC (-2.5)": 29.3406593406593,
+          "Exact Score: Cuiab\u00e1 EC 0 - 2 Clube N\u00e1utico Capibaribe?": 10.5263157894737,
+          "Porto: Lizette Cabrera vs Sinja Kraus": 10.409045560359147,
+          "Will CSD Independiente del Valle win on 2026-09-21?": 7.628205128205124,
+          "Dominica vs. Anguilla: Both Teams to Score in First Half": 5.976383969568417,
+          "Qizilqum Zarafshon leading at halftime?": 4.938271604938265,
+          "Spread: FK Cs\u00edkszereda Miercurea Ciuc (-4.5)": 1.818181818181813,
+          "Exact Score: FC Petrolul Ploie\u015fti 0 - 2 FK Cs\u00edkszereda Miercurea Ciuc?": 1.2244897959183874,
+          "Exact Score: Xorazm Fk Urganch 0 - 2 Qizilqum Zarafshon?": 0.00464684092125367,
+          "ASC O\u021belul Gala\u021bi vs. FC Corvinul 1921 Hunedoara: FC Corvinul 1921 Hunedoara O/U 2.5": 0.0
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.37366167023554603,
+          "wilson_lower_95": 0.3432124204468661,
+          "avg_entry": 0.46983536114828695,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.43811317999188854,
+        "strip_half_roi_h2": -0.07050308789594964,
+        "split_half_roi_h2": -0.07050308789594964
+      },
+      {
+        "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
+        "userName": "vito3corleone",
+        "rank": "4",
+        "n_simulated": 603,
+        "skipped": {},
+        "total_pnl": -13527.737843798383,
+        "total_staked": 60300.0,
+        "roi": -0.22434059442451712,
+        "hit_rate": 0.39303482587064675,
+        "wins": 237,
+        "losses": 366,
+        "profit_factor": 0.6252846261085351,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -22.434059442451712,
+        "max_single_loss": -99.84126984126983,
+        "longest_losing_streak": 189,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will Brentford FC win on 2026-08-22?",
+            "pnl": 6561.522167112071
+          },
+          {
+            "title": "Will LASK Linz win on 2026-08-25?",
+            "pnl": 4938.619065584014
+          },
+          {
+            "title": "Fulham FC vs. Chelsea FC: O/U 4.5",
+            "pnl": 4740.509858117248
+          },
+          {
+            "title": "Will Real Racing Club win on 2026-08-28?",
+            "pnl": 1842.7924565676371
+          },
+          {
+            "title": "Will Arsenal FC win on 2026-08-31?",
+            "pnl": 1762.7807183456873
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8791773221861482,
+        "market_pnl": {
+          "Will Brentford FC win on 2026-08-22?": 6561.522167112071,
+          "Will LASK Linz win on 2026-08-25?": 4938.619065584014,
+          "Fulham FC vs. Chelsea FC: O/U 4.5": 4740.509858117248,
+          "Will Real Racing Club win on 2026-08-28?": 1842.7924565676371,
+          "Will Arsenal FC win on 2026-08-31?": 1762.7807183456873,
+          "Will CA Osasuna win on 2026-08-31?": 1153.9693446088795,
+          "Will SS Lazio win on 2026-08-24?": 711.862218791661,
+          "Will Stade Rennais FC 1901 win on 2026-08-30?": 653.7171314331,
+          "Will Bologna FC 1909 win on 2026-08-24?": 186.02855631940773,
+          "Will Real Madrid CF win on 2026-08-26?": 21.829268292682926,
+          "Will Udinese Calcio win on 2026-08-29?": -199.68118751218304,
+          "Will Valencia CF win on 2026-08-25?": -797.7361853832443,
+          "Will AC Monza win on 2026-08-29?": -897.1775050578696,
+          "Will Brentford FC win on 2026-08-30?": -2709.2322757540146,
+          "Will Lille OSC win on 2026-08-28?": -6386.06660347153,
+          "Will Real Betis Balompi\u00e9 win on 2026-08-25?": -25111.47487179192
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.39303482587064675,
+          "wilson_lower_95": 0.3548449041943528,
+          "avg_entry": 0.5741594890787728,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.20361929104296697,
+        "strip_half_roi_h2": -0.24499328421871117,
+        "split_half_roi_h2": -0.24499328421871117
+      },
+      {
+        "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+        "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "rank": "22",
+        "n_simulated": 849,
+        "skipped": {
+          "UNPRICED": 51
+        },
+        "total_pnl": -8938.757985593893,
+        "total_staked": 84900.0,
+        "roi": -0.1052857242119422,
+        "hit_rate": 0.5441696113074205,
+        "wins": 462,
+        "losses": 386,
+        "profit_factor": 0.7636497525283665,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -10.52857242119422,
+        "max_single_loss": -99.87804878114218,
+        "longest_losing_streak": 181,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Toronto Blue Jays vs. Baltimore Orioles",
+            "pnl": 6966.176699598378
+          },
+          {
+            "title": "Spread: Atlanta Braves (-1.5)",
+            "pnl": 4713.599999999996
+          },
+          {
+            "title": "Giants vs. Rams",
+            "pnl": 4614.484684254765
+          },
+          {
+            "title": "Giants vs. Rams: O/U 50.5",
+            "pnl": 1862.0000000000002
+          },
+          {
+            "title": "Dallas Wings vs. Phoenix Mercury",
+            "pnl": 1788.3058412176058
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.8211552455535642,
+        "market_pnl": {
+          "Toronto Blue Jays vs. Baltimore Orioles": 6966.176699598378,
+          "Spread: Atlanta Braves (-1.5)": 4713.599999999996,
+          "Giants vs. Rams": 4614.484684254765,
+          "Giants vs. Rams: O/U 50.5": 1862.0000000000002,
+          "Dallas Wings vs. Phoenix Mercury": 1788.3058412176058,
+          "Spread: Rams (-4.5)": 1731.0526207556795,
+          "Korea Open: So-Hyun Park vs Robin Montgomery": 604.3220381752077,
+          "Los Angeles Angels vs. Athletics": 579.3500735118926,
+          "Giants vs. Rams: O/U 49.5": 526.8421015119114,
+          "Korea Open: Anna Bondar vs Renata Zarazua": 261.67279079836186,
+          "Spread: Arizona Diamondbacks (-1.5)": 170.125786163522,
+          "Golden Knights vs. Sharks": 127.04545454545456,
+          "Los Angeles Sparks vs. Las Vegas Aces: O/U 179.5": 127.04545454545456,
+          "Sao Paulo Open: Kaitlin Quevedo vs Nadia Podoroska": 78.39285714285714,
+          "Toronto Tempo vs. Chicago Sky": 49.10447761194027,
+          "Miami Marlins vs. Chicago Cubs": 38.08411565592368,
+          "Minnesota Lynx vs. Indiana Fever": 21.66644385026737,
+          "Colts vs. Chiefs": 17.938144329896886,
+          "Giants vs. Rams: O/U 47.5": 11.214965851412003,
+          "St. Tropez: Murphy Cassone vs Clement Tabur": -7.142857142857139
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5441696113074205,
+          "wilson_lower_95": 0.51054357708388,
+          "avg_entry": 0.5058833025078916,
+          "full_kelly_fraction": 0.07748434528493212,
+          "conservative_kelly_fraction": 0.009431526195414227,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.18674376414671828,
+        "strip_half_roi_h2": -0.39662808436269986,
+        "split_half_roi_h2": -0.39662808436269986
+      },
+      {
+        "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
+        "userName": "Papeasy",
+        "rank": "1",
+        "n_simulated": 948,
+        "skipped": {
+          "OUTCOME_INDEX_OOB": 24,
+          "UNPRICED": 28
+        },
+        "total_pnl": -3719.2996987228144,
+        "total_staked": 94800.0,
+        "roi": -0.039233119184839814,
+        "hit_rate": 0.39767932489451474,
+        "wins": 377,
+        "losses": 562,
+        "profit_factor": 0.9307977000707126,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -3.9233119184839813,
+        "max_single_loss": -99.86666666666666,
+        "longest_losing_streak": 31,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Bitcoin Up or Down - August 13, 4:00PM-4:05PM ET",
+            "pnl": 10277.54888493859
+          },
+          {
+            "title": "Bitcoin Up or Down - August 14, 2:00PM-2:05PM ET",
+            "pnl": 3578.935255853051
+          },
+          {
+            "title": "Bitcoin Up or Down - August 14, 11:45AM-11:50AM ET",
+            "pnl": 2818.054320522167
+          },
+          {
+            "title": "Bitcoin Up or Down - August 6, 6:25AM-6:30AM ET",
+            "pnl": 1902.5441365725464
+          },
+          {
+            "title": "Bitcoin Up or Down - August 14, 2:10PM-2:15PM ET",
+            "pnl": 1664.0380448704177
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.6222624086457975,
+        "market_pnl": {
+          "Bitcoin Up or Down - August 13, 4:00PM-4:05PM ET": 10277.54888493859,
+          "Bitcoin Up or Down - August 14, 2:00PM-2:05PM ET": 3578.935255853051,
+          "Bitcoin Up or Down - August 14, 11:45AM-11:50AM ET": 2818.054320522167,
+          "Bitcoin Up or Down - August 6, 6:25AM-6:30AM ET": 1902.5441365725464,
+          "Bitcoin Up or Down - August 14, 2:10PM-2:15PM ET": 1664.0380448704177,
+          "Bitcoin Up or Down - August 13, 5:15PM-5:20PM ET": 1058.0643602979387,
+          "Bitcoin Up or Down - August 6, 6:55AM-7:00AM ET": 1016.8724143027955,
+          "Bitcoin Up or Down - August 14, 12:15PM-12:20PM ET": 973.1249877726566,
+          "Bitcoin Up or Down - August 14, 3:05PM-3:10PM ET": 723.7322515212982,
+          "Bitcoin Up or Down - August 13, 4:20PM-4:25PM ET": 695.7839307821946,
+          "Bitcoin Up or Down - August 14, 12:00PM-12:05PM ET": 548.5713830718423,
+          "Bitcoin Up or Down - August 13, 5:00PM-5:05PM ET": 541.0164835164835,
+          "Bitcoin Up or Down - August 13, 6:25PM-6:30PM ET": 511.1084948020968,
+          "Bitcoin Up or Down - August 13, 5:35PM-5:40PM ET": 504.9491613669937,
+          "Bitcoin Up or Down - August 6, 6:20AM-6:25AM ET": 477.44522228199463,
+          "Bitcoin Up or Down - August 6, 6:35AM-6:40AM ET": 449.0907757684134,
+          "Bitcoin Up or Down - August 6, 6:50AM-6:55AM ET": 399.1632269160161,
+          "Bitcoin Up or Down - August 13, 6:50PM-6:55PM ET": 384.235294117647,
+          "Bitcoin Up or Down - August 6, 8:25AM-8:30AM ET": 363.5669359060654,
+          "Bitcoin Up or Down - August 6, 5:55AM-6:00AM ET": 347.29343074941403
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.39767932489451474,
+          "wilson_lower_95": 0.3669971541638511,
+          "avg_entry": 0.42362870526487345,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.27985325259674576,
+        "strip_half_roi_h2": 0.20138701422706606,
+        "split_half_roi_h2": 0.20138701422706606
+      },
+      {
+        "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+        "userName": "e46m3",
+        "rank": "2",
+        "n_simulated": 513,
+        "skipped": {
+          "UNPRICED": 485,
+          "OUTCOME_INDEX_OOB": 2
+        },
+        "total_pnl": -227.77383826780675,
+        "total_staked": 51300.0,
+        "roi": -0.004440035833680443,
+        "hit_rate": 0.6354775828460039,
+        "wins": 326,
+        "losses": 112,
+        "profit_factor": 0.9223873085269586,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": -0.44400358336804435,
+        "max_single_loss": -99.59514165287088,
+        "longest_losing_streak": 5,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will OpenAI have the best Code Arena | WebDev AI at the end of September 2026?",
+            "pnl": 224.87130293536475
+          },
+          {
+            "title": "Will the price of Bitcoin be greater than $86,000 on September 22?",
+            "pnl": 182.5492007743873
+          },
+          {
+            "title": "Will the highest temperature in Austin be between 98-99\u00b0F on September 23?",
+            "pnl": 178.23487215501783
+          },
+          {
+            "title": "Will the highest temperature in Seoul (Incheon) be 26\u00b0C on September 23?",
+            "pnl": 177.82471054259705
+          },
+          {
+            "title": "Will the highest temperature in Istanbul be 17\u00b0C on September 23?",
+            "pnl": 145.64368197433623
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.3689322022069547,
+        "market_pnl": {
+          "Will OpenAI have the best Code Arena | WebDev AI at the end of September 2026?": 224.87130293536475,
+          "Will the price of Bitcoin be greater than $86,000 on September 22?": 182.5492007743873,
+          "Will the highest temperature in Austin be between 98-99\u00b0F on September 23?": 178.23487215501783,
+          "Will the highest temperature in Seoul (Incheon) be 26\u00b0C on September 23?": 177.82471054259705,
+          "Will the highest temperature in Istanbul be 17\u00b0C on September 23?": 145.64368197433623,
+          "Will no qualifying diplomatic US-Iran meeting occur by September 30, 2026?": 137.55433709234057,
+          "Will PAM win the next Moroccan legislative elections?": 130.60605846717186,
+          "Will \"Choosin' Texas - Ella Langley\" be the #1 US song this week?": 88.55036856636924,
+          "Will Abiy Ahmed be the next Prime Minister of Ethiopia?": 87.5,
+          "Will Jalen Duren play for the Detroit Pistons in 2026-27?": 83.31936467402605,
+          "Will the price of Ethereum be between $2,200 and $2,300 on September 22?": 80.0,
+          "Will Elon Musk\u2019s net worth be between $900B and $1.00T on September 30?": 71.9298245614035,
+          "Will the highest temperature in Sao Paulo be 17\u00b0C on September 23?": 61.59307745293417,
+          "Will the highest temperature in Madrid be 33\u00b0C on September 23?": 54.52976704055223,
+          "Will the Central Bank of Colombia increase the monetary policy interest rate by 50+ bps at the September meeting?": 47.15015641077551,
+          "Will the highest temperature in Miami be between 86-87\u00b0F on September 23?": 44.82758620689654,
+          "Will the highest temperature in Dallas be between 92-93\u00b0F on September 23?": 44.21683130772588,
+          "Will OpenAI have the best AI model on LiveBench (Coding) at the end of September 2026?": 40.751991342849905,
+          "Will the highest temperature in Sao Paulo be 15\u00b0C on September 23?": 39.29001721170397,
+          "Will the highest temperature in Dallas be between 94-95\u00b0F on September 23?": 37.833594976452105
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.6354775828460039,
+          "wilson_lower_95": 0.5929639744706311,
+          "avg_entry": 0.7363714753360624,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.027897146523826043,
+        "strip_half_roi_h2": 0.01892580205222335,
+        "split_half_roi_h2": 0.01892580205222335
+      },
+      {
+        "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
+        "userName": "kilian7kilian",
+        "rank": "10",
+        "n_simulated": 269,
+        "skipped": {
+          "SELL_OR_OTHER": 19,
+          "UNPRICED": 9
+        },
+        "total_pnl": 95.61088173112239,
+        "total_staked": 26900.0,
+        "roi": 0.003554307871045442,
+        "hit_rate": 0.5427509293680297,
+        "wins": 146,
+        "losses": 123,
+        "profit_factor": 1.0078039984069391,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.3554307871045442,
+        "max_single_loss": -99.77777783990122,
+        "longest_losing_streak": 109,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Counter-Strike: Natus Vincere vs M80 - Map 2 Winner",
+            "pnl": 5480.032046763567
+          },
+          {
+            "title": "Counter-Strike: G2 vs Spirit - Map 2 Winner",
+            "pnl": 3106.3791148211917
+          },
+          {
+            "title": "Will Chelsea FC win on 2026-08-30?",
+            "pnl": 1927.17329534875
+          },
+          {
+            "title": "Counter-Strike: Legacy vs FUT Esports (BO3) - BLAST Open Porto Group B",
+            "pnl": 491.40032966200033
+          },
+          {
+            "title": "Winston-Salem Open: Ignacio Buse vs Benjamin Bonzi",
+            "pnl": 447.58582260780395
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.9275487612064995,
+        "market_pnl": {
+          "Counter-Strike: Natus Vincere vs M80 - Map 2 Winner": 5480.032046763567,
+          "Counter-Strike: G2 vs Spirit - Map 2 Winner": 3106.3791148211917,
+          "Will Chelsea FC win on 2026-08-30?": 1927.17329534875,
+          "Counter-Strike: Legacy vs FUT Esports (BO3) - BLAST Open Porto Group B": 491.40032966200033,
+          "Winston-Salem Open: Ignacio Buse vs Benjamin Bonzi": 447.58582260780395,
+          "Counter-Strike: Natus Vincere vs paiN (BO3) - BLAST Open Porto Group A": 266.37743698351744,
+          "Will Real Betis Balompi\u00e9 win on 2026-08-25?": 191.1764705882353,
+          "US Open, Qualification ATP: Sebastian Ofner vs Kei Nishikori": 190.04357779498466,
+          "Will Real Madrid CF win on 2026-08-26?": 104.5408010041093,
+          "Will FC Internazionale Milano win on 2026-08-30?": 84.08991821934256,
+          "Augsburg: Facundo Mena vs Kai Wehnelt": 58.33708697197379,
+          "Counter-Strike: FURIA vs paiN (BO3) - BLAST Open Porto Group A": -187.3522006850077,
+          "Bitcoin Up or Down - August 26, 4:00PM-4:05PM ET": -295.8753171180531,
+          "Will Liverpool FC win on 2026-08-29?": -394.15880372453125,
+          "Counter-Strike: Vitality vs Legacy (BO3) - BLAST Open Porto Group B": -797.7668044051877,
+          "Counter-Strike: MOUZ vs 9z (BO3) - BLAST Open Porto Group B": -10576.371893101556
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5427509293680297,
+          "wilson_lower_95": 0.48303368444088607,
+          "avg_entry": 0.5136247211394053,
+          "full_kelly_fraction": 0.05988422827915277,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": -0.13005990754101987,
+        "strip_half_roi_h2": 0.1361787883541326,
+        "split_half_roi_h2": 0.1361787883541326
+      },
+      {
+        "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
+        "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
+        "rank": "14",
+        "n_simulated": 300,
+        "skipped": {},
+        "total_pnl": 245.11446418597598,
+        "total_staked": 30000.0,
+        "roi": 0.008170482139532533,
+        "hit_rate": 0.26,
+        "wins": 78,
+        "losses": 222,
+        "profit_factor": 1.0344698791392137,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 0.8170482139532532,
+        "max_single_loss": -99.72972973024105,
+        "longest_losing_streak": 75,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Counter-Strike: BIG vs Nemiga (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": 6171.657284780856
+          },
+          {
+            "title": "Counter-Strike: magic vs Nuclear TigeRES (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": 706.9597248842246
+          },
+          {
+            "title": "Counter-Strike: Eternal Fire vs Heroic (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": 325.7894725772853
+          },
+          {
+            "title": "Counter-Strike: Color vs B8 (BO3) - IEM Beijing: Global Qualifier Playoffs",
+            "pnl": -1794.8160419795072
+          },
+          {
+            "title": "LoL: Hanwha Life Esports vs T1 (BO5) - LCK Playoffs",
+            "pnl": -5164.475976076874
+          }
+        ],
+        "concentration_top5_share_of_positive": 1.0,
+        "market_pnl": {
+          "Counter-Strike: BIG vs Nemiga (BO3) - IEM Beijing: Global Qualifier Playoffs": 6171.657284780856,
+          "Counter-Strike: magic vs Nuclear TigeRES (BO3) - IEM Beijing: Global Qualifier Playoffs": 706.9597248842246,
+          "Counter-Strike: Eternal Fire vs Heroic (BO3) - IEM Beijing: Global Qualifier Playoffs": 325.7894725772853,
+          "Counter-Strike: Color vs B8 (BO3) - IEM Beijing: Global Qualifier Playoffs": -1794.8160419795072,
+          "LoL: Hanwha Life Esports vs T1 (BO5) - LCK Playoffs": -5164.475976076874
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.26,
+          "wilson_lower_95": 0.2136198134598488,
+          "avg_entry": 0.4360626708673333,
+          "full_kelly_fraction": null,
+          "conservative_kelly_fraction": null,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.0060199188435679655,
+        "strip_half_roi_h2": 0.010321045435497136,
+        "split_half_roi_h2": 0.010321045435497136
+      },
+      {
+        "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+        "userName": "swisstony",
+        "rank": "17",
+        "n_simulated": 843,
+        "skipped": {
+          "UNPRICED": 149,
+          "OUTCOME_INDEX_OOB": 8
+        },
+        "total_pnl": 7948.869614019301,
+        "total_staked": 84300.0,
+        "roi": 0.09429264073569751,
+        "hit_rate": 0.5397390272835113,
+        "wins": 455,
+        "losses": 374,
+        "profit_factor": 1.2915865161008024,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 9.429264073569751,
+        "max_single_loss": -99.86301370144493,
+        "longest_losing_streak": 21,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Cleveland Guardians vs. Los Angeles Angels",
+            "pnl": 3172.90618301242
+          },
+          {
+            "title": "Club Le\u00f3n FC vs. Real Salt Lake: Both Teams to Score",
+            "pnl": 2154.507638839838
+          },
+          {
+            "title": "Independiente del Valle vs. CD Tolima: O/U 2.5",
+            "pnl": 1722.9820745552383
+          },
+          {
+            "title": "Spread: Cleveland Guardians (-1.5)",
+            "pnl": 1701.9170664315327
+          },
+          {
+            "title": "Independiente del Valle vs. CD Tolima: O/U 3.5",
+            "pnl": 1672.614285856458
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.4446321929367789,
+        "market_pnl": {
+          "Cleveland Guardians vs. Los Angeles Angels": 3172.90618301242,
+          "Club Le\u00f3n FC vs. Real Salt Lake: Both Teams to Score": 2154.507638839838,
+          "Independiente del Valle vs. CD Tolima: O/U 2.5": 1722.9820745552383,
+          "Spread: Cleveland Guardians (-1.5)": 1701.9170664315327,
+          "Independiente del Valle vs. CD Tolima: O/U 3.5": 1672.614285856458,
+          "Will Gangwon FC win on 2026-08-26?": 1443.7857146119186,
+          "Augsburg: Juan Estevez vs Benito Sanchez Martinez": 1089.8157894736844,
+          "US Open, Qualification ATP: Nicolas Mejia vs Liam Draxl": 783.7913301488502,
+          "Real Madrid CF vs. Real Sociedad de F\u00fatbol: Both Teams to Score": 701.0701059939912,
+          "Will Al Faisaly Saudi Club win on 2026-08-26?": 644.3077585372605,
+          "Club Le\u00f3n FC vs. Real Salt Lake: O/U 2.5": 613.9930174895117,
+          "NK Celje vs. \u0160K Slovan Bratislava: \u0160K Slovan Bratislava 1st Half O/U 0.5": 599.0,
+          "Aston Villa FC vs. Arsenal FC: Aston Villa FC O/U 0.5": 551.4286503178664,
+          "ITF W50 Kursumlijska Banja Women: Giorgia Pedone vs Zhibek Kulambayeva": 433.48123363618345,
+          "Augsburg: Juan Manuel La Serna vs Hynek Barton": 398.39500476548284,
+          "Spread: Washington Mystics (-1.5)": 370.5718762580172,
+          "Daejeon Hana Citizen FC vs. Ulsan HD FC: Daejeon Hana Citizen FC O/U 1.5": 351.5217841232074,
+          "Spread: Chicago Cubs (-1.5)": 316.7754985476204,
+          "Exact Score: RC Celta de Vigo 1 - 2 Athletic Club?": 314.2857142857142,
+          "Real Madrid CF leading at halftime?": 287.31706187923896
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.5397390272835113,
+          "wilson_lower_95": 0.5059884553172032,
+          "avg_entry": 0.49547247978967973,
+          "full_kelly_fraction": 0.0877386182529317,
+          "conservative_kelly_fraction": 0.02084321490161661,
+          "badge": "ENGAGE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.15757782439582763,
+        "strip_half_roi_h2": 0.0311574219657573,
+        "split_half_roi_h2": 0.0311574219657573
+      },
+      {
+        "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+        "userName": "TheReturnOfDarthMaul",
+        "rank": "5",
+        "n_simulated": 967,
+        "skipped": {
+          "SELL_OR_OTHER": 26,
+          "UNPRICED": 7
+        },
+        "total_pnl": 11303.421835264673,
+        "total_staked": 96700.0,
+        "roi": 0.11689164255702868,
+        "hit_rate": 0.8345398138572906,
+        "wins": 807,
+        "losses": 156,
+        "profit_factor": 4.139521835895079,
+        "profit_factor_infinite": false,
+        "expectancy_per_100": 11.689164255702869,
+        "max_single_loss": -66.66666760683758,
+        "longest_losing_streak": 57,
+        "insufficient_n": false,
+        "top5_markets": [
+          {
+            "title": "Will the Fed increase interest rates by 25 bps after the September 2026 meeting?",
+            "pnl": 14628.809479527275
+          },
+          {
+            "title": "Will the Fed increase interest rates by 25 bps after the October 2026 meeting?",
+            "pnl": 158.59926591338947
+          },
+          {
+            "title": "Another Fed rate hike in 2026?",
+            "pnl": 73.1707298053242
+          },
+          {
+            "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+            "pnl": 18.048618048618067
+          },
+          {
+            "title": "Will Anthropic or OpenAI IPO first?",
+            "pnl": 12.759693006668556
+          }
+        ],
+        "concentration_top5_share_of_positive": 0.999168118143768,
+        "market_pnl": {
+          "Will the Fed increase interest rates by 25 bps after the September 2026 meeting?": 14628.809479527275,
+          "Will the Fed increase interest rates by 25 bps after the October 2026 meeting?": 158.59926591338947,
+          "Another Fed rate hike in 2026?": 73.1707298053242,
+          "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?": 18.048618048618067,
+          "Will Anthropic or OpenAI IPO first?": 12.759693006668556,
+          "Will 1 Fed rate hike happen in 2026?": 12.398189142134683,
+          "Will Anthropic's valuation hit (HIGH) $1.5T by December 31?": -15.409035409035411,
+          "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?": -54.54545454545453,
+          "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?": -151.04938271604937,
+          "Will Anthropic IPO by December 15, 2026?": -190.30260493917262,
+          "Will Augusto Cury finish in third place in the first round of the 2026 Brazilian presidential election?": -278.6465135822998,
+          "Will Anthropic IPO by December 31, 2026?": -481.2864018442963,
+          "Will Anthropic IPO by November 15, 2026?": -2429.1247471424035
+        },
+        "insufficient_n_flag": "OK",
+        "kelly": {
+          "empirical_hit_rate": 0.8345398138572906,
+          "wilson_lower_95": 0.8098035637286413,
+          "avg_entry": 0.8094029354539813,
+          "full_kelly_fraction": 0.1318849189161572,
+          "conservative_kelly_fraction": 0.0021019645586576718,
+          "badge": "HOLD FIRE",
+          "note": "HOLD FIRE if conservative Kelly \u2264 1% or no edge vs avg entry"
+        },
+        "split_half_roi_h1": 0.12769143213436432,
+        "strip_half_roi_h2": 0.10611416659452229,
+        "split_half_roi_h2": 0.10611416659452229
+      }
+    ],
+    "upper_bound_warning": "ANALYST WARNING: Simulated ROI is an UPPER BOUND on naive copy-trading. Ignores latency, partial fills, fees, market impact, and uses incomplete mark coverage."
+  },
+  "threat_assessment": {
+    "bootstrap_95": {
+      "ci_low": -0.0002225296622680415,
+      "ci_high": 0.4986888192283728,
+      "mean": 0.24966215278712342,
+      "p_roi_le_0": 0.0253,
+      "reps": 10000,
+      "method": "cluster bootstrap by wallet, 10k reps, seed=2031945"
+    },
+    "mirror_counterfactual": {
+      "n": 15488,
+      "mean_orig_pnl": 24.87388260589693,
+      "mean_opp_pnl": -20.896491473756605,
+      "mean_diff_orig_minus_opp": 45.770374079653536,
+      "orig_roi": 0.24873882605896933,
+      "opp_roi": -0.20896491473756604,
+      "sign_wins_orig": 9054,
+      "sign_wins_opp": 6259,
+      "sign_test_p": 1.6789946205554438e-113,
+      "method": "Opposite binary outcome approximated as entry=1-c, exit=1-mark; paired sign test on pnl_orig - pnl_opp"
+    },
+    "persistence": {
+      "spearman_h1_h2": 0.2603049124788256,
+      "spearman_p": 0.24201079068326722,
+      "n_wallets": 22,
+      "method": "Per wallet, chronological split-half ROI; Spearman across wallets with n>=10 simulated buys"
+    },
+    "slippage_curve": [
+      {
+        "slippage_cents": 0,
+        "slippage": 0.0,
+        "n": 15488,
+        "roi": 0.2488543790832851,
+        "total_pnl": 385425.66232419194
+      },
+      {
+        "slippage_cents": 1,
+        "slippage": 0.01,
+        "n": 15488,
+        "roi": 0.1387131642054508,
+        "total_pnl": 214838.94872140218
+      },
+      {
+        "slippage_cents": 2,
+        "slippage": 0.02,
+        "n": 15488,
+        "roi": 0.10222058198184501,
+        "total_pnl": 158319.23737348156
+      },
+      {
+        "slippage_cents": 5,
+        "slippage": 0.05,
+        "n": 15488,
+        "roi": 0.02336774913722711,
+        "total_pnl": 36191.969863737344
+      }
+    ],
+    "concentration": {
+      "top5_markets": [
+        {
+          "title": "Independiente Santa Fe vs. AD Cali: O/U 6.5",
+          "pnl": 99800.0
+        },
+        {
+          "title": "Golden State Valkyries vs. Portland Fire",
+          "pnl": 57287.398662086045
+        },
+        {
+          "title": "Counter-Strike: MOUZ vs Team Falcons (BO3) - BLAST Open Porto Group B",
+          "pnl": 40285.18406941873
+        },
+        {
+          "title": "LoL: T1 vs BNK FEARX - Game 2 Winner",
+          "pnl": 38773.97723971623
+        },
+        {
+          "title": "Will Sevilla FC win on 2026-08-15?",
+          "pnl": 23820.48103763498
+        }
+      ],
+      "share_of_positive_profit": 0.3247805584250699
+    },
+    "risk_ledger": [
+      {
+        "userName": "Papeasy",
+        "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
+        "n": 948,
+        "hit_rate": 0.39767932489451474,
+        "profit_factor": 0.9307977000707126,
+        "expectancy_per_100": -3.9233119184839813,
+        "max_single_loss": -99.86666666666666,
+        "longest_losing_streak": 31,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "e46m3",
+        "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+        "n": 513,
+        "hit_rate": 0.6354775828460039,
+        "profit_factor": 0.9223873085269586,
+        "expectancy_per_100": -0.44400358336804435,
+        "max_single_loss": -99.59514165287088,
+        "longest_losing_streak": 5,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "00gringo00",
+        "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
+        "n": 914,
+        "hit_rate": 0.8676148796498906,
+        "profit_factor": 5.003766182891299,
+        "expectancy_per_100": 52.91563852722022,
+        "max_single_loss": -99.84615384615384,
+        "longest_losing_streak": 119,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.6343982750944498
+      },
+      {
+        "userName": "vito3corleone",
+        "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
+        "n": 603,
+        "hit_rate": 0.39303482587064675,
+        "profit_factor": 0.6252846261085351,
+        "expectancy_per_100": -22.434059442451712,
+        "max_single_loss": -99.84126984126983,
+        "longest_losing_streak": 189,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "TheReturnOfDarthMaul",
+        "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+        "n": 967,
+        "hit_rate": 0.8345398138572906,
+        "profit_factor": 4.139521835895079,
+        "expectancy_per_100": 11.689164255702869,
+        "max_single_loss": -66.66666760683758,
+        "longest_losing_streak": 57,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": 0.0021019645586576718
+      },
+      {
+        "userName": "totoro3miyazaki",
+        "proxyWallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
+        "n": 587,
+        "hit_rate": 0.666098807495741,
+        "profit_factor": 1.5528658486798028,
+        "expectancy_per_100": 18.400249298101915,
+        "max_single_loss": -99.86301370268343,
+        "longest_losing_streak": 164,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.14958802422989506
+      },
+      {
+        "userName": "RN1",
+        "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+        "n": 587,
+        "hit_rate": 0.49233390119250425,
+        "profit_factor": 5.252978392189736,
+        "expectancy_per_100": 197.31962874456548,
+        "max_single_loss": -99.81481481481481,
+        "longest_losing_streak": 13,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.020013776389739075
+      },
+      {
+        "userName": "SPCEXBUYER",
+        "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
+        "n": 797,
+        "hit_rate": 0.918444165621079,
+        "profit_factor": 13.556290715158324,
+        "expectancy_per_100": 86.92333061021208,
+        "max_single_loss": -99.79591843744271,
+        "longest_losing_streak": 21,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.7998759097147367
+      },
+      {
+        "userName": "ndb1",
+        "proxyWallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+        "n": 0,
+        "hit_rate": 0.0,
+        "profit_factor": 0.0,
+        "expectancy_per_100": 0.0,
+        "max_single_loss": 0.0,
+        "longest_losing_streak": 0,
+        "flag": "INSUFFICIENT N",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "kilian7kilian",
+        "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
+        "n": 269,
+        "hit_rate": 0.5427509293680297,
+        "profit_factor": 1.0078039984069391,
+        "expectancy_per_100": 0.3554307871045442,
+        "max_single_loss": -99.77777783990122,
+        "longest_losing_streak": 109,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "Flaznorp",
+        "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+        "n": 908,
+        "hit_rate": 0.5825991189427313,
+        "profit_factor": 2.00864767615009,
+        "expectancy_per_100": 26.979691249822338,
+        "max_single_loss": -99.87341786452475,
+        "longest_losing_streak": 15,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.1330650071277977
+      },
+      {
+        "userName": "Kch-Temp",
+        "proxyWallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
+        "n": 87,
+        "hit_rate": 0.5977011494252874,
+        "profit_factor": 1.731401244174084,
+        "expectancy_per_100": 25.421769273514013,
+        "max_single_loss": -99.82456143791936,
+        "longest_losing_streak": 18,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "S-Works",
+        "proxyWallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+        "n": 0,
+        "hit_rate": 0.0,
+        "profit_factor": 0.0,
+        "expectancy_per_100": 0.0,
+        "max_single_loss": 0.0,
+        "longest_losing_streak": 0,
+        "flag": "INSUFFICIENT N",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
+        "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
+        "n": 300,
+        "hit_rate": 0.26,
+        "profit_factor": 1.0344698791392137,
+        "expectancy_per_100": 0.8170482139532532,
+        "max_single_loss": -99.72972973024105,
+        "longest_losing_streak": 75,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "UpTheBlues",
+        "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
+        "n": 934,
+        "hit_rate": 0.37366167023554603,
+        "profit_factor": 0.5365923526659251,
+        "expectancy_per_100": -25.430813394391905,
+        "max_single_loss": -99.88764044943821,
+        "longest_losing_streak": 26,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "beachboy4",
+        "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+        "n": 990,
+        "hit_rate": 0.8484848484848485,
+        "profit_factor": 3.249640030470589,
+        "expectancy_per_100": 32.98185638352442,
+        "max_single_loss": -99.85840624890922,
+        "longest_losing_streak": 34,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.5180675113019066
+      },
+      {
+        "userName": "swisstony",
+        "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+        "n": 843,
+        "hit_rate": 0.5397390272835113,
+        "profit_factor": 1.2915865161008024,
+        "expectancy_per_100": 9.429264073569751,
+        "max_single_loss": -99.86301370144493,
+        "longest_losing_streak": 21,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.02084321490161661
+      },
+      {
+        "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
+        "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
+        "n": 992,
+        "hit_rate": 0.7731854838709677,
+        "profit_factor": 4.0842075865198675,
+        "expectancy_per_100": 69.77586168424894,
+        "max_single_loss": -99.83870971100416,
+        "longest_losing_streak": 110,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.5045621245852353
+      },
+      {
+        "userName": "ferrariChampions2026",
+        "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
+        "n": 984,
+        "hit_rate": 0.45528455284552843,
+        "profit_factor": 1.7385386282729192,
+        "expectancy_per_100": 32.331031467415265,
+        "max_single_loss": -99.85714285836735,
+        "longest_losing_streak": 50,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": 0.0044547810815746235
+      },
+      {
+        "userName": "sainttroplay",
+        "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
+        "n": 546,
+        "hit_rate": 0.8791208791208791,
+        "profit_factor": 10.51432075961228,
+        "expectancy_per_100": 114.7502903596012,
+        "max_single_loss": -99.80392156862744,
+        "longest_losing_streak": 62,
+        "flag": "OK",
+        "kelly_badge": "ENGAGE",
+        "conservative_kelly": 0.7353793028370399
+      },
+      {
+        "userName": "mentionmarket",
+        "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
+        "n": 964,
+        "hit_rate": 0.006224066390041493,
+        "profit_factor": 0.0048326944166571465,
+        "expectancy_per_100": -98.6562813777096,
+        "max_single_loss": -99.75961538461539,
+        "longest_losing_streak": 958,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+        "n": 849,
+        "hit_rate": 0.5441696113074205,
+        "profit_factor": 0.7636497525283665,
+        "expectancy_per_100": -10.52857242119422,
+        "max_single_loss": -99.87804878114218,
+        "longest_losing_streak": 181,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": 0.009431526195414227
+      },
+      {
+        "userName": "GoalLineGhost",
+        "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+        "n": 275,
+        "hit_rate": 0.5236363636363637,
+        "profit_factor": 2.348228647205279,
+        "expectancy_per_100": 37.3202935511528,
+        "max_single_loss": -99.72972973338203,
+        "longest_losing_streak": 10,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": 0.00992721625431529
+      },
+      {
+        "userName": "balthazar",
+        "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+        "n": 631,
+        "hit_rate": 0.5309033280507132,
+        "profit_factor": 3.0249736997047902,
+        "expectancy_per_100": 53.127532351251,
+        "max_single_loss": -99.89690721649484,
+        "longest_losing_streak": 11,
+        "flag": "OK",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      },
+      {
+        "userName": "0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033",
+        "proxyWallet": "0xb0e74df9430a089aa102e2207af5fde1967439d2",
+        "n": 0,
+        "hit_rate": 0.0,
+        "profit_factor": 0.0,
+        "expectancy_per_100": 0.0,
+        "max_single_loss": 0.0,
+        "longest_losing_streak": 0,
+        "flag": "INSUFFICIENT N",
+        "kelly_badge": "HOLD FIRE",
+        "conservative_kelly": null
+      }
+    ]
+  },
+  "verdict": {
+    "question": "Should you believe the leaderboard?",
+    "assessment": "ASSESSMENT",
+    "confidence": "MODERATE",
+    "summary": "MONTH PnL leaderboard is a real ranking of realized profits, but it is survivorship-biased, volume-mixed, and not an out-of-sample edge certificate. Follow-the-leader simulation on the fetched trade window is an UPPER BOUND on copyability (perfect fill, no latency, partial price coverage).",
+    "calibrated": "SKEPTICAL \u2014 bootstrap mass near/below zero or CI crosses zero; treat leaderboard as weak copy signal."
+  },
+  "x_sentiment_annex": {
+    "label": "UNVERIFIED / LOW CONFIDENCE",
+    "method": "Public web search only (no X DeepSearch). Mentions scraped from third-party leaderboard pages and search snippets as of 2026-09-23 CT.",
+    "findings": [
+      {
+        "wallet_or_name": "e46m3",
+        "notes": "Appears on Polycopy politics (#2, ~+$347K / 30d) and finance (#1, ~+$180K) category boards dated ~2026-09-16; PolyPeek smart-money list also cites the handle. UNVERIFIED third-party aggregates.",
+        "confidence": "LOW"
+      },
+      {
+        "wallet_or_name": "balthazar",
+        "notes": "Cited as top politics P&L on Polycopy (~+$535K / 30d window, snapshot ~2026-09-16). UNVERIFIED.",
+        "confidence": "LOW"
+      },
+      {
+        "wallet_or_name": "ferrariChampions2026",
+        "notes": "Appears on Polycopy overall-style boards with large volume/P&L figures. UNVERIFIED.",
+        "confidence": "LOW"
+      },
+      {
+        "wallet_or_name": "swisstony",
+        "notes": "Appears on public Polymarket/Polycopy leaderboard snapshots. UNVERIFIED.",
+        "confidence": "LOW"
+      },
+      {
+        "wallet_or_name": "Papeasy",
+        "notes": "Little independent public commentary found beyond raw leaderboard rank in our MONTH/PNL pull. No substantive accusation or corroboration located.",
+        "confidence": "LOW"
+      },
+      {
+        "wallet_or_name": "RN1",
+        "notes": "Appears on third-party overall boards with high volume. UNVERIFIED.",
+        "confidence": "LOW"
+      }
+    ],
+    "caveat": "No primary X/Twitter API access. Do not treat third-party copy-trading sites as verified identity or intent intel. Absence of mention is not evidence of absence."
+  },
+  "gaps": {
+    "api": [
+      {
+        "label": "trades_RN1_off600",
+        "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=600",
+        "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:51:33.786679-05:00"
+      },
+      {
+        "label": "trades_SPCEXBUYER_off800",
+        "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=800",
+        "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:51:51.478529-05:00"
+      },
+      {
+        "label": "trades_ndb1_off0",
+        "url": "https://data-api.polymarket.com/trades?user=0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227&takerOnly=false&limit=100&offset=0",
+        "path": "/workspace/smart-money-radar/data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:52:01.649968-05:00"
+      },
+      {
+        "label": "trades_Kch-Temp_off100",
+        "url": "https://data-api.polymarket.com/trades?user=0x924379a79c64b77ad5816ad362122a5f6228658e&takerOnly=false&limit=100&offset=100",
+        "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:52:35.947469-05:00"
+      },
+      {
+        "label": "trades_S-Works_off0",
+        "url": "https://data-api.polymarket.com/trades?user=0xee00ba338c59557141789b127927a55f5cc5cea1&takerOnly=false&limit=100&offset=0",
+        "path": "/workspace/smart-money-radar/data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:52:46.106730-05:00"
+      },
+      {
+        "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off300",
+        "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=300",
+        "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:53:07.112769-05:00"
+      },
+      {
+        "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off500",
+        "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=500",
+        "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:54:39.063238-05:00"
+      },
+      {
+        "label": "trades_GoalLineGhost_off200",
+        "url": "https://data-api.polymarket.com/trades?user=0x0346afae2603313d2bbee96b628536c8cbe352a5&takerOnly=false&limit=100&offset=200",
+        "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
+        "status": "ERROR",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "timestamp_CT": "2026-09-23T00:54:54.739122-05:00"
+      },
+      {
+        "batch_start": 160,
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "conditionId": "0x660ad85686855282ff94aeeec05cb04302bcdb49bd959df55d81301351b1de0c",
+        "slug": "itf-hanata1-ishii1-2026-09-23",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "conditionId": "0xcb161c3846398a74ea4db2c11eac8c32608867a00709c91f26c60521f104149f",
+        "slug": "epl-bou-liv-2026-09-20-liv",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "conditionId": "0xd1c097887d0f47b6d00267607932649fd326e3f589310145033d9e292d9ff753",
+        "slug": "btc-updown-5m-1786019400",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "conditionId": "0x5a3011ba58b577da1bcb1053e34f55f2fe156aad5692eb385e4612874fa1aec5",
+        "slug": "atp-hassan-tiffon-2026-09-21",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "conditionId": "0xa0402788b753cf258f5bde5fe4d7548d728bb8ddcfe7b80e3bebe059c851a003",
+        "slug": "btc-updown-5m-1786015500",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "batch_start": 200,
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "batch_start": 340,
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      },
+      {
+        "conditionId": "0xa8533de079817140e1bd90e620b9894f0c98ab9c7a681791e6d20fe99bc6ff1d",
+        "slug": "btc-updown-5m-1786658400",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      }
+    ],
+    "market_prices_fetched": 825,
+    "wallets_with_zero_trades": [
+      "ndb1",
+      "S-Works"
+    ]
+  },
+  "kelly_acceptance_check": {
+    "formula": "fullKellyStake = bankroll * (p - price) / (1 - price)",
+    "p": 0.7,
+    "price": 0.6,
+    "bankroll": 1000,
+    "full_kelly_fraction": 0.25,
+    "full_kelly_stake": 250.0,
+    "expected_display": 250.0,
+    "note": "Textbook binary Kelly for YES at price c: f*=(p-c)/(1-c). NO-EDGE when p<=price."
+  }
+}
