@@ -8,5 +8,9 @@ out
 .env*
 !.env.example
 *.log
-__pycache__
+__pycache__/
+*.py[cod]
 .venv
+.pytest_cache
+.DS_Store
+Thumbs.db

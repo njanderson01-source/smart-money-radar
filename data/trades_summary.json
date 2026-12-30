@@ -4,174 +4,174 @@
     "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
     "userName": "Papeasy",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_all.json"
+    "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_all.json"
   },
   {
     "rank": "2",
     "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
     "userName": "e46m3",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_all.json"
+    "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_all.json"
   },
   {
     "rank": "3",
     "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
     "userName": "00gringo00",
     "trade_count": 971,
-    "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_all.json"
+    "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_all.json"
   },
   {
     "rank": "4",
     "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
     "userName": "vito3corleone",
     "trade_count": 603,
-    "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_all.json"
+    "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_all.json"
   },
   {
     "rank": "5",
     "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
     "userName": "TheReturnOfDarthMaul",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_all.json"
+    "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_all.json"
   },
   {
     "rank": "6",
     "proxyWallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
     "userName": "totoro3miyazaki",
     "trade_count": 587,
-    "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_all.json"
+    "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_all.json"
   },
   {
     "rank": "7",
     "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
     "userName": "RN1",
     "trade_count": 600,
-    "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_all.json"
+    "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_all.json"
   },
   {
     "rank": "8",
     "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
     "userName": "SPCEXBUYER",
     "trade_count": 800,
-    "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_all.json"
+    "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_all.json"
   },
   {
     "rank": "9",
     "proxyWallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
     "userName": "ndb1",
     "trade_count": 0,
-    "path": "/workspace/smart-money-radar/data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_all.json"
+    "path": "data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_all.json"
   },
   {
     "rank": "10",
     "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
     "userName": "kilian7kilian",
     "trade_count": 297,
-    "path": "/workspace/smart-money-radar/data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_all.json"
+    "path": "data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_all.json"
   },
   {
     "rank": "11",
     "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
     "userName": "Flaznorp",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_all.json"
+    "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_all.json"
   },
   {
     "rank": "12",
     "proxyWallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
     "userName": "Kch-Temp",
     "trade_count": 100,
-    "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_all.json"
+    "path": "data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_all.json"
   },
   {
     "rank": "13",
     "proxyWallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
     "userName": "S-Works",
     "trade_count": 0,
-    "path": "/workspace/smart-money-radar/data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_all.json"
+    "path": "data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_all.json"
   },
   {
     "rank": "14",
     "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
     "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
     "trade_count": 300,
-    "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_all.json"
+    "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_all.json"
   },
   {
     "rank": "15",
     "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
     "userName": "UpTheBlues",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_all.json"
+    "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_all.json"
   },
   {
     "rank": "16",
     "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
     "userName": "beachboy4",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_all.json"
+    "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_all.json"
   },
   {
     "rank": "17",
     "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
     "userName": "swisstony",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_all.json"
+    "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_all.json"
   },
   {
     "rank": "18",
     "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
     "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_all.json"
+    "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_all.json"
   },
   {
     "rank": "19",
     "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
     "userName": "ferrariChampions2026",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_all.json"
+    "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_all.json"
   },
   {
     "rank": "20",
     "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
     "userName": "sainttroplay",
     "trade_count": 548,
-    "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_all.json"
+    "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_all.json"
   },
   {
     "rank": "21",
     "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
     "userName": "mentionmarket",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_all.json"
+    "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_all.json"
   },
   {
     "rank": "22",
     "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
     "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
     "trade_count": 900,
-    "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_all.json"
+    "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_all.json"
   },
   {
     "rank": "23",
     "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
     "userName": "GoalLineGhost",
     "trade_count": 300,
-    "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_all.json"
+    "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_all.json"
   },
   {
     "rank": "24",
     "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
     "userName": "balthazar",
     "trade_count": 1000,
-    "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_all.json"
+    "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_all.json"
   },
   {
     "rank": "25",
     "proxyWallet": "0xb0e74df9430a089aa102e2207af5fde1967439d2",
     "userName": "0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033",
     "trade_count": 21,
-    "path": "/workspace/smart-money-radar/data/trades_0xb0e74df9430a089aa102e2207af5fde1967439d2_all.json"
+    "path": "data/trades_0xb0e74df9430a089aa102e2207af5fde1967439d2_all.json"
   }
 ]
