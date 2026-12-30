@@ -4802,7 +4802,7 @@
       {
         "label": "trades_RN1_off600",
         "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=600",
-        "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
+        "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:51:33.786679-05:00"
@@ -4810,7 +4810,7 @@
       {
         "label": "trades_SPCEXBUYER_off800",
         "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=800",
-        "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
+        "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:51:51.478529-05:00"
@@ -4818,7 +4818,7 @@
       {
         "label": "trades_ndb1_off0",
         "url": "https://data-api.polymarket.com/trades?user=0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227&takerOnly=false&limit=100&offset=0",
-        "path": "/workspace/smart-money-radar/data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
+        "path": "data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:52:01.649968-05:00"
@@ -4826,7 +4826,7 @@
       {
         "label": "trades_Kch-Temp_off100",
         "url": "https://data-api.polymarket.com/trades?user=0x924379a79c64b77ad5816ad362122a5f6228658e&takerOnly=false&limit=100&offset=100",
-        "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
+        "path": "data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:52:35.947469-05:00"
@@ -4834,7 +4834,7 @@
       {
         "label": "trades_S-Works_off0",
         "url": "https://data-api.polymarket.com/trades?user=0xee00ba338c59557141789b127927a55f5cc5cea1&takerOnly=false&limit=100&offset=0",
-        "path": "/workspace/smart-money-radar/data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
+        "path": "data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:52:46.106730-05:00"
@@ -4842,7 +4842,7 @@
       {
         "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off300",
         "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=300",
-        "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
+        "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:53:07.112769-05:00"
@@ -4850,7 +4850,7 @@
       {
         "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off500",
         "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=500",
-        "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
+        "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:54:39.063238-05:00"
@@ -4858,7 +4858,7 @@
       {
         "label": "trades_GoalLineGhost_off200",
         "url": "https://data-api.polymarket.com/trades?user=0x0346afae2603313d2bbee96b628536c8cbe352a5&takerOnly=false&limit=100&offset=200",
-        "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
+        "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
         "status": "ERROR",
         "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
         "timestamp_CT": "2026-09-23T00:54:54.739122-05:00"

@@ -3,7 +3,7 @@
     {
       "label": "leaderboard_offset_0",
       "url": "https://data-api.polymarket.com/v1/leaderboard?timePeriod=MONTH&orderBy=PNL&limit=25&offset=0",
-      "path": "/workspace/smart-money-radar/data/leaderboard_0.json",
+      "path": "data/leaderboard_0.json",
       "status": 200,
       "count": 25,
       "timestamp_CT": "2026-09-23T00:50:35.010779-05:00",
@@ -12,7 +12,7 @@
     {
       "label": "leaderboard_offset_25",
       "url": "https://data-api.polymarket.com/v1/leaderboard?timePeriod=MONTH&orderBy=PNL&limit=25&offset=25",
-      "path": "/workspace/smart-money-radar/data/leaderboard_25.json",
+      "path": "data/leaderboard_25.json",
       "status": 200,
       "count": 25,
       "timestamp_CT": "2026-09-23T00:50:35.010789-05:00",
@@ -21,7 +21,7 @@
     {
       "label": "leaderboard_offset_50",
       "url": "https://data-api.polymarket.com/v1/leaderboard?timePeriod=MONTH&orderBy=PNL&limit=25&offset=50",
-      "path": "/workspace/smart-money-radar/data/leaderboard_50.json",
+      "path": "data/leaderboard_50.json",
       "status": 200,
       "count": 25,
       "timestamp_CT": "2026-09-23T00:50:35.010792-05:00",
@@ -30,7 +30,7 @@
     {
       "label": "leaderboard_offset_75",
       "url": "https://data-api.polymarket.com/v1/leaderboard?timePeriod=MONTH&orderBy=PNL&limit=25&offset=75",
-      "path": "/workspace/smart-money-radar/data/leaderboard_75.json",
+      "path": "data/leaderboard_75.json",
       "status": 200,
       "count": 25,
       "timestamp_CT": "2026-09-23T00:50:35.010794-05:00",
@@ -39,7 +39,7 @@
     {
       "label": "trades_Papeasy_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_0.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:35.010801-05:00"
@@ -47,7 +47,7 @@
     {
       "label": "trades_Papeasy_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_100.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:35.315753-05:00"
@@ -55,7 +55,7 @@
     {
       "label": "trades_Papeasy_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_200.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:35.644602-05:00"
@@ -63,7 +63,7 @@
     {
       "label": "trades_Papeasy_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_300.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:35.961532-05:00"
@@ -71,7 +71,7 @@
     {
       "label": "trades_Papeasy_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_400.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:36.299053-05:00"
@@ -79,7 +79,7 @@
     {
       "label": "trades_Papeasy_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_500.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:36.642736-05:00"
@@ -87,7 +87,7 @@
     {
       "label": "trades_Papeasy_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_600.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:36.986627-05:00"
@@ -95,7 +95,7 @@
     {
       "label": "trades_Papeasy_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_700.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:37.367261-05:00"
@@ -103,7 +103,7 @@
     {
       "label": "trades_Papeasy_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_800.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:37.762740-05:00"
@@ -111,7 +111,7 @@
     {
       "label": "trades_Papeasy_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x111f73e91f85b6fe4de1ddec3de2fe32122e355b&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_900.json",
+      "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:43.134122-05:00"
@@ -119,7 +119,7 @@
     {
       "label": "trades_e46m3_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_0.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:43.594363-05:00"
@@ -127,7 +127,7 @@
     {
       "label": "trades_e46m3_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_100.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:43.783895-05:00"
@@ -135,7 +135,7 @@
     {
       "label": "trades_e46m3_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_200.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:44.048338-05:00"
@@ -143,7 +143,7 @@
     {
       "label": "trades_e46m3_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_300.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:44.320651-05:00"
@@ -151,7 +151,7 @@
     {
       "label": "trades_e46m3_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_400.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:44.640634-05:00"
@@ -159,7 +159,7 @@
     {
       "label": "trades_e46m3_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_500.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:44.944897-05:00"
@@ -167,7 +167,7 @@
     {
       "label": "trades_e46m3_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_600.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:45.210676-05:00"
@@ -175,7 +175,7 @@
     {
       "label": "trades_e46m3_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_700.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:45.480731-05:00"
@@ -183,7 +183,7 @@
     {
       "label": "trades_e46m3_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_800.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:50.756116-05:00"
@@ -191,7 +191,7 @@
     {
       "label": "trades_e46m3_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x4f1d5ae26fc31472966e951af3183308736d8de2&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_900.json",
+      "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:51.070190-05:00"
@@ -199,7 +199,7 @@
     {
       "label": "trades_00gringo00_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_0.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:56.397241-05:00"
@@ -207,7 +207,7 @@
     {
       "label": "trades_00gringo00_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_100.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:56.664633-05:00"
@@ -215,7 +215,7 @@
     {
       "label": "trades_00gringo00_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_200.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:50:57.003116-05:00"
@@ -223,7 +223,7 @@
     {
       "label": "trades_00gringo00_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_300.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:02.351623-05:00"
@@ -231,7 +231,7 @@
     {
       "label": "trades_00gringo00_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_400.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:02.656968-05:00"
@@ -239,7 +239,7 @@
     {
       "label": "trades_00gringo00_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_500.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:03.014518-05:00"
@@ -247,7 +247,7 @@
     {
       "label": "trades_00gringo00_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_600.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:03.326814-05:00"
@@ -255,7 +255,7 @@
     {
       "label": "trades_00gringo00_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_700.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:08.631155-05:00"
@@ -263,7 +263,7 @@
     {
       "label": "trades_00gringo00_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_800.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:08.968759-05:00"
@@ -271,7 +271,7 @@
     {
       "label": "trades_00gringo00_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x51698a47f840a242abc2ca0351371c7ffac41842&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_900.json",
+      "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_900.json",
       "status": 200,
       "count": 71,
       "timestamp_CT": "2026-09-23T00:51:09.267844-05:00"
@@ -279,7 +279,7 @@
     {
       "label": "trades_vito3corleone_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_0.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:09.576441-05:00"
@@ -287,7 +287,7 @@
     {
       "label": "trades_vito3corleone_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_100.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:14.894516-05:00"
@@ -295,7 +295,7 @@
     {
       "label": "trades_vito3corleone_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_200.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:15.188798-05:00"
@@ -303,7 +303,7 @@
     {
       "label": "trades_vito3corleone_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_300.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:15.486983-05:00"
@@ -311,7 +311,7 @@
     {
       "label": "trades_vito3corleone_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_400.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:15.836336-05:00"
@@ -319,7 +319,7 @@
     {
       "label": "trades_vito3corleone_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_500.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:16.134752-05:00"
@@ -327,7 +327,7 @@
     {
       "label": "trades_vito3corleone_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x34dd4a4b70eaf79a17878f7938263c801d4dfd83&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_600.json",
+      "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_600.json",
       "status": 200,
       "count": 3,
       "timestamp_CT": "2026-09-23T00:51:16.494517-05:00"
@@ -335,7 +335,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_0.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:16.801403-05:00"
@@ -343,7 +343,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_100.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:16.985112-05:00"
@@ -351,7 +351,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_200.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:22.335532-05:00"
@@ -359,7 +359,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_300.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:22.634256-05:00"
@@ -367,7 +367,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_400.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:22.973168-05:00"
@@ -375,7 +375,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_500.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:23.277938-05:00"
@@ -383,7 +383,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_600.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:23.619602-05:00"
@@ -391,7 +391,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_700.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:23.989600-05:00"
@@ -399,7 +399,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_800.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:24.290632-05:00"
@@ -407,7 +407,7 @@
     {
       "label": "trades_TheReturnOfDarthMaul_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x3a8aa345d5db7ec5138298c8c4f4540259be7699&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_900.json",
+      "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:24.621147-05:00"
@@ -415,7 +415,7 @@
     {
       "label": "trades_totoro3miyazaki_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x0f6f76ced62a911bccef92f50faaff143854d977&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_0.json",
+      "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:24.971309-05:00"
@@ -423,7 +423,7 @@
     {
       "label": "trades_totoro3miyazaki_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x0f6f76ced62a911bccef92f50faaff143854d977&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_100.json",
+      "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:30.197448-05:00"
@@ -431,7 +431,7 @@
     {
       "label": "trades_totoro3miyazaki_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x0f6f76ced62a911bccef92f50faaff143854d977&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_200.json",
+      "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:30.496542-05:00"
@@ -439,7 +439,7 @@
     {
       "label": "trades_totoro3miyazaki_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x0f6f76ced62a911bccef92f50faaff143854d977&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_300.json",
+      "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:30.836493-05:00"
@@ -447,7 +447,7 @@
     {
       "label": "trades_totoro3miyazaki_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x0f6f76ced62a911bccef92f50faaff143854d977&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_400.json",
+      "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:31.139352-05:00"
@@ -455,7 +455,7 @@
     {
       "label": "trades_totoro3miyazaki_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x0f6f76ced62a911bccef92f50faaff143854d977&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_500.json",
+      "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_500.json",
       "status": 200,
       "count": 87,
       "timestamp_CT": "2026-09-23T00:51:31.492586-05:00"
@@ -463,7 +463,7 @@
     {
       "label": "trades_RN1_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_0.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:32.142346-05:00"
@@ -471,7 +471,7 @@
     {
       "label": "trades_RN1_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_100.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:32.335824-05:00"
@@ -479,7 +479,7 @@
     {
       "label": "trades_RN1_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_200.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:32.606186-05:00"
@@ -487,7 +487,7 @@
     {
       "label": "trades_RN1_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_300.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:32.881010-05:00"
@@ -495,7 +495,7 @@
     {
       "label": "trades_RN1_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_400.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:33.197664-05:00"
@@ -503,7 +503,7 @@
     {
       "label": "trades_RN1_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_500.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:33.468195-05:00"
@@ -511,7 +511,7 @@
     {
       "label": "trades_RN1_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:51:33.786679-05:00"
@@ -519,7 +519,7 @@
     {
       "label": "trades_SPCEXBUYER_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_0.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:43.954869-05:00"
@@ -527,7 +527,7 @@
     {
       "label": "trades_SPCEXBUYER_off100",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_100.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:44.160666-05:00"
@@ -535,7 +535,7 @@
     {
       "label": "trades_SPCEXBUYER_off200",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_200.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:44.503014-05:00"
@@ -543,7 +543,7 @@
     {
       "label": "trades_SPCEXBUYER_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_300.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:44.835034-05:00"
@@ -551,7 +551,7 @@
     {
       "label": "trades_SPCEXBUYER_off400",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_400.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:45.175140-05:00"
@@ -559,7 +559,7 @@
     {
       "label": "trades_SPCEXBUYER_off500",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_500.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:45.486382-05:00"
@@ -567,7 +567,7 @@
     {
       "label": "trades_SPCEXBUYER_off600",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_600.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:50.836515-05:00"
@@ -575,7 +575,7 @@
     {
       "label": "trades_SPCEXBUYER_off700",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_700.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:51:51.168473-05:00"
@@ -583,7 +583,7 @@
     {
       "label": "trades_SPCEXBUYER_off800",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:51:51.478529-05:00"
@@ -591,7 +591,7 @@
     {
       "label": "trades_ndb1_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
+      "path": "data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:52:01.649968-05:00"
@@ -599,7 +599,7 @@
     {
       "label": "trades_kilian7kilian_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x14c7111afa871fb215339f365043d7b2837b9ccf&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_0.json",
+      "path": "data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:11.810348-05:00"
@@ -607,7 +607,7 @@
     {
       "label": "trades_kilian7kilian_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x14c7111afa871fb215339f365043d7b2837b9ccf&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_100.json",
+      "path": "data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:11.994420-05:00"
@@ -615,7 +615,7 @@
     {
       "label": "trades_kilian7kilian_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x14c7111afa871fb215339f365043d7b2837b9ccf&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_200.json",
+      "path": "data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_200.json",
       "status": 200,
       "count": 97,
       "timestamp_CT": "2026-09-23T00:52:12.336972-05:00"
@@ -623,7 +623,7 @@
     {
       "label": "trades_Flaznorp_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_0.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:12.644339-05:00"
@@ -631,7 +631,7 @@
     {
       "label": "trades_Flaznorp_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_100.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:12.838345-05:00"
@@ -639,7 +639,7 @@
     {
       "label": "trades_Flaznorp_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_200.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:13.179655-05:00"
@@ -647,7 +647,7 @@
     {
       "label": "trades_Flaznorp_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_300.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:18.484229-05:00"
@@ -655,7 +655,7 @@
     {
       "label": "trades_Flaznorp_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_400.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:23.792318-05:00"
@@ -663,7 +663,7 @@
     {
       "label": "trades_Flaznorp_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_500.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:29.069082-05:00"
@@ -671,7 +671,7 @@
     {
       "label": "trades_Flaznorp_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_600.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:34.420329-05:00"
@@ -679,7 +679,7 @@
     {
       "label": "trades_Flaznorp_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_700.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:34.758417-05:00"
@@ -687,7 +687,7 @@
     {
       "label": "trades_Flaznorp_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_800.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:35.072222-05:00"
@@ -695,7 +695,7 @@
     {
       "label": "trades_Flaznorp_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x821dab0565ebf5b327f51db06223fdcfe01acf16&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_900.json",
+      "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:35.402792-05:00"
@@ -703,7 +703,7 @@
     {
       "label": "trades_Kch-Temp_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x924379a79c64b77ad5816ad362122a5f6228658e&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_0.json",
+      "path": "data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:35.761610-05:00"
@@ -711,7 +711,7 @@
     {
       "label": "trades_Kch-Temp_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x924379a79c64b77ad5816ad362122a5f6228658e&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
+      "path": "data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:52:35.947469-05:00"
@@ -719,7 +719,7 @@
     {
       "label": "trades_S-Works_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xee00ba338c59557141789b127927a55f5cc5cea1&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
+      "path": "data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:52:46.106730-05:00"
@@ -727,7 +727,7 @@
     {
       "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_0.json",
+      "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:52:56.266537-05:00"
@@ -735,7 +735,7 @@
     {
       "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off100",
       "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_100.json",
+      "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:01.458487-05:00"
@@ -743,7 +743,7 @@
     {
       "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off200",
       "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_200.json",
+      "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:06.767871-05:00"
@@ -751,7 +751,7 @@
     {
       "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
+      "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:53:07.112769-05:00"
@@ -759,7 +759,7 @@
     {
       "label": "trades_UpTheBlues_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_0.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:17.278796-05:00"
@@ -767,7 +767,7 @@
     {
       "label": "trades_UpTheBlues_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_100.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:17.551452-05:00"
@@ -775,7 +775,7 @@
     {
       "label": "trades_UpTheBlues_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_200.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:17.894053-05:00"
@@ -783,7 +783,7 @@
     {
       "label": "trades_UpTheBlues_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_300.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:23.243786-05:00"
@@ -791,7 +791,7 @@
     {
       "label": "trades_UpTheBlues_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_400.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:28.553499-05:00"
@@ -799,7 +799,7 @@
     {
       "label": "trades_UpTheBlues_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_500.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:33.869747-05:00"
@@ -807,7 +807,7 @@
     {
       "label": "trades_UpTheBlues_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_600.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:34.213635-05:00"
@@ -815,7 +815,7 @@
     {
       "label": "trades_UpTheBlues_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_700.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:34.516682-05:00"
@@ -823,7 +823,7 @@
     {
       "label": "trades_UpTheBlues_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_800.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:34.860102-05:00"
@@ -831,7 +831,7 @@
     {
       "label": "trades_UpTheBlues_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_900.json",
+      "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:35.204122-05:00"
@@ -839,7 +839,7 @@
     {
       "label": "trades_beachboy4_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_0.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:35.529090-05:00"
@@ -847,7 +847,7 @@
     {
       "label": "trades_beachboy4_off100",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_100.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:35.716982-05:00"
@@ -855,7 +855,7 @@
     {
       "label": "trades_beachboy4_off200",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_200.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:35.996691-05:00"
@@ -863,7 +863,7 @@
     {
       "label": "trades_beachboy4_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_300.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:41.329314-05:00"
@@ -871,7 +871,7 @@
     {
       "label": "trades_beachboy4_off400",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_400.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:41.652508-05:00"
@@ -879,7 +879,7 @@
     {
       "label": "trades_beachboy4_off500",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_500.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:46.985342-05:00"
@@ -887,7 +887,7 @@
     {
       "label": "trades_beachboy4_off600",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_600.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:47.288413-05:00"
@@ -895,7 +895,7 @@
     {
       "label": "trades_beachboy4_off700",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_700.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:47.587582-05:00"
@@ -903,7 +903,7 @@
     {
       "label": "trades_beachboy4_off800",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_800.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:53.530080-05:00"
@@ -911,7 +911,7 @@
     {
       "label": "trades_beachboy4_off900",
       "url": "https://data-api.polymarket.com/trades?user=0xc2e7800b5af46e6093872b177b7a5e7f0563be51&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_900.json",
+      "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:53.855166-05:00"
@@ -919,7 +919,7 @@
     {
       "label": "trades_swisstony_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_0.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:54.163132-05:00"
@@ -927,7 +927,7 @@
     {
       "label": "trades_swisstony_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_100.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:54.347377-05:00"
@@ -935,7 +935,7 @@
     {
       "label": "trades_swisstony_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_200.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:54.659975-05:00"
@@ -943,7 +943,7 @@
     {
       "label": "trades_swisstony_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_300.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:54.961196-05:00"
@@ -951,7 +951,7 @@
     {
       "label": "trades_swisstony_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_400.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:55.226415-05:00"
@@ -959,7 +959,7 @@
     {
       "label": "trades_swisstony_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_500.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:53:55.505033-05:00"
@@ -967,7 +967,7 @@
     {
       "label": "trades_swisstony_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_600.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:00.775649-05:00"
@@ -975,7 +975,7 @@
     {
       "label": "trades_swisstony_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_700.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:01.040407-05:00"
@@ -983,7 +983,7 @@
     {
       "label": "trades_swisstony_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_800.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:01.343612-05:00"
@@ -991,7 +991,7 @@
     {
       "label": "trades_swisstony_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x204f72f35326db932158cba6adff0b9a1da95e14&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_900.json",
+      "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:01.611158-05:00"
@@ -999,7 +999,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_0.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:06.906859-05:00"
@@ -1007,7 +1007,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off100",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_100.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:07.090889-05:00"
@@ -1015,7 +1015,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off200",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_200.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:07.428933-05:00"
@@ -1023,7 +1023,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_300.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:07.725468-05:00"
@@ -1031,7 +1031,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off400",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_400.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:08.025573-05:00"
@@ -1039,7 +1039,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off500",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_500.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:13.358376-05:00"
@@ -1047,7 +1047,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off600",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_600.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:13.658966-05:00"
@@ -1055,7 +1055,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off700",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_700.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:13.956238-05:00"
@@ -1063,7 +1063,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off800",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_800.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:19.255794-05:00"
@@ -1071,7 +1071,7 @@
     {
       "label": "trades_0x7A3f9C2D8b41E6a570F2c93B1d4E8A_off900",
       "url": "https://data-api.polymarket.com/trades?user=0xc9a24fa249cf907c598544a4d46c077c1edf77d3&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_900.json",
+      "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:19.566118-05:00"
@@ -1079,7 +1079,7 @@
     {
       "label": "trades_ferrariChampions2026_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_0.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:19.923003-05:00"
@@ -1087,7 +1087,7 @@
     {
       "label": "trades_ferrariChampions2026_off100",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_100.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:20.103901-05:00"
@@ -1095,7 +1095,7 @@
     {
       "label": "trades_ferrariChampions2026_off200",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_200.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:20.408157-05:00"
@@ -1103,7 +1103,7 @@
     {
       "label": "trades_ferrariChampions2026_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_300.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:20.681941-05:00"
@@ -1111,7 +1111,7 @@
     {
       "label": "trades_ferrariChampions2026_off400",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_400.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:20.950380-05:00"
@@ -1119,7 +1119,7 @@
     {
       "label": "trades_ferrariChampions2026_off500",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_500.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:21.216736-05:00"
@@ -1127,7 +1127,7 @@
     {
       "label": "trades_ferrariChampions2026_off600",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_600.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:21.481809-05:00"
@@ -1135,7 +1135,7 @@
     {
       "label": "trades_ferrariChampions2026_off700",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_700.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:21.792343-05:00"
@@ -1143,7 +1143,7 @@
     {
       "label": "trades_ferrariChampions2026_off800",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_800.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:22.286429-05:00"
@@ -1151,7 +1151,7 @@
     {
       "label": "trades_ferrariChampions2026_off900",
       "url": "https://data-api.polymarket.com/trades?user=0xfe787d2da716d60e8acff57fb87eb13cd4d10319&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_900.json",
+      "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:22.598050-05:00"
@@ -1159,7 +1159,7 @@
     {
       "label": "trades_sainttroplay_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x9319a045cdd0c2180e5eb7ad44374383db9a6410&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_0.json",
+      "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:22.915048-05:00"
@@ -1167,7 +1167,7 @@
     {
       "label": "trades_sainttroplay_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x9319a045cdd0c2180e5eb7ad44374383db9a6410&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_100.json",
+      "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:23.098896-05:00"
@@ -1175,7 +1175,7 @@
     {
       "label": "trades_sainttroplay_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x9319a045cdd0c2180e5eb7ad44374383db9a6410&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_200.json",
+      "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:23.410713-05:00"
@@ -1183,7 +1183,7 @@
     {
       "label": "trades_sainttroplay_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x9319a045cdd0c2180e5eb7ad44374383db9a6410&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_300.json",
+      "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:23.699021-05:00"
@@ -1191,7 +1191,7 @@
     {
       "label": "trades_sainttroplay_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x9319a045cdd0c2180e5eb7ad44374383db9a6410&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_400.json",
+      "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:28.979099-05:00"
@@ -1199,7 +1199,7 @@
     {
       "label": "trades_sainttroplay_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x9319a045cdd0c2180e5eb7ad44374383db9a6410&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_500.json",
+      "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_500.json",
       "status": 200,
       "count": 48,
       "timestamp_CT": "2026-09-23T00:54:29.249511-05:00"
@@ -1207,7 +1207,7 @@
     {
       "label": "trades_mentionmarket_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_0.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:29.568246-05:00"
@@ -1215,7 +1215,7 @@
     {
       "label": "trades_mentionmarket_off100",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_100.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:29.834316-05:00"
@@ -1223,7 +1223,7 @@
     {
       "label": "trades_mentionmarket_off200",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_200.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:30.159916-05:00"
@@ -1231,7 +1231,7 @@
     {
       "label": "trades_mentionmarket_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_300.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:30.465319-05:00"
@@ -1239,7 +1239,7 @@
     {
       "label": "trades_mentionmarket_off400",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_400.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:30.761876-05:00"
@@ -1247,7 +1247,7 @@
     {
       "label": "trades_mentionmarket_off500",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_500.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:31.108341-05:00"
@@ -1255,7 +1255,7 @@
     {
       "label": "trades_mentionmarket_off600",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_600.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:31.419141-05:00"
@@ -1263,7 +1263,7 @@
     {
       "label": "trades_mentionmarket_off700",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_700.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:31.743504-05:00"
@@ -1271,7 +1271,7 @@
     {
       "label": "trades_mentionmarket_off800",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_800.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:32.089405-05:00"
@@ -1279,7 +1279,7 @@
     {
       "label": "trades_mentionmarket_off900",
       "url": "https://data-api.polymarket.com/trades?user=0xc3acf5878a03523d09a3ac859943445d7baeb964&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_900.json",
+      "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:32.395720-05:00"
@@ -1287,7 +1287,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_0.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:32.712118-05:00"
@@ -1295,7 +1295,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_100.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:32.981675-05:00"
@@ -1303,7 +1303,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_200.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:33.251821-05:00"
@@ -1311,7 +1311,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_300.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:33.522594-05:00"
@@ -1319,7 +1319,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_400.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:33.787671-05:00"
@@ -1327,7 +1327,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:54:39.063238-05:00"
@@ -1335,7 +1335,7 @@
     {
       "label": "trades_GoalLineGhost_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x0346afae2603313d2bbee96b628536c8cbe352a5&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_0.json",
+      "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:49.232250-05:00"
@@ -1343,7 +1343,7 @@
     {
       "label": "trades_GoalLineGhost_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x0346afae2603313d2bbee96b628536c8cbe352a5&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_100.json",
+      "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:54:54.435542-05:00"
@@ -1351,7 +1351,7 @@
     {
       "label": "trades_GoalLineGhost_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x0346afae2603313d2bbee96b628536c8cbe352a5&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
+      "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:54:54.739122-05:00"
@@ -1359,7 +1359,7 @@
     {
       "label": "trades_balthazar_off0",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_0.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_0.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:04.902614-05:00"
@@ -1367,7 +1367,7 @@
     {
       "label": "trades_balthazar_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_100.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_100.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:05.094059-05:00"
@@ -1375,7 +1375,7 @@
     {
       "label": "trades_balthazar_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_200.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_200.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:05.374127-05:00"
@@ -1383,7 +1383,7 @@
     {
       "label": "trades_balthazar_off300",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_300.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_300.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:05.639250-05:00"
@@ -1391,7 +1391,7 @@
     {
       "label": "trades_balthazar_off400",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=400",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_400.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_400.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:10.918830-05:00"
@@ -1399,7 +1399,7 @@
     {
       "label": "trades_balthazar_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_500.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_500.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:11.187958-05:00"
@@ -1407,7 +1407,7 @@
     {
       "label": "trades_balthazar_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_600.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_600.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:16.467296-05:00"
@@ -1415,7 +1415,7 @@
     {
       "label": "trades_balthazar_off700",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=700",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_700.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_700.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:21.782158-05:00"
@@ -1423,7 +1423,7 @@
     {
       "label": "trades_balthazar_off800",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_800.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_800.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:22.049710-05:00"
@@ -1431,7 +1431,7 @@
     {
       "label": "trades_balthazar_off900",
       "url": "https://data-api.polymarket.com/trades?user=0x5a218c7ad04135830a45c41aaed7294df7809318&takerOnly=false&limit=100&offset=900",
-      "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_900.json",
+      "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_900.json",
       "status": 200,
       "count": 100,
       "timestamp_CT": "2026-09-23T00:55:22.317720-05:00"
@@ -1439,7 +1439,7 @@
     {
       "label": "trades_0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xb0e74df9430a089aa102e2207af5fde1967439d2&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xb0e74df9430a089aa102e2207af5fde1967439d2_0.json",
+      "path": "data/trades_0xb0e74df9430a089aa102e2207af5fde1967439d2_0.json",
       "status": 200,
       "count": 21,
       "timestamp_CT": "2026-09-23T00:55:22.601734-05:00"
@@ -1449,7 +1449,7 @@
     {
       "label": "trades_RN1_off600",
       "url": "https://data-api.polymarket.com/trades?user=0x2005d16a84ceefa912d4e380cd32e7ff827875ea&takerOnly=false&limit=100&offset=600",
-      "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
+      "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_600.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:51:33.786679-05:00"
@@ -1457,7 +1457,7 @@
     {
       "label": "trades_SPCEXBUYER_off800",
       "url": "https://data-api.polymarket.com/trades?user=0xcd30f4698c6f5f3829893e68e183a8e5ea18f316&takerOnly=false&limit=100&offset=800",
-      "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
+      "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_800.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:51:51.478529-05:00"
@@ -1465,7 +1465,7 @@
     {
       "label": "trades_ndb1_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
+      "path": "data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_0.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:52:01.649968-05:00"
@@ -1473,7 +1473,7 @@
     {
       "label": "trades_Kch-Temp_off100",
       "url": "https://data-api.polymarket.com/trades?user=0x924379a79c64b77ad5816ad362122a5f6228658e&takerOnly=false&limit=100&offset=100",
-      "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
+      "path": "data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_100.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:52:35.947469-05:00"
@@ -1481,7 +1481,7 @@
     {
       "label": "trades_S-Works_off0",
       "url": "https://data-api.polymarket.com/trades?user=0xee00ba338c59557141789b127927a55f5cc5cea1&takerOnly=false&limit=100&offset=0",
-      "path": "/workspace/smart-money-radar/data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
+      "path": "data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_0.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:52:46.106730-05:00"
@@ -1489,7 +1489,7 @@
     {
       "label": "trades_0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140_off300",
       "url": "https://data-api.polymarket.com/trades?user=0xd570e634aeb745d6501566dba5f81a555cc7e4f8&takerOnly=false&limit=100&offset=300",
-      "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
+      "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_300.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:53:07.112769-05:00"
@@ -1497,7 +1497,7 @@
     {
       "label": "trades_0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465_off500",
       "url": "https://data-api.polymarket.com/trades?user=0x2c335066fe58fe9237c3d3dc7b275c2a034a0563&takerOnly=false&limit=100&offset=500",
-      "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
+      "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_500.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:54:39.063238-05:00"
@@ -1505,7 +1505,7 @@
     {
       "label": "trades_GoalLineGhost_off200",
       "url": "https://data-api.polymarket.com/trades?user=0x0346afae2603313d2bbee96b628536c8cbe352a5&takerOnly=false&limit=100&offset=200",
-      "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
+      "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_200.json",
       "status": "ERROR",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "timestamp_CT": "2026-09-23T00:54:54.739122-05:00"
@@ -1564,175 +1564,175 @@
         "proxyWallet": "0x111f73e91f85b6fe4de1ddec3de2fe32122e355b",
         "userName": "Papeasy",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_all.json"
+        "path": "data/trades_0x111f73e91f85b6fe4de1ddec3de2fe32122e355b_all.json"
       },
       {
         "rank": "2",
         "proxyWallet": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
         "userName": "e46m3",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_all.json"
+        "path": "data/trades_0x4f1d5ae26fc31472966e951af3183308736d8de2_all.json"
       },
       {
         "rank": "3",
         "proxyWallet": "0x51698a47f840a242abc2ca0351371c7ffac41842",
         "userName": "00gringo00",
         "trade_count": 971,
-        "path": "/workspace/smart-money-radar/data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_all.json"
+        "path": "data/trades_0x51698a47f840a242abc2ca0351371c7ffac41842_all.json"
       },
       {
         "rank": "4",
         "proxyWallet": "0x34dd4a4b70eaf79a17878f7938263c801d4dfd83",
         "userName": "vito3corleone",
         "trade_count": 603,
-        "path": "/workspace/smart-money-radar/data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_all.json"
+        "path": "data/trades_0x34dd4a4b70eaf79a17878f7938263c801d4dfd83_all.json"
       },
       {
         "rank": "5",
         "proxyWallet": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
         "userName": "TheReturnOfDarthMaul",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_all.json"
+        "path": "data/trades_0x3a8aa345d5db7ec5138298c8c4f4540259be7699_all.json"
       },
       {
         "rank": "6",
         "proxyWallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
         "userName": "totoro3miyazaki",
         "trade_count": 587,
-        "path": "/workspace/smart-money-radar/data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_all.json"
+        "path": "data/trades_0x0f6f76ced62a911bccef92f50faaff143854d977_all.json"
       },
       {
         "rank": "7",
         "proxyWallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
         "userName": "RN1",
         "trade_count": 600,
-        "path": "/workspace/smart-money-radar/data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_all.json"
+        "path": "data/trades_0x2005d16a84ceefa912d4e380cd32e7ff827875ea_all.json"
       },
       {
         "rank": "8",
         "proxyWallet": "0xcd30f4698c6f5f3829893e68e183a8e5ea18f316",
         "userName": "SPCEXBUYER",
         "trade_count": 800,
-        "path": "/workspace/smart-money-radar/data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_all.json"
+        "path": "data/trades_0xcd30f4698c6f5f3829893e68e183a8e5ea18f316_all.json"
       },
       {
         "rank": "9",
         "proxyWallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
         "userName": "ndb1",
         "trade_count": 0,
-        "path": "/workspace/smart-money-radar/data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_all.json"
+        "path": "data/trades_0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227_all.json"
       },
       {
         "rank": "10",
         "proxyWallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
         "userName": "kilian7kilian",
         "trade_count": 297,
-        "path": "/workspace/smart-money-radar/data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_all.json"
+        "path": "data/trades_0x14c7111afa871fb215339f365043d7b2837b9ccf_all.json"
       },
       {
         "rank": "11",
         "proxyWallet": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
         "userName": "Flaznorp",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_all.json"
+        "path": "data/trades_0x821dab0565ebf5b327f51db06223fdcfe01acf16_all.json"
       },
       {
         "rank": "12",
         "proxyWallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
         "userName": "Kch-Temp",
         "trade_count": 100,
-        "path": "/workspace/smart-money-radar/data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_all.json"
+        "path": "data/trades_0x924379a79c64b77ad5816ad362122a5f6228658e_all.json"
       },
       {
         "rank": "13",
         "proxyWallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
         "userName": "S-Works",
         "trade_count": 0,
-        "path": "/workspace/smart-money-radar/data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_all.json"
+        "path": "data/trades_0xee00ba338c59557141789b127927a55f5cc5cea1_all.json"
       },
       {
         "rank": "14",
         "proxyWallet": "0xd570e634aeb745d6501566dba5f81a555cc7e4f8",
         "userName": "0xd9670ea74384c1e1b9dc1e4267ffadaf4cdd140",
         "trade_count": 300,
-        "path": "/workspace/smart-money-radar/data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_all.json"
+        "path": "data/trades_0xd570e634aeb745d6501566dba5f81a555cc7e4f8_all.json"
       },
       {
         "rank": "15",
         "proxyWallet": "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7",
         "userName": "UpTheBlues",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_all.json"
+        "path": "data/trades_0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7_all.json"
       },
       {
         "rank": "16",
         "proxyWallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
         "userName": "beachboy4",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_all.json"
+        "path": "data/trades_0xc2e7800b5af46e6093872b177b7a5e7f0563be51_all.json"
       },
       {
         "rank": "17",
         "proxyWallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
         "userName": "swisstony",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_all.json"
+        "path": "data/trades_0x204f72f35326db932158cba6adff0b9a1da95e14_all.json"
       },
       {
         "rank": "18",
         "proxyWallet": "0xc9a24fa249cf907c598544a4d46c077c1edf77d3",
         "userName": "0x7A3f9C2D8b41E6a570F2c93B1d4E8A",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_all.json"
+        "path": "data/trades_0xc9a24fa249cf907c598544a4d46c077c1edf77d3_all.json"
       },
       {
         "rank": "19",
         "proxyWallet": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
         "userName": "ferrariChampions2026",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_all.json"
+        "path": "data/trades_0xfe787d2da716d60e8acff57fb87eb13cd4d10319_all.json"
       },
       {
         "rank": "20",
         "proxyWallet": "0x9319a045cdd0c2180e5eb7ad44374383db9a6410",
         "userName": "sainttroplay",
         "trade_count": 548,
-        "path": "/workspace/smart-money-radar/data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_all.json"
+        "path": "data/trades_0x9319a045cdd0c2180e5eb7ad44374383db9a6410_all.json"
       },
       {
         "rank": "21",
         "proxyWallet": "0xc3acf5878a03523d09a3ac859943445d7baeb964",
         "userName": "mentionmarket",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_all.json"
+        "path": "data/trades_0xc3acf5878a03523d09a3ac859943445d7baeb964_all.json"
       },
       {
         "rank": "22",
         "proxyWallet": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
         "userName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
         "trade_count": 900,
-        "path": "/workspace/smart-money-radar/data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_all.json"
+        "path": "data/trades_0x2c335066fe58fe9237c3d3dc7b275c2a034a0563_all.json"
       },
       {
         "rank": "23",
         "proxyWallet": "0x0346afae2603313d2bbee96b628536c8cbe352a5",
         "userName": "GoalLineGhost",
         "trade_count": 300,
-        "path": "/workspace/smart-money-radar/data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_all.json"
+        "path": "data/trades_0x0346afae2603313d2bbee96b628536c8cbe352a5_all.json"
       },
       {
         "rank": "24",
         "proxyWallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
         "userName": "balthazar",
         "trade_count": 1000,
-        "path": "/workspace/smart-money-radar/data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_all.json"
+        "path": "data/trades_0x5a218c7ad04135830a45c41aaed7294df7809318_all.json"
       },
       {
         "rank": "25",
         "proxyWallet": "0xb0e74df9430a089aa102e2207af5fde1967439d2",
         "userName": "0xb0e74DF9430A089Aa102e2207Af5fde1967439D2-1789545517033",
         "trade_count": 21,
-        "path": "/workspace/smart-money-radar/data/trades_0xb0e74df9430a089aa102e2207af5fde1967439d2_all.json"
+        "path": "data/trades_0xb0e74df9430a089aa102e2207af5fde1967439d2_all.json"
       }
     ],
     "total_trades": 17027
@@ -1752,7 +1752,7 @@
   "token_prices_count": 1131,
   "market_prices_count": 825,
   "final_sitrep_CT": "2026-09-23T01:21:07.272929-05:00",
-  "product": "/workspace/smart-money-radar/index.html",
+  "product": "index.html",
   "acceptance": {
     "AT1": "PASS",
     "AT2": "PASS",
