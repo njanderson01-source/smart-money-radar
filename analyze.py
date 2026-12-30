@@ -2,6 +2,7 @@
 """SMART MONEY RADAR — Phase 2 analysis. Seeded RNG. Real data only."""
 from __future__ import annotations
 
+import functools
 import json
 import math
 import os
@@ -13,9 +14,23 @@ import numpy as np
 from scipy import stats
 
 CT = ZoneInfo("America/Chicago")
-ROOT = "/workspace/smart-money-radar"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "analysis.json")
+
+
+def resolve_data_path(path: str) -> str:
+    """Resolve a trades path from the summary/manifest against this repo."""
+    if not path:
+        return path
+    if os.path.isabs(path):
+        return os.path.join(DATA, os.path.basename(path))
+    candidate = os.path.join(ROOT, path)
+    if os.path.exists(candidate):
+        return candidate
+    return os.path.join(DATA, os.path.basename(path))
+
+
 RNG = np.random.default_rng(2031945)  # reproducible
 STAKE = 100.0
 BUCKETS = [
@@ -346,7 +361,6 @@ def main():
 
     lb_by_wallet = {w["proxyWallet"].lower(): w for w in leaderboard}
 
-    import functools
     global resolve_mark_price
     resolve_mark_price = functools.partial(resolve_mark_price, token_prices=token_prices)
 
@@ -360,7 +374,7 @@ def main():
 
     for s in summary:
         pw = s["proxyWallet"]
-        path = s["path"]
+        path = resolve_data_path(s["path"])
         trades = load_json(path, [])
         buys = [t for t in trades if t.get("side") == "BUY"]
         sells = [t for t in trades if t.get("side") == "SELL"]
@@ -481,7 +495,7 @@ def main():
     for slip in (0.0, 0.01, 0.02, 0.05):
         pnls = []
         for s in summary:
-            trades = load_json(s["path"], [])
+            trades = load_json(resolve_data_path(s["path"]), [])
             sim = simulate_wallet(trades, prices, slippage=slip)
             pnls.extend(sim["pnls"])
         st = len(pnls) * STAKE
